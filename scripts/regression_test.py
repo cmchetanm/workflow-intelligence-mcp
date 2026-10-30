@@ -58,7 +58,6 @@ async def test_insurance_claims_automation_scoring(client: Client) -> list[TestR
     # Test 1a: Automation scoring with Insurance claims
     result = TestResult("Insurance_claims automation scoring (min_frequency=100)")
     try:
-        start = time.time()
         out = await client.call_tool(
             "process_score_automation_opportunities",
             {
@@ -121,7 +120,14 @@ async def test_insurance_claims_automation_scoring(client: Client) -> list[TestR
                 )
                 all_ok = False
 
-        result.pass_msg(f"candidates={len(candidates)}, {'; '.join(details)}" if details else f"candidates={len(candidates)}")
+        if all_ok:
+            result.pass_msg(
+                f"candidates={len(candidates)}, {'; '.join(details)}"
+                if details
+                else f"candidates={len(candidates)}"
+            )
+        else:
+            result.fail("; ".join(details))
         result.expected = str(expected)
 
     except Exception as exc:
@@ -138,7 +144,6 @@ async def test_bpic19_automation_scoring(client: Client) -> list[TestResult]:
 
     result = TestResult("BPIC19 automation scoring (min_frequency=1000)")
     try:
-        start = time.time()
         out = await client.call_tool(
             "process_score_automation_opportunities",
             {
@@ -193,7 +198,14 @@ async def test_bpic19_automation_scoring(client: Client) -> list[TestResult]:
                 )
                 all_ok = False
 
-        result.pass_msg(f"candidates={len(candidates)}, {'; '.join(details)}" if details else f"candidates={len(candidates)}")
+        if all_ok:
+            result.pass_msg(
+                f"candidates={len(candidates)}, {'; '.join(details)}"
+                if details
+                else f"candidates={len(candidates)}"
+            )
+        else:
+            result.fail("; ".join(details))
 
     except Exception as exc:
         result.fail(str(exc))
@@ -203,13 +215,12 @@ async def test_bpic19_automation_scoring(client: Client) -> list[TestResult]:
     return results
 
 
-async def test_insurance_claims_bottlenecks(client: Client) -> list[TestResult]:
-    """Test 3: process_identify_bottlenecks with Insurance claims (BPIC19)."""
+async def test_bpic19_bottlenecks(client: Client) -> list[TestResult]:
+    """Test 3: process_identify_bottlenecks with BPIC19 data."""
     results = []
 
     result = TestResult("BPIC19 bottlenecks (threshold_std_dev=2.5, min_frequency=10)")
     try:
-        start = time.time()
         out = await client.call_tool(
             "process_identify_bottlenecks",
             {
@@ -237,7 +248,9 @@ async def test_insurance_claims_bottlenecks(client: Client) -> list[TestResult]:
         excluded_1 = "Change Storage Location -> Block Purchase Order Item"
 
         if excluded_5 in by_transition:
-            details.append(f"ERROR: {excluded_5} should be excluded but found (5 cases)")
+            details.append(
+                f"ERROR: {excluded_5} should be excluded but found (5 cases)"
+            )
             all_ok = False
 
         if excluded_1 in by_transition:
@@ -245,14 +258,23 @@ async def test_insurance_claims_bottlenecks(client: Client) -> list[TestResult]:
             all_ok = False
 
         if included_117 not in by_transition:
-            details.append(f"ERROR: {included_117} should remain but not found (117 cases)")
+            details.append(
+                f"ERROR: {included_117} should remain but not found (117 cases)"
+            )
             all_ok = False
 
         # Check low-sample-size warnings
         low_sample_items = [b for b in bottlenecks if b.get("sample_size_warning")]
         details.append(f"low-sample-size warnings: {len(low_sample_items)}")
 
-        result.pass_msg(f"{'; '.join(details)}" if details else f"bottlenecks={len(bottlenecks)}")
+        if all_ok:
+            result.pass_msg(
+                f"{'; '.join(details)}"
+                if details
+                else f"bottlenecks={len(bottlenecks)}"
+            )
+        else:
+            result.fail("; ".join(details))
 
     except Exception as exc:
         result.fail(str(exc))
@@ -266,9 +288,10 @@ async def test_insurance_claims_bottlenecks_2(client: Client) -> list[TestResult
     """Test 4: process_identify_bottlenecks with Insurance claims data."""
     results = []
 
-    result = TestResult("Insurance_claims bottlenecks (threshold_std_dev=2.0, min_frequency=1)")
+    result = TestResult(
+        "Insurance_claims bottlenecks (threshold_std_dev=2.0, min_frequency=1)"
+    )
     try:
-        start = time.time()
         out = await client.call_tool(
             "process_identify_bottlenecks",
             {
@@ -290,9 +313,15 @@ async def test_insurance_claims_bottlenecks_2(client: Client) -> list[TestResult
         details = []
         all_ok = True
 
-        fnol_assign = by_transition.get("First Notification of Loss (FNOL) -> Assign Claim")
-        fnol_reserve = by_transition.get("First Notification of Loss (FNOL) -> Set Reserve")
-        fnol_decision = by_transition.get("First Notification of Loss (FNOL) -> Claim Decision")
+        fnol_assign = by_transition.get(
+            "First Notification of Loss (FNOL) -> Assign Claim"
+        )
+        fnol_reserve = by_transition.get(
+            "First Notification of Loss (FNOL) -> Set Reserve"
+        )
+        fnol_decision = by_transition.get(
+            "First Notification of Loss (FNOL) -> Claim Decision"
+        )
 
         # Check FNOL → Assign Claim
         if fnol_assign:
@@ -301,7 +330,9 @@ async def test_insurance_claims_bottlenecks_2(client: Client) -> list[TestResult
                     f"FNOL→Assign: duration {fnol_assign['avg_duration_hours']:.2f} not ~360.25 hours"
                 )
             if abs(fnol_assign["z_score"] - 2.22) > 0.1:
-                details.append(f"FNOL→Assign: z_score {fnol_assign['z_score']:.2f} not ~2.22")
+                details.append(
+                    f"FNOL→Assign: z_score {fnol_assign['z_score']:.2f} not ~2.22"
+                )
             if fnol_assign["affected_case_count"] != 29807:
                 details.append(
                     f"FNOL→Assign: case_count {fnol_assign['affected_case_count']} not 29807"
@@ -317,13 +348,17 @@ async def test_insurance_claims_bottlenecks_2(client: Client) -> list[TestResult
                     f"FNOL→Set Reserve: duration {fnol_reserve['avg_duration_hours']:.2f} not ~354.78 hours"
                 )
             if abs(fnol_reserve["z_score"] - 2.17) > 0.1:
-                details.append(f"FNOL→Set Reserve: z_score {fnol_reserve['z_score']:.2f} not ~2.17")
+                details.append(
+                    f"FNOL→Set Reserve: z_score {fnol_reserve['z_score']:.2f} not ~2.17"
+                )
             if fnol_reserve["affected_case_count"] != 1:
                 details.append(
                     f"FNOL→Set Reserve: case_count {fnol_reserve['affected_case_count']} not 1"
                 )
             if not fnol_reserve.get("sample_size_warning"):
-                details.append("ERROR: FNOL→Set Reserve should have low-sample-size warning")
+                details.append(
+                    "ERROR: FNOL→Set Reserve should have low-sample-size warning"
+                )
         else:
             details.append("ERROR: FNOL → Set Reserve not found")
             all_ok = False
@@ -335,7 +370,9 @@ async def test_insurance_claims_bottlenecks_2(client: Client) -> list[TestResult
                     f"FNOL→Claim Decision: duration {fnol_decision['avg_duration_hours']:.2f} not ~345.95 hours"
                 )
             if abs(fnol_decision["z_score"] - 2.09) > 0.1:
-                details.append(f"FNOL→Claim Decision: z_score {fnol_decision['z_score']:.2f} not ~2.09")
+                details.append(
+                    f"FNOL→Claim Decision: z_score {fnol_decision['z_score']:.2f} not ~2.09"
+                )
             if fnol_decision["affected_case_count"] != 192:
                 details.append(
                     f"FNOL→Claim Decision: case_count {fnol_decision['affected_case_count']} not 192"
@@ -344,7 +381,14 @@ async def test_insurance_claims_bottlenecks_2(client: Client) -> list[TestResult
             details.append("ERROR: FNOL → Claim Decision not found")
             all_ok = False
 
-        result.pass_msg(f"{'; '.join(details)}" if details else f"bottlenecks={len(bottlenecks)}")
+        if all_ok:
+            result.pass_msg(
+                f"{'; '.join(details)}"
+                if details
+                else f"bottlenecks={len(bottlenecks)}"
+            )
+        else:
+            result.fail("; ".join(details))
 
     except Exception as exc:
         result.fail(str(exc))
@@ -358,7 +402,9 @@ async def main() -> int:
     """Run all regression tests."""
     print("=" * 80)
     print("Workflow Intelligence MCP - Automation Scoring Regression Test")
-    print(f"Commit: ae960c4 (fix: correct activity frequencies, normalize automation scoring)")
+    print(
+        "Commit: ae960c4 (fix: correct activity frequencies, normalize automation scoring)"
+    )
     print("=" * 80)
     print()
 
@@ -397,14 +443,20 @@ async def main() -> int:
         print("-" * 40)
 
         # Test 1: Insurance claims automation scoring
-        print("\n[TEST 1] Insurance_claims_event_log.csv automation scoring (min_frequency=100)")
+        print(
+            "\n[TEST 1] Insurance_claims_event_log.csv automation scoring (min_frequency=100)"
+        )
         results1 = await test_insurance_claims_automation_scoring(client)
         all_results.extend(results1)
         for r in results1:
             status = "PASS" if r.passed else "FAIL"
             print(f"  {status} | {r.name} | elapsed: {r.elapsed:.2f}s")
             if r.error:
-                print(f"         Error: {r.error[:200]}" if len(r.error) > 200 else f"         Error: {r.error}")
+                print(
+                    f"         Error: {r.error[:200]}"
+                    if len(r.error) > 200
+                    else f"         Error: {r.error}"
+                )
 
         # Test 2: BPIC19 automation scoring
         print("\n[TEST 2] BPIC19_flat.csv automation scoring (min_frequency=1000)")
@@ -414,27 +466,43 @@ async def main() -> int:
             status = "PASS" if r.passed else "FAIL"
             print(f"  {status} | {r.name} | elapsed: {r.elapsed:.2f}s")
             if r.error:
-                print(f"         Error: {r.error[:200]}" if len(r.error) > 200 else f"         Error: {r.error}")
+                print(
+                    f"         Error: {r.error[:200]}"
+                    if len(r.error) > 200
+                    else f"         Error: {r.error}"
+                )
 
         # Test 3: BPIC19 bottlenecks
-        print("\n[TEST 3] BPIC19_flat.csv bottlenecks (threshold_std_dev=2.5, min_frequency=10)")
+        print(
+            "\n[TEST 3] BPIC19_flat.csv bottlenecks (threshold_std_dev=2.5, min_frequency=10)"
+        )
         results3 = await test_bpic19_bottlenecks(client)
         all_results.extend(results3)
         for r in results3:
             status = "PASS" if r.passed else "FAIL"
             print(f"  {status} | {r.name} | elapsed: {r.elapsed:.2f}s")
             if r.error:
-                print(f"         Error: {r.error[:200]}" if len(r.error) > 200 else f"         Error: {r.error}")
+                print(
+                    f"         Error: {r.error[:200]}"
+                    if len(r.error) > 200
+                    else f"         Error: {r.error}"
+                )
 
         # Test 4: Insurance claims bottlenecks
-        print("\n[TEST 4] Insurance_claims_event_log.csv bottlenecks (threshold_std_dev=2.0, min_frequency=1)")
+        print(
+            "\n[TEST 4] Insurance_claims_event_log.csv bottlenecks (threshold_std_dev=2.0, min_frequency=1)"
+        )
         results4 = await test_insurance_claims_bottlenecks_2(client)
         all_results.extend(results4)
         for r in results4:
             status = "PASS" if r.passed else "FAIL"
             print(f"  {status} | {r.name} | elapsed: {r.elapsed:.2f}s")
             if r.error:
-                print(f"         Error: {r.error[:200]}" if len(r.error) > 200 else f"         Error: {r.error}")
+                print(
+                    f"         Error: {r.error[:200]}"
+                    if len(r.error) > 200
+                    else f"         Error: {r.error}"
+                )
 
     # Summary
     print()

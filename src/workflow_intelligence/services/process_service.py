@@ -149,7 +149,9 @@ def _detect_columns(columns: list[str]) -> tuple[str, str, str]:
 
         # Check broader synonym matches
         synonym_matches = [
-            lower[c] for c in synonym_candidates if c in lower and c not in canonical_candidates
+            lower[c]
+            for c in synonym_candidates
+            if c in lower and c not in canonical_candidates
         ]
         if len(synonym_matches) == 1:
             return synonym_matches[0]

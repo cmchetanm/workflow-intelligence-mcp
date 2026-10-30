@@ -71,7 +71,10 @@ class ReportingService:
                 cannot be registered or found.
         """
         if not Path(source_uri).exists():
-            from workflow_intelligence.services.analytics_service import AnalyticsServiceError
+            from workflow_intelligence.services.analytics_service import (
+                AnalyticsServiceError,
+            )
+
             raise AnalyticsServiceError(
                 f"Source file '{source_uri}' does not exist. Cannot generate brief."
             )
@@ -94,7 +97,10 @@ class ReportingService:
             elif "quarter" in available_cols:
                 timeframe_column = "quarter"
             else:
-                from workflow_intelligence.services.analytics_service import AnalyticsServiceError
+                from workflow_intelligence.services.analytics_service import (
+                    AnalyticsServiceError,
+                )
+
                 raise AnalyticsServiceError(
                     f"Timeframe column '{timeframe_column}' not found in '{source_uri}'. "
                     f"Available columns: {available_cols}. Please specify a valid timeframe column."
@@ -135,7 +141,10 @@ class ReportingService:
         file_hash = DuckDBAdapter.file_hash(source_uri)
         file_size = DuckDBAdapter.file_size(source_uri)
         if not file_hash:
-            from workflow_intelligence.services.analytics_service import AnalyticsServiceError
+            from workflow_intelligence.services.analytics_service import (
+                AnalyticsServiceError,
+            )
+
             raise AnalyticsServiceError(
                 f"Failed to compute SHA-256 hash for effective source '{source_uri}'."
             )

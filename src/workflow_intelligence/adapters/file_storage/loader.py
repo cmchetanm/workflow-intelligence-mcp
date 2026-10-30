@@ -286,9 +286,7 @@ def list_supported_files(directory: str | Path) -> list[str]:
 
     # Verify against allowed directories
     allowed_dirs = get_default_allowed_directories()
-    is_allowed = any(
-        resolved_dir.is_relative_to(d.resolve()) for d in allowed_dirs
-    )
+    is_allowed = any(resolved_dir.is_relative_to(d.resolve()) for d in allowed_dirs)
     if not is_allowed:
         raise SecurityError(
             f"Access denied: Directory '{resolved_dir}' is outside allowed directories."

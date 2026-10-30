@@ -1,0 +1,1501 @@
+order_id,timeframe,quarter,department,plant_id,vendor_id,vendor_name,category,po_amount,processing_cost,expedited_fee,shipping_method,is_payment_blocked,is_rework,is_cancelled,cycle_time_hours
+PO-2026-00001,Q2,Q2,Operations,Indore,V002,Narmada Logistics,Logistics,10992.47,131.67,0,Standard,0,0,0,175.26
+PO-2026-00002,Q2,Q2,Operations,Jabalpur,V006,BluePeak Packaging,Packaging,7262.26,151.57,0,Standard,0,0,0,135.5
+PO-2026-00003,Q2,Q2,Facilities,Nagpur,V005,Sterling Components,Industrial,11120.2,101.76,0,Standard,0,0,0,169.56
+PO-2026-00004,Q2,Q2,Manufacturing,Jabalpur,V003,Apex Electronics,Electronics,10355.41,97.69,0,Standard,0,0,0,147.88
+PO-2026-00005,Q2,Q2,Facilities,Indore,V004,Central Office Solutions,Office,48535.3,244.31,0,Standard,1,0,0,434.27
+PO-2026-00006,Q2,Q2,IT,Indore,V002,Narmada Logistics,Logistics,17686.79,139.93,0,Standard,0,0,0,218.69
+PO-2026-00007,Q2,Q2,Operations,Pune,V003,Apex Electronics,Electronics,11447.73,125.12,0,Standard,0,0,0,176.36
+PO-2026-00008,Q2,Q2,Finance,Nagpur,V005,Sterling Components,Industrial,38896.03,135.47,0,Standard,0,0,0,171.23
+PO-2026-00009,Q2,Q2,Facilities,Nagpur,V002,Narmada Logistics,Logistics,46049.79,153.56,0,Standard,0,0,0,320.36
+PO-2026-00010,Q2,Q2,Operations,Indore,V003,Apex Electronics,Electronics,8948.28,98.47,0,Standard,0,0,0,146.56
+PO-2026-00011,Q2,Q2,Facilities,Jabalpur,V003,Apex Electronics,Electronics,11594.21,111.87,0,Standard,0,0,0,175.19
+PO-2026-00012,Q2,Q2,Finance,Jabalpur,V004,Central Office Solutions,Office,22743.09,87.72,0,Standard,0,0,0,136.41
+PO-2026-00013,Q2,Q2,Manufacturing,Jabalpur,V005,Sterling Components,Industrial,24754.86,122.83,0,Standard,0,0,0,182.29
+PO-2026-00014,Q2,Q2,Finance,Pune,V004,Central Office Solutions,Office,43094.9,221.49,0,Standard,1,0,0,536.66
+PO-2026-00015,Q2,Q2,Finance,Pune,V005,Sterling Components,Industrial,44348.4,140.71,0,Standard,0,0,0,219.46
+PO-2026-00016,Q2,Q2,Operations,Nagpur,V003,Apex Electronics,Electronics,9090.7,122.79,0,Standard,0,0,0,134.08
+PO-2026-00017,Q2,Q2,Finance,Nagpur,V003,Apex Electronics,Electronics,8105.81,114.5,0,Standard,0,0,1,128.51
+PO-2026-00018,Q2,Q2,Manufacturing,Nagpur,V005,Sterling Components,Industrial,13371.91,133.83,0,Standard,0,0,0,200.62
+PO-2026-00019,Q2,Q2,Manufacturing,Jabalpur,V002,Narmada Logistics,Logistics,27143.44,129.93,0,Standard,0,0,0,191.48
+PO-2026-00020,Q2,Q2,IT,Pune,V004,Central Office Solutions,Office,13277.28,80.14,0,Standard,0,0,0,297.73
+PO-2026-00021,Q2,Q2,Manufacturing,Indore,V001,Arvind Industrial Supplies,Industrial,19605.7,289.58,143.1,Expedited,0,0,0,134.66
+PO-2026-00022,Q2,Q2,Operations,Nagpur,V005,Sterling Components,Industrial,15489.32,234.51,150.73,Expedited,0,0,0,155.04
+PO-2026-00023,Q2,Q2,Manufacturing,Pune,V001,Arvind Industrial Supplies,Industrial,18195.51,85.45,0,Standard,0,0,0,137.81
+PO-2026-00024,Q2,Q2,Operations,Jabalpur,V005,Sterling Components,Industrial,18596.36,253.67,0,Standard,1,0,0,572.63
+PO-2026-00025,Q2,Q2,Manufacturing,Indore,V001,Arvind Industrial Supplies,Industrial,25810.85,82.96,0,Standard,0,0,0,156.08
+PO-2026-00026,Q2,Q2,Manufacturing,Pune,V002,Narmada Logistics,Logistics,22185.4,96.25,0,Standard,0,0,0,136.81
+PO-2026-00027,Q2,Q2,Manufacturing,Jabalpur,V001,Arvind Industrial Supplies,Industrial,14993.25,115.38,0,Standard,0,0,0,187.36
+PO-2026-00028,Q2,Q2,Operations,Nagpur,V005,Sterling Components,Industrial,10364.61,87.48,0,Standard,0,0,0,140.94
+PO-2026-00029,Q2,Q2,Operations,Nagpur,V005,Sterling Components,Industrial,20096.06,100.19,0,Standard,0,0,0,149.74
+PO-2026-00030,Q2,Q2,Manufacturing,Nagpur,V005,Sterling Components,Industrial,1465.47,168.49,0,Standard,0,1,0,270.48
+PO-2026-00031,Q2,Q2,Finance,Nagpur,V003,Apex Electronics,Electronics,5388.32,97.45,0,Standard,0,0,0,129.93
+PO-2026-00032,Q2,Q2,IT,Jabalpur,V004,Central Office Solutions,Office,14988.26,134.53,0,Standard,0,0,0,172.16
+PO-2026-00033,Q2,Q2,IT,Nagpur,V002,Narmada Logistics,Logistics,13447.42,123.82,0,Standard,0,0,1,11.2
+PO-2026-00034,Q2,Q2,Finance,Nagpur,V004,Central Office Solutions,Office,36891.66,189.84,0,Standard,1,0,0,506.47
+PO-2026-00035,Q2,Q2,Facilities,Pune,V002,Narmada Logistics,Logistics,35350.35,118.64,0,Standard,0,0,0,178.71
+PO-2026-00036,Q2,Q2,Manufacturing,Indore,V001,Arvind Industrial Supplies,Industrial,14918.5,144.47,0,Standard,0,0,0,261.03
+PO-2026-00037,Q2,Q2,Finance,Jabalpur,V006,BluePeak Packaging,Packaging,2666.65,112.3,0,Standard,0,0,0,137.87
+PO-2026-00038,Q2,Q2,Operations,Indore,V005,Sterling Components,Industrial,48125.83,270.17,151.42,Expedited,0,0,0,147.45
+PO-2026-00039,Q2,Q2,Finance,Pune,V006,BluePeak Packaging,Packaging,27866.01,120.7,0,Standard,0,0,0,202.87
+PO-2026-00040,Q2,Q2,Finance,Jabalpur,V006,BluePeak Packaging,Packaging,10359.4,166.1,68.68,Expedited,0,0,0,179.32
+PO-2026-00041,Q2,Q2,Manufacturing,Jabalpur,V006,BluePeak Packaging,Packaging,41297.4,141.56,0,Standard,0,0,0,198.1
+PO-2026-00042,Q2,Q2,IT,Indore,V002,Narmada Logistics,Logistics,16899.53,86.59,0,Standard,0,0,0,141.13
+PO-2026-00043,Q2,Q2,Finance,Nagpur,V002,Narmada Logistics,Logistics,8660.33,212.59,82.88,Expedited,0,0,0,173.31
+PO-2026-00044,Q2,Q2,Finance,Pune,V002,Narmada Logistics,Logistics,11651.05,153.22,0,Standard,0,0,0,193.1
+PO-2026-00045,Q2,Q2,Manufacturing,Pune,V004,Central Office Solutions,Office,2755.02,153.95,0,Standard,0,0,0,148.52
+PO-2026-00046,Q2,Q2,Operations,Jabalpur,V004,Central Office Solutions,Office,46661.44,120.62,0,Standard,0,0,0,237.66
+PO-2026-00047,Q2,Q2,Operations,Nagpur,V001,Arvind Industrial Supplies,Industrial,48779.33,96.52,0,Standard,0,0,0,164.25
+PO-2026-00048,Q2,Q2,IT,Jabalpur,V005,Sterling Components,Industrial,45603.8,138.83,0,Standard,0,0,0,165.82
+PO-2026-00049,Q2,Q2,IT,Pune,V001,Arvind Industrial Supplies,Industrial,35126.64,240.49,156.87,Expedited,0,0,0,145.89
+PO-2026-00050,Q2,Q2,IT,Nagpur,V002,Narmada Logistics,Logistics,43798.05,179.96,98.69,Expedited,0,0,0,239.13
+PO-2026-00051,Q2,Q2,Finance,Indore,V004,Central Office Solutions,Office,46946.75,102.78,0,Standard,0,0,0,202.03
+PO-2026-00052,Q2,Q2,Finance,Jabalpur,V003,Apex Electronics,Electronics,39195.77,260.68,0,Standard,1,0,0,428.84
+PO-2026-00053,Q2,Q2,Operations,Indore,V001,Arvind Industrial Supplies,Industrial,28387.86,97.27,0,Standard,0,0,0,151.45
+PO-2026-00054,Q2,Q2,Manufacturing,Jabalpur,V001,Arvind Industrial Supplies,Industrial,18797.46,325.49,178.42,Expedited,0,0,0,224.37
+PO-2026-00055,Q2,Q2,Finance,Jabalpur,V005,Sterling Components,Industrial,43666.91,104.14,0,Standard,0,0,1,15.27
+PO-2026-00056,Q2,Q2,Finance,Nagpur,V003,Apex Electronics,Electronics,1618.03,91.92,0,Standard,0,0,0,163.67
+PO-2026-00057,Q2,Q2,Operations,Indore,V005,Sterling Components,Industrial,22149.17,217.87,0,Standard,0,1,0,330.64
+PO-2026-00058,Q2,Q2,Facilities,Indore,V006,BluePeak Packaging,Packaging,45544.74,118.52,0,Standard,0,0,0,172.48
+PO-2026-00059,Q2,Q2,IT,Jabalpur,V003,Apex Electronics,Electronics,11469.39,152.15,0,Standard,0,0,0,170.91
+PO-2026-00060,Q2,Q2,Operations,Pune,V001,Arvind Industrial Supplies,Industrial,17327.16,138.92,0,Standard,0,0,0,244.6
+PO-2026-00061,Q2,Q2,Manufacturing,Pune,V001,Arvind Industrial Supplies,Industrial,38379.39,95.64,0,Standard,0,0,0,138.5
+PO-2026-00062,Q2,Q2,Manufacturing,Nagpur,V005,Sterling Components,Industrial,4716.67,297.8,0,Standard,1,0,0,408.31
+PO-2026-00063,Q2,Q2,Finance,Indore,V001,Arvind Industrial Supplies,Industrial,10130.9,81.31,0,Standard,0,0,0,167.23
+PO-2026-00064,Q2,Q2,IT,Nagpur,V005,Sterling Components,Industrial,8399.15,195.84,0,Standard,1,0,0,529.69
+PO-2026-00065,Q2,Q2,Operations,Nagpur,V003,Apex Electronics,Electronics,1777.4,91.46,0,Standard,0,0,0,138.19
+PO-2026-00066,Q2,Q2,Manufacturing,Jabalpur,V006,BluePeak Packaging,Packaging,25883.04,92.91,0,Standard,0,0,0,160.93
+PO-2026-00067,Q2,Q2,Operations,Nagpur,V001,Arvind Industrial Supplies,Industrial,1418.7,143.89,0,Standard,0,0,0,151.26
+PO-2026-00068,Q2,Q2,IT,Jabalpur,V004,Central Office Solutions,Office,26011.25,232.19,108.29,Expedited,0,0,0,190.58
+PO-2026-00069,Q2,Q2,Finance,Jabalpur,V005,Sterling Components,Industrial,19989.07,80.96,0,Standard,0,0,0,181.69
+PO-2026-00070,Q2,Q2,Operations,Indore,V006,BluePeak Packaging,Packaging,30657.68,148.83,0,Standard,0,0,0,160.77
+PO-2026-00071,Q2,Q2,IT,Nagpur,V005,Sterling Components,Industrial,39053.47,136.0,0,Standard,0,0,0,155.05
+PO-2026-00072,Q2,Q2,IT,Jabalpur,V005,Sterling Components,Industrial,45599.28,118.76,0,Standard,0,0,0,302.6
+PO-2026-00073,Q2,Q2,Operations,Jabalpur,V001,Arvind Industrial Supplies,Industrial,23073.36,90.87,0,Standard,0,0,0,176.56
+PO-2026-00074,Q2,Q2,Operations,Pune,V005,Sterling Components,Industrial,21923.75,149.01,0,Standard,0,0,0,229.5
+PO-2026-00075,Q2,Q2,Finance,Indore,V002,Narmada Logistics,Logistics,42144.49,120.78,0,Standard,0,0,0,210.33
+PO-2026-00076,Q2,Q2,Operations,Jabalpur,V005,Sterling Components,Industrial,23584.58,122.51,0,Standard,0,0,0,187.29
+PO-2026-00077,Q2,Q2,Finance,Jabalpur,V004,Central Office Solutions,Office,9252.16,151.7,0,Standard,0,0,0,159.65
+PO-2026-00078,Q2,Q2,Operations,Jabalpur,V004,Central Office Solutions,Office,16985.09,114.47,0,Standard,0,0,0,189.47
+PO-2026-00079,Q2,Q2,Finance,Jabalpur,V006,BluePeak Packaging,Packaging,29875.92,168.47,71.49,Expedited,0,0,0,190.04
+PO-2026-00080,Q2,Q2,IT,Nagpur,V006,BluePeak Packaging,Packaging,13210.93,98.51,0,Standard,0,0,0,164.88
+PO-2026-00081,Q2,Q2,Finance,Indore,V003,Apex Electronics,Electronics,24571.85,108.15,0,Standard,0,0,0,117.91
+PO-2026-00082,Q2,Q2,Operations,Indore,V001,Arvind Industrial Supplies,Industrial,6698.44,154.65,0,Standard,0,0,0,174.87
+PO-2026-00083,Q2,Q2,Operations,Indore,V001,Arvind Industrial Supplies,Industrial,18921.83,87.53,0,Standard,0,0,0,194.11
+PO-2026-00084,Q2,Q2,Operations,Jabalpur,V003,Apex Electronics,Electronics,44206.51,172.7,0,Standard,0,1,0,278.91
+PO-2026-00085,Q2,Q2,Operations,Indore,V006,BluePeak Packaging,Packaging,6692.39,304.14,0,Standard,1,0,0,554.56
+PO-2026-00086,Q2,Q2,Facilities,Nagpur,V004,Central Office Solutions,Office,29168.13,252.04,161.79,Expedited,0,0,0,168.66
+PO-2026-00087,Q2,Q2,Facilities,Nagpur,V005,Sterling Components,Industrial,29487.65,135.93,0,Standard,0,0,0,213.76
+PO-2026-00088,Q2,Q2,Manufacturing,Jabalpur,V003,Apex Electronics,Electronics,27884.26,100.55,0,Standard,0,0,0,158.66
+PO-2026-00089,Q2,Q2,Manufacturing,Pune,V002,Narmada Logistics,Logistics,8976.83,315.82,167.64,Expedited,0,0,1,13.93
+PO-2026-00090,Q2,Q2,Operations,Pune,V001,Arvind Industrial Supplies,Industrial,36899.08,91.78,0,Standard,0,0,0,151.8
+PO-2026-00091,Q2,Q2,Facilities,Indore,V001,Arvind Industrial Supplies,Industrial,21004.14,92.62,0,Standard,0,0,0,173.46
+PO-2026-00092,Q2,Q2,Manufacturing,Jabalpur,V004,Central Office Solutions,Office,48522.46,142.29,0,Standard,0,0,0,164.81
+PO-2026-00093,Q2,Q2,Operations,Indore,V002,Narmada Logistics,Logistics,28442.5,149.14,0,Standard,0,0,0,219.27
+PO-2026-00094,Q2,Q2,Manufacturing,Jabalpur,V006,BluePeak Packaging,Packaging,14930.57,153.65,0,Standard,0,0,0,201.62
+PO-2026-00095,Q2,Q2,Operations,Nagpur,V002,Narmada Logistics,Logistics,38533.2,218.87,0,Standard,0,1,0,417.31
+PO-2026-00096,Q2,Q2,Operations,Jabalpur,V001,Arvind Industrial Supplies,Industrial,7479.97,195.68,0,Standard,1,0,0,592.85
+PO-2026-00097,Q2,Q2,Operations,Nagpur,V002,Narmada Logistics,Logistics,16544.79,126.04,0,Standard,0,0,0,150.07
+PO-2026-00098,Q2,Q2,Manufacturing,Indore,V003,Apex Electronics,Electronics,35781.45,104.7,0,Standard,0,0,0,158.27
+PO-2026-00099,Q2,Q2,Operations,Jabalpur,V005,Sterling Components,Industrial,7549.03,96.59,0,Standard,0,0,0,149.42
+PO-2026-00100,Q2,Q2,Manufacturing,Nagpur,V001,Arvind Industrial Supplies,Industrial,22549.1,214.46,0,Standard,0,1,0,346.82
+PO-2026-00101,Q2,Q2,Manufacturing,Pune,V004,Central Office Solutions,Office,37629.19,152.02,0,Standard,0,0,0,219.42
+PO-2026-00102,Q2,Q2,Operations,Nagpur,V001,Arvind Industrial Supplies,Industrial,21477.74,106.27,0,Standard,0,0,0,216.64
+PO-2026-00103,Q2,Q2,Manufacturing,Nagpur,V004,Central Office Solutions,Office,30828.57,140.28,0,Standard,0,0,0,172.39
+PO-2026-00104,Q2,Q2,Operations,Jabalpur,V006,BluePeak Packaging,Packaging,7747.81,80.28,0,Standard,0,0,0,225.98
+PO-2026-00105,Q2,Q2,Manufacturing,Jabalpur,V001,Arvind Industrial Supplies,Industrial,12582.36,153.18,0,Standard,0,0,0,148.96
+PO-2026-00106,Q2,Q2,Finance,Indore,V004,Central Office Solutions,Office,33383.14,201.77,117.43,Expedited,0,0,0,157.11
+PO-2026-00107,Q2,Q2,Finance,Jabalpur,V004,Central Office Solutions,Office,4190.38,124.61,0,Standard,0,0,0,105.33
+PO-2026-00108,Q2,Q2,IT,Pune,V004,Central Office Solutions,Office,28608.98,147.49,0,Standard,0,0,0,170.5
+PO-2026-00109,Q2,Q2,Operations,Indore,V002,Narmada Logistics,Logistics,13718.57,90.32,0,Standard,0,0,0,118.4
+PO-2026-00110,Q2,Q2,Operations,Nagpur,V002,Narmada Logistics,Logistics,39075.47,82.44,0,Standard,0,0,0,192.67
+PO-2026-00111,Q2,Q2,Finance,Nagpur,V003,Apex Electronics,Electronics,43921.43,132.53,0,Standard,0,0,0,202.87
+PO-2026-00112,Q2,Q2,Finance,Indore,V001,Arvind Industrial Supplies,Industrial,30113.57,105.38,0,Standard,0,0,0,167.35
+PO-2026-00113,Q2,Q2,Operations,Indore,V004,Central Office Solutions,Office,30235.16,139.1,0,Standard,0,0,0,174.26
+PO-2026-00114,Q2,Q2,Operations,Nagpur,V004,Central Office Solutions,Office,49177.53,100.84,0,Standard,0,0,0,144.78
+PO-2026-00115,Q2,Q2,IT,Indore,V005,Sterling Components,Industrial,39047.37,130.91,0,Standard,0,0,0,162.77
+PO-2026-00116,Q2,Q2,Finance,Nagpur,V002,Narmada Logistics,Logistics,32852.04,124.81,0,Standard,0,0,0,184.74
+PO-2026-00117,Q2,Q2,Facilities,Indore,V002,Narmada Logistics,Logistics,3199.35,111.56,0,Standard,0,0,0,216.03
+PO-2026-00118,Q2,Q2,Operations,Indore,V005,Sterling Components,Industrial,29192.3,286.03,0,Standard,1,0,0,636.4
+PO-2026-00119,Q2,Q2,Finance,Jabalpur,V006,BluePeak Packaging,Packaging,12444.44,111.07,0,Standard,0,0,0,137.58
+PO-2026-00120,Q2,Q2,Operations,Indore,V002,Narmada Logistics,Logistics,14990.69,98.99,0,Standard,0,0,0,182.54
+PO-2026-00121,Q2,Q2,Finance,Nagpur,V004,Central Office Solutions,Office,13026.43,132.99,0,Standard,0,0,0,179.9
+PO-2026-00122,Q2,Q2,IT,Jabalpur,V003,Apex Electronics,Electronics,24830.81,368.09,146.97,Expedited,0,1,0,227.78
+PO-2026-00123,Q2,Q2,Facilities,Indore,V001,Arvind Industrial Supplies,Industrial,16179.72,109.71,0,Standard,0,0,0,164.56
+PO-2026-00124,Q2,Q2,Finance,Pune,V005,Sterling Components,Industrial,24086.68,144.91,0,Standard,0,0,0,183.68
+PO-2026-00125,Q2,Q2,Manufacturing,Jabalpur,V003,Apex Electronics,Electronics,36891.4,197.87,79.45,Expedited,0,0,0,189.19
+PO-2026-00126,Q2,Q2,Finance,Pune,V006,BluePeak Packaging,Packaging,46831.56,287.89,136.06,Expedited,0,0,0,203.07
+PO-2026-00127,Q2,Q2,Finance,Pune,V006,BluePeak Packaging,Packaging,2195.27,174.96,73.39,Expedited,0,0,0,201.29
+PO-2026-00128,Q2,Q2,Manufacturing,Nagpur,V002,Narmada Logistics,Logistics,33248.98,141.97,0,Standard,0,0,0,198.92
+PO-2026-00129,Q2,Q2,Operations,Indore,V001,Arvind Industrial Supplies,Industrial,5508.89,135.75,0,Standard,0,0,0,180.29
+PO-2026-00130,Q2,Q2,Operations,Jabalpur,V001,Arvind Industrial Supplies,Industrial,20139.94,141.63,0,Standard,0,0,1,13.25
+PO-2026-00131,Q2,Q2,Operations,Pune,V005,Sterling Components,Industrial,26924.38,83.85,0,Standard,0,0,0,121.87
+PO-2026-00132,Q2,Q2,Operations,Pune,V001,Arvind Industrial Supplies,Industrial,41411.09,198.7,0,Standard,0,1,0,217.15
+PO-2026-00133,Q2,Q2,Finance,Indore,V002,Narmada Logistics,Logistics,38298.48,106.15,0,Standard,0,0,0,167.56
+PO-2026-00134,Q2,Q2,Manufacturing,Indore,V001,Arvind Industrial Supplies,Industrial,35239.5,279.75,154.72,Expedited,0,0,0,144.09
+PO-2026-00135,Q2,Q2,IT,Indore,V006,BluePeak Packaging,Packaging,42823.67,82.77,0,Standard,0,0,0,171.88
+PO-2026-00136,Q2,Q2,Finance,Pune,V006,BluePeak Packaging,Packaging,49439.49,313.51,164.72,Expedited,0,0,0,202.85
+PO-2026-00137,Q2,Q2,Operations,Indore,V002,Narmada Logistics,Logistics,9503.69,102.69,0,Standard,0,0,0,152.95
+PO-2026-00138,Q2,Q2,Finance,Pune,V006,BluePeak Packaging,Packaging,46953.83,199.87,0,Standard,1,0,0,439.1
+PO-2026-00139,Q2,Q2,Manufacturing,Pune,V006,BluePeak Packaging,Packaging,35284.88,86.64,0,Standard,0,0,0,171.64
+PO-2026-00140,Q2,Q2,Facilities,Nagpur,V005,Sterling Components,Industrial,24951.24,141.37,0,Standard,0,0,0,198.21
+PO-2026-00141,Q2,Q2,IT,Nagpur,V004,Central Office Solutions,Office,5138.94,127.27,0,Standard,0,0,0,189.31
+PO-2026-00142,Q2,Q2,Operations,Jabalpur,V002,Narmada Logistics,Logistics,33738.85,88.54,0,Standard,0,0,0,281.43
+PO-2026-00143,Q2,Q2,Facilities,Pune,V006,BluePeak Packaging,Packaging,6315.07,146.7,0,Standard,0,0,0,171.13
+PO-2026-00144,Q2,Q2,Facilities,Pune,V004,Central Office Solutions,Office,28346.57,108.38,0,Standard,0,0,0,138.14
+PO-2026-00145,Q2,Q2,Operations,Indore,V005,Sterling Components,Industrial,48160.24,81.19,0,Standard,0,0,0,147.89
+PO-2026-00146,Q2,Q2,Operations,Nagpur,V004,Central Office Solutions,Office,7070.48,106.63,0,Standard,0,0,0,153.81
+PO-2026-00147,Q2,Q2,IT,Nagpur,V006,BluePeak Packaging,Packaging,43983.56,106.75,0,Standard,0,0,0,165.42
+PO-2026-00148,Q2,Q2,Manufacturing,Nagpur,V006,BluePeak Packaging,Packaging,2916.2,146.45,0,Standard,0,0,0,141.69
+PO-2026-00149,Q2,Q2,IT,Jabalpur,V001,Arvind Industrial Supplies,Industrial,4755.09,131.96,0,Standard,0,0,1,16.47
+PO-2026-00150,Q2,Q2,Manufacturing,Jabalpur,V002,Narmada Logistics,Logistics,43179.41,234.93,151.61,Expedited,0,0,0,122.37
+PO-2026-00151,Q2,Q2,Manufacturing,Nagpur,V004,Central Office Solutions,Office,8909.77,116.28,0,Standard,0,0,0,191.47
+PO-2026-00152,Q2,Q2,Manufacturing,Nagpur,V004,Central Office Solutions,Office,49139.21,95.76,0,Standard,0,0,0,155.2
+PO-2026-00153,Q2,Q2,Finance,Nagpur,V004,Central Office Solutions,Office,33933.23,140.97,0,Standard,0,0,0,160.24
+PO-2026-00154,Q2,Q2,Manufacturing,Jabalpur,V003,Apex Electronics,Electronics,41718.17,282.08,0,Standard,1,0,0,473.5
+PO-2026-00155,Q2,Q2,IT,Indore,V006,BluePeak Packaging,Packaging,2094.97,89.71,0,Standard,0,0,0,190.67
+PO-2026-00156,Q2,Q2,Manufacturing,Pune,V001,Arvind Industrial Supplies,Industrial,37271.6,256.94,145.02,Expedited,0,0,0,114.5
+PO-2026-00157,Q2,Q2,Operations,Indore,V005,Sterling Components,Industrial,44619.84,95.35,0,Standard,0,0,0,172.18
+PO-2026-00158,Q2,Q2,Operations,Pune,V005,Sterling Components,Industrial,8324.73,236.27,133.43,Expedited,0,0,0,136.32
+PO-2026-00159,Q2,Q2,Operations,Indore,V006,BluePeak Packaging,Packaging,29618.75,143.86,0,Standard,0,0,0,207.02
+PO-2026-00160,Q2,Q2,IT,Indore,V003,Apex Electronics,Electronics,24310.32,191.87,111.75,Expedited,0,0,0,184.08
+PO-2026-00161,Q2,Q2,Facilities,Jabalpur,V006,BluePeak Packaging,Packaging,33043.78,84.29,0,Standard,0,0,0,145.39
+PO-2026-00162,Q2,Q2,Operations,Indore,V006,BluePeak Packaging,Packaging,12011.42,199.16,0,Standard,0,1,0,193.12
+PO-2026-00163,Q2,Q2,Manufacturing,Pune,V005,Sterling Components,Industrial,17887.68,140.4,0,Standard,0,0,0,223.77
+PO-2026-00164,Q2,Q2,Operations,Nagpur,V002,Narmada Logistics,Logistics,15018.09,112.23,0,Standard,0,0,0,129.24
+PO-2026-00165,Q2,Q2,Facilities,Nagpur,V002,Narmada Logistics,Logistics,11758.68,140.56,0,Standard,0,1,0,255.69
+PO-2026-00166,Q2,Q2,Operations,Pune,V003,Apex Electronics,Electronics,22215.93,85.94,0,Standard,0,0,0,182.16
+PO-2026-00167,Q2,Q2,Operations,Nagpur,V004,Central Office Solutions,Office,48748.15,298.06,151.49,Expedited,0,0,0,171.02
+PO-2026-00168,Q2,Q2,Operations,Jabalpur,V005,Sterling Components,Industrial,33023.21,95.09,0,Standard,0,0,0,166.18
+PO-2026-00169,Q2,Q2,Facilities,Jabalpur,V005,Sterling Components,Industrial,9303.56,247.39,0,Standard,0,1,0,188.66
+PO-2026-00170,Q2,Q2,Manufacturing,Jabalpur,V005,Sterling Components,Industrial,25084.32,141.44,0,Standard,0,0,0,153.81
+PO-2026-00171,Q2,Q2,Manufacturing,Nagpur,V002,Narmada Logistics,Logistics,48013.15,151.36,0,Standard,0,0,0,162.17
+PO-2026-00172,Q2,Q2,IT,Jabalpur,V001,Arvind Industrial Supplies,Industrial,23387.28,154.15,0,Standard,0,0,0,163.54
+PO-2026-00173,Q2,Q2,Facilities,Indore,V003,Apex Electronics,Electronics,14018.71,111.53,0,Standard,0,0,0,112.04
+PO-2026-00174,Q2,Q2,Operations,Jabalpur,V003,Apex Electronics,Electronics,11281.36,95.1,0,Standard,0,0,0,139.46
+PO-2026-00175,Q2,Q2,IT,Indore,V005,Sterling Components,Industrial,26231.5,93.43,0,Standard,0,0,0,205.51
+PO-2026-00176,Q2,Q2,Operations,Pune,V003,Apex Electronics,Electronics,48506.84,108.94,0,Standard,0,0,0,169.39
+PO-2026-00177,Q2,Q2,Manufacturing,Indore,V003,Apex Electronics,Electronics,13654.21,267.96,65.73,Expedited,0,1,0,240.71
+PO-2026-00178,Q2,Q2,Operations,Nagpur,V005,Sterling Components,Industrial,30650.57,96.58,0,Standard,0,0,0,163.84
+PO-2026-00179,Q2,Q2,Manufacturing,Pune,V005,Sterling Components,Industrial,17040.61,316.09,175.03,Expedited,0,0,0,191.54
+PO-2026-00180,Q2,Q2,Finance,Jabalpur,V005,Sterling Components,Industrial,9668.13,80.81,0,Standard,0,0,0,152.35
+PO-2026-00181,Q2,Q2,Manufacturing,Indore,V001,Arvind Industrial Supplies,Industrial,31232.02,128.8,0,Standard,0,0,0,126.02
+PO-2026-00182,Q2,Q2,Manufacturing,Indore,V001,Arvind Industrial Supplies,Industrial,31025.58,148.97,0,Standard,0,0,0,124.6
+PO-2026-00183,Q2,Q2,Finance,Nagpur,V004,Central Office Solutions,Office,43416.99,112.52,0,Standard,0,0,0,167.51
+PO-2026-00184,Q2,Q2,Operations,Pune,V003,Apex Electronics,Electronics,11358.24,144.27,0,Standard,0,0,0,155.25
+PO-2026-00185,Q2,Q2,IT,Jabalpur,V004,Central Office Solutions,Office,39471.3,216.28,0,Standard,0,1,0,289.43
+PO-2026-00186,Q2,Q2,Operations,Pune,V006,BluePeak Packaging,Packaging,24038.1,91.47,0,Standard,0,0,0,131.2
+PO-2026-00187,Q2,Q2,Finance,Jabalpur,V004,Central Office Solutions,Office,45854.12,97.99,0,Standard,0,0,0,205.02
+PO-2026-00188,Q2,Q2,Facilities,Nagpur,V001,Arvind Industrial Supplies,Industrial,12081.67,195.11,75.08,Expedited,0,0,0,160.8
+PO-2026-00189,Q2,Q2,Finance,Jabalpur,V002,Narmada Logistics,Logistics,42284.23,135.26,0,Standard,0,0,1,11.93
+PO-2026-00190,Q2,Q2,Manufacturing,Jabalpur,V003,Apex Electronics,Electronics,37071.28,94.54,0,Standard,0,0,0,114.64
+PO-2026-00191,Q2,Q2,Operations,Pune,V003,Apex Electronics,Electronics,20978.52,148.82,0,Standard,0,0,0,154.43
+PO-2026-00192,Q2,Q2,Operations,Indore,V005,Sterling Components,Industrial,38426.62,126.77,0,Standard,0,0,0,154.8
+PO-2026-00193,Q2,Q2,IT,Pune,V001,Arvind Industrial Supplies,Industrial,35194.67,83.59,0,Standard,0,0,0,115.9
+PO-2026-00194,Q2,Q2,Operations,Pune,V005,Sterling Components,Industrial,38780.17,126.97,0,Standard,0,0,0,145.7
+PO-2026-00195,Q2,Q2,Finance,Jabalpur,V003,Apex Electronics,Electronics,25139.82,142.56,61.47,Expedited,0,0,0,191.72
+PO-2026-00196,Q2,Q2,Operations,Jabalpur,V006,BluePeak Packaging,Packaging,29520.09,109.63,0,Standard,0,0,0,212.47
+PO-2026-00197,Q2,Q2,Facilities,Indore,V006,BluePeak Packaging,Packaging,32180.45,124.77,0,Standard,0,1,0,402.89
+PO-2026-00198,Q2,Q2,Operations,Indore,V004,Central Office Solutions,Office,26122.3,322.3,0,Standard,1,0,0,528.06
+PO-2026-00199,Q2,Q2,Operations,Indore,V003,Apex Electronics,Electronics,17649.48,152.31,0,Standard,0,0,0,156.75
+PO-2026-00200,Q2,Q2,Manufacturing,Indore,V001,Arvind Industrial Supplies,Industrial,46635.55,83.79,0,Standard,0,0,0,150.04
+PO-2026-00201,Q2,Q2,Manufacturing,Indore,V004,Central Office Solutions,Office,39561.15,100.43,0,Standard,0,0,0,189.95
+PO-2026-00202,Q2,Q2,IT,Nagpur,V002,Narmada Logistics,Logistics,35101.49,208.87,121.97,Expedited,0,0,0,197.66
+PO-2026-00203,Q2,Q2,Manufacturing,Pune,V003,Apex Electronics,Electronics,43291.56,148.01,0,Standard,0,0,0,192.2
+PO-2026-00204,Q2,Q2,Facilities,Jabalpur,V003,Apex Electronics,Electronics,20649.87,147.02,0,Standard,0,0,0,145.75
+PO-2026-00205,Q2,Q2,Operations,Indore,V002,Narmada Logistics,Logistics,26984.81,348.6,0,Standard,1,0,0,481.17
+PO-2026-00206,Q2,Q2,Finance,Nagpur,V001,Arvind Industrial Supplies,Industrial,34159.82,143.88,0,Standard,0,0,0,153.43
+PO-2026-00207,Q2,Q2,Operations,Jabalpur,V004,Central Office Solutions,Office,39469.14,82.48,0,Standard,0,0,0,169.51
+PO-2026-00208,Q2,Q2,IT,Pune,V006,BluePeak Packaging,Packaging,19210.65,92.48,0,Standard,0,0,0,199.45
+PO-2026-00209,Q2,Q2,Finance,Pune,V004,Central Office Solutions,Office,48090.89,261.03,106.07,Expedited,0,0,0,165.94
+PO-2026-00210,Q2,Q2,Manufacturing,Pune,V003,Apex Electronics,Electronics,10415.52,110.21,0,Standard,0,0,0,159.65
+PO-2026-00211,Q2,Q2,IT,Indore,V005,Sterling Components,Industrial,16140.17,109.38,0,Standard,0,0,0,163.69
+PO-2026-00212,Q2,Q2,Manufacturing,Pune,V002,Narmada Logistics,Logistics,2470.27,117.11,0,Standard,0,0,0,166.95
+PO-2026-00213,Q2,Q2,Operations,Nagpur,V002,Narmada Logistics,Logistics,33436.41,113.4,0,Standard,0,0,0,123.61
+PO-2026-00214,Q2,Q2,Manufacturing,Pune,V002,Narmada Logistics,Logistics,33866.1,137.85,0,Standard,0,0,0,186.76
+PO-2026-00215,Q2,Q2,Finance,Indore,V005,Sterling Components,Industrial,49027.66,147.54,0,Standard,0,0,0,168.87
+PO-2026-00216,Q2,Q2,Finance,Nagpur,V003,Apex Electronics,Electronics,41225.55,127.62,0,Standard,0,0,0,346.53
+PO-2026-00217,Q2,Q2,Manufacturing,Nagpur,V004,Central Office Solutions,Office,21232.66,139.62,0,Standard,0,0,0,143.94
+PO-2026-00218,Q2,Q2,IT,Indore,V003,Apex Electronics,Electronics,43888.42,133.42,0,Standard,0,0,0,327.76
+PO-2026-00219,Q2,Q2,Manufacturing,Jabalpur,V003,Apex Electronics,Electronics,27818.7,305.99,179.6,Expedited,0,0,0,256.64
+PO-2026-00220,Q2,Q2,Operations,Jabalpur,V003,Apex Electronics,Electronics,33189.04,151.23,0,Standard,0,0,0,209.72
+PO-2026-00221,Q2,Q2,Manufacturing,Indore,V002,Narmada Logistics,Logistics,18952.18,149.92,0,Standard,0,0,0,200.45
+PO-2026-00222,Q2,Q2,Facilities,Indore,V001,Arvind Industrial Supplies,Industrial,20601.25,238.6,125.31,Expedited,0,0,0,163.77
+PO-2026-00223,Q2,Q2,Manufacturing,Jabalpur,V006,BluePeak Packaging,Packaging,45612.07,130.81,0,Standard,0,0,0,158.38
+PO-2026-00224,Q2,Q2,IT,Indore,V004,Central Office Solutions,Office,3440.06,138.95,0,Standard,0,0,0,177.79
+PO-2026-00225,Q2,Q2,Finance,Pune,V001,Arvind Industrial Supplies,Industrial,49227.02,117.43,0,Standard,0,0,1,13.35
+PO-2026-00226,Q2,Q2,Facilities,Pune,V004,Central Office Solutions,Office,3169.2,118.42,0,Standard,0,0,0,255.23
+PO-2026-00227,Q2,Q2,Operations,Pune,V002,Narmada Logistics,Logistics,13358.23,131.17,0,Standard,0,0,0,162.35
+PO-2026-00228,Q2,Q2,IT,Jabalpur,V002,Narmada Logistics,Logistics,34370.84,97.75,0,Standard,0,0,0,158.39
+PO-2026-00229,Q2,Q2,IT,Nagpur,V006,BluePeak Packaging,Packaging,33270.7,80.21,0,Standard,0,0,0,352.27
+PO-2026-00230,Q2,Q2,Finance,Pune,V003,Apex Electronics,Electronics,20142.51,109.09,0,Standard,0,0,0,113.16
+PO-2026-00231,Q2,Q2,Operations,Indore,V002,Narmada Logistics,Logistics,9383.75,115.89,0,Standard,0,0,0,195.62
+PO-2026-00232,Q2,Q2,IT,Pune,V005,Sterling Components,Industrial,43471.0,98.12,0,Standard,0,0,0,157.59
+PO-2026-00233,Q2,Q2,IT,Pune,V006,BluePeak Packaging,Packaging,40593.77,240.22,0,Standard,1,0,0,485.51
+PO-2026-00234,Q2,Q2,IT,Indore,V001,Arvind Industrial Supplies,Industrial,46217.17,219.47,96.94,Expedited,0,0,0,153.64
+PO-2026-00235,Q2,Q2,IT,Indore,V006,BluePeak Packaging,Packaging,42336.64,206.25,0,Standard,1,0,0,480.16
+PO-2026-00236,Q2,Q2,Operations,Nagpur,V003,Apex Electronics,Electronics,43296.64,87.41,0,Standard,0,0,0,159.88
+PO-2026-00237,Q2,Q2,Manufacturing,Indore,V006,BluePeak Packaging,Packaging,2686.73,99.85,0,Standard,0,0,0,205.31
+PO-2026-00238,Q2,Q2,Finance,Jabalpur,V002,Narmada Logistics,Logistics,25928.28,142.51,0,Standard,0,0,0,110.36
+PO-2026-00239,Q2,Q2,Finance,Jabalpur,V006,BluePeak Packaging,Packaging,40467.85,260.2,116.04,Expedited,0,0,0,152.59
+PO-2026-00240,Q2,Q2,Operations,Nagpur,V005,Sterling Components,Industrial,45451.74,232.32,126.44,Expedited,0,0,0,210.28
+PO-2026-00241,Q2,Q2,Finance,Jabalpur,V004,Central Office Solutions,Office,34878.38,142.88,0,Standard,0,0,0,237.58
+PO-2026-00242,Q2,Q2,Operations,Pune,V004,Central Office Solutions,Office,48835.74,128.76,0,Standard,0,0,1,9.33
+PO-2026-00243,Q2,Q2,Facilities,Indore,V002,Narmada Logistics,Logistics,47961.66,277.32,163.99,Expedited,0,0,0,270.7
+PO-2026-00244,Q2,Q2,IT,Jabalpur,V004,Central Office Solutions,Office,23558.34,103.35,0,Standard,0,0,0,162.86
+PO-2026-00245,Q2,Q2,Operations,Indore,V001,Arvind Industrial Supplies,Industrial,37814.72,139.02,0,Standard,0,0,0,137.56
+PO-2026-00246,Q2,Q2,Manufacturing,Indore,V006,BluePeak Packaging,Packaging,48314.08,110.43,0,Standard,0,0,0,145.71
+PO-2026-00247,Q2,Q2,Operations,Jabalpur,V003,Apex Electronics,Electronics,8163.03,132.76,0,Standard,0,0,0,151.58
+PO-2026-00248,Q2,Q2,Operations,Indore,V003,Apex Electronics,Electronics,21126.03,121.52,0,Standard,0,0,0,125.45
+PO-2026-00249,Q2,Q2,Finance,Jabalpur,V002,Narmada Logistics,Logistics,48056.5,238.62,0,Standard,0,1,0,293.67
+PO-2026-00250,Q2,Q2,IT,Pune,V003,Apex Electronics,Electronics,18810.38,288.0,148.73,Expedited,0,0,0,152.92
+PO-2026-00251,Q2,Q2,Finance,Indore,V001,Arvind Industrial Supplies,Industrial,9889.62,104.81,0,Standard,0,0,0,116.7
+PO-2026-00252,Q2,Q2,Operations,Nagpur,V003,Apex Electronics,Electronics,20537.57,148.13,0,Standard,0,0,0,188.05
+PO-2026-00253,Q2,Q2,Finance,Jabalpur,V005,Sterling Components,Industrial,47645.4,109.02,0,Standard,0,0,0,202.04
+PO-2026-00254,Q2,Q2,Operations,Jabalpur,V001,Arvind Industrial Supplies,Industrial,13128.76,147.37,0,Standard,0,0,0,131.63
+PO-2026-00255,Q2,Q2,Operations,Nagpur,V002,Narmada Logistics,Logistics,45808.07,143.89,0,Standard,0,0,0,157.64
+PO-2026-00256,Q2,Q2,Finance,Pune,V005,Sterling Components,Industrial,38531.69,121.18,0,Standard,0,0,0,161.8
+PO-2026-00257,Q2,Q2,Manufacturing,Jabalpur,V001,Arvind Industrial Supplies,Industrial,29371.79,104.54,0,Standard,0,0,0,237.23
+PO-2026-00258,Q2,Q2,Finance,Indore,V005,Sterling Components,Industrial,19876.58,110.14,0,Standard,0,0,0,149.69
+PO-2026-00259,Q2,Q2,IT,Indore,V006,BluePeak Packaging,Packaging,11092.35,148.51,0,Standard,0,0,0,159.61
+PO-2026-00260,Q2,Q2,Manufacturing,Nagpur,V005,Sterling Components,Industrial,27834.37,86.95,0,Standard,0,0,0,145.19
+PO-2026-00261,Q2,Q2,Manufacturing,Indore,V001,Arvind Industrial Supplies,Industrial,22649.2,104.97,0,Standard,0,0,0,144.04
+PO-2026-00262,Q2,Q2,Operations,Jabalpur,V002,Narmada Logistics,Logistics,13240.9,117.18,0,Standard,0,0,0,120.01
+PO-2026-00263,Q2,Q2,Manufacturing,Pune,V001,Arvind Industrial Supplies,Industrial,30801.25,108.33,0,Standard,0,0,0,217.62
+PO-2026-00264,Q2,Q2,IT,Nagpur,V001,Arvind Industrial Supplies,Industrial,14486.36,81.35,0,Standard,0,0,0,175.67
+PO-2026-00265,Q2,Q2,Manufacturing,Indore,V003,Apex Electronics,Electronics,20770.36,122.27,0,Standard,0,0,0,221.12
+PO-2026-00266,Q2,Q2,Operations,Jabalpur,V006,BluePeak Packaging,Packaging,9757.11,87.1,0,Standard,0,0,0,158.56
+PO-2026-00267,Q2,Q2,Manufacturing,Jabalpur,V001,Arvind Industrial Supplies,Industrial,23427.44,262.91,146.68,Expedited,0,0,0,190.38
+PO-2026-00268,Q2,Q2,Manufacturing,Pune,V003,Apex Electronics,Electronics,19317.93,143.27,0,Standard,0,0,0,184.17
+PO-2026-00269,Q2,Q2,Finance,Jabalpur,V005,Sterling Components,Industrial,4046.02,150.09,0,Standard,0,0,0,291.5
+PO-2026-00270,Q2,Q2,Finance,Pune,V003,Apex Electronics,Electronics,18138.4,122.75,0,Standard,0,0,0,164.09
+PO-2026-00271,Q2,Q2,IT,Indore,V002,Narmada Logistics,Logistics,24030.65,94.84,0,Standard,0,0,0,147.17
+PO-2026-00272,Q2,Q2,Operations,Jabalpur,V003,Apex Electronics,Electronics,34106.75,216.06,61.54,Expedited,0,0,0,199.21
+PO-2026-00273,Q2,Q2,Manufacturing,Nagpur,V001,Arvind Industrial Supplies,Industrial,40558.79,151.59,0,Standard,0,0,0,216.39
+PO-2026-00274,Q2,Q2,Facilities,Jabalpur,V006,BluePeak Packaging,Packaging,33957.98,104.14,0,Standard,0,0,0,149.98
+PO-2026-00275,Q2,Q2,IT,Nagpur,V002,Narmada Logistics,Logistics,46498.44,96.14,0,Standard,0,0,0,139.93
+PO-2026-00276,Q2,Q2,Operations,Pune,V004,Central Office Solutions,Office,8870.54,81.5,0,Standard,0,0,0,166.22
+PO-2026-00277,Q2,Q2,Operations,Pune,V003,Apex Electronics,Electronics,6247.99,101.4,0,Standard,0,0,0,186.72
+PO-2026-00278,Q2,Q2,Operations,Pune,V001,Arvind Industrial Supplies,Industrial,26854.96,128.9,0,Standard,0,0,0,189.68
+PO-2026-00279,Q2,Q2,Operations,Pune,V005,Sterling Components,Industrial,23731.74,210.12,115.57,Expedited,0,0,0,138.97
+PO-2026-00280,Q2,Q2,Finance,Nagpur,V002,Narmada Logistics,Logistics,8804.87,212.98,76.59,Expedited,0,0,0,217.93
+PO-2026-00281,Q2,Q2,Operations,Nagpur,V006,BluePeak Packaging,Packaging,7956.83,130.63,0,Standard,0,1,0,266.01
+PO-2026-00282,Q2,Q2,Operations,Jabalpur,V001,Arvind Industrial Supplies,Industrial,34776.62,113.34,0,Standard,0,0,0,117.19
+PO-2026-00283,Q2,Q2,Finance,Pune,V005,Sterling Components,Industrial,7000.13,108.06,0,Standard,0,0,0,159.15
+PO-2026-00284,Q2,Q2,IT,Nagpur,V006,BluePeak Packaging,Packaging,48212.97,106.97,0,Standard,0,0,0,116.43
+PO-2026-00285,Q2,Q2,Operations,Indore,V002,Narmada Logistics,Logistics,36808.01,205.32,88.12,Expedited,0,0,0,158.43
+PO-2026-00286,Q2,Q2,Finance,Jabalpur,V004,Central Office Solutions,Office,25423.91,124.09,0,Standard,0,0,0,185.87
+PO-2026-00287,Q2,Q2,Manufacturing,Indore,V001,Arvind Industrial Supplies,Industrial,16048.99,141.14,0,Standard,0,0,0,166.44
+PO-2026-00288,Q2,Q2,Operations,Pune,V003,Apex Electronics,Electronics,44315.83,114.73,0,Standard,0,0,0,124.66
+PO-2026-00289,Q2,Q2,Finance,Jabalpur,V002,Narmada Logistics,Logistics,30099.08,232.73,130.38,Expedited,0,0,0,170.18
+PO-2026-00290,Q2,Q2,Operations,Nagpur,V004,Central Office Solutions,Office,26726.9,212.58,93.01,Expedited,0,0,0,198.12
+PO-2026-00291,Q2,Q2,Finance,Pune,V006,BluePeak Packaging,Packaging,27576.94,121.44,0,Standard,0,0,0,162.18
+PO-2026-00292,Q2,Q2,Operations,Jabalpur,V004,Central Office Solutions,Office,43460.34,96.79,0,Standard,0,0,0,299.72
+PO-2026-00293,Q2,Q2,Manufacturing,Indore,V001,Arvind Industrial Supplies,Industrial,6401.17,83.64,0,Standard,0,0,0,200.57
+PO-2026-00294,Q2,Q2,Operations,Nagpur,V002,Narmada Logistics,Logistics,40324.94,100.12,0,Standard,0,0,0,129.27
+PO-2026-00295,Q2,Q2,Facilities,Nagpur,V003,Apex Electronics,Electronics,13979.35,109.26,0,Standard,0,0,0,184.36
+PO-2026-00296,Q2,Q2,Manufacturing,Jabalpur,V002,Narmada Logistics,Logistics,1467.54,102.32,0,Standard,0,0,0,164.27
+PO-2026-00297,Q2,Q2,Finance,Indore,V004,Central Office Solutions,Office,49242.68,239.24,157.93,Expedited,0,0,0,250.94
+PO-2026-00298,Q2,Q2,Operations,Indore,V002,Narmada Logistics,Logistics,15649.11,123.18,0,Standard,0,0,1,11.01
+PO-2026-00299,Q2,Q2,Operations,Nagpur,V006,BluePeak Packaging,Packaging,6712.98,144.69,0,Standard,0,0,0,141.44
+PO-2026-00300,Q2,Q2,IT,Indore,V005,Sterling Components,Industrial,18868.29,150.6,0,Standard,0,0,0,172.87
+PO-2026-00301,Q2,Q2,Finance,Pune,V001,Arvind Industrial Supplies,Industrial,44037.23,238.12,0,Standard,1,0,0,411.26
+PO-2026-00302,Q2,Q2,Manufacturing,Nagpur,V006,BluePeak Packaging,Packaging,32252.54,126.72,0,Standard,0,0,0,210.98
+PO-2026-00303,Q2,Q2,Operations,Indore,V001,Arvind Industrial Supplies,Industrial,47708.18,82.51,0,Standard,0,0,0,231.45
+PO-2026-00304,Q2,Q2,Finance,Nagpur,V002,Narmada Logistics,Logistics,18959.86,105.53,0,Standard,0,0,0,233.46
+PO-2026-00305,Q2,Q2,Manufacturing,Indore,V004,Central Office Solutions,Office,3746.89,150.81,0,Standard,0,0,0,185.36
+PO-2026-00306,Q2,Q2,Finance,Jabalpur,V006,BluePeak Packaging,Packaging,16409.38,95.82,0,Standard,0,0,0,159.78
+PO-2026-00307,Q2,Q2,Operations,Pune,V005,Sterling Components,Industrial,48787.17,245.48,120.03,Expedited,0,0,0,181.73
+PO-2026-00308,Q2,Q2,Facilities,Nagpur,V006,BluePeak Packaging,Packaging,35358.72,143.06,0,Standard,0,0,0,116.58
+PO-2026-00309,Q2,Q2,Finance,Jabalpur,V006,BluePeak Packaging,Packaging,30885.61,87.87,0,Standard,0,0,0,151.25
+PO-2026-00310,Q2,Q2,Manufacturing,Pune,V004,Central Office Solutions,Office,6588.66,93.15,0,Standard,0,0,0,188.29
+PO-2026-00311,Q2,Q2,Operations,Jabalpur,V003,Apex Electronics,Electronics,5558.71,102.41,0,Standard,0,0,0,254.13
+PO-2026-00312,Q2,Q2,Manufacturing,Indore,V001,Arvind Industrial Supplies,Industrial,33243.73,131.26,0,Standard,0,0,0,177.28
+PO-2026-00313,Q2,Q2,Finance,Pune,V002,Narmada Logistics,Logistics,13483.86,351.11,0,Standard,1,0,0,369.46
+PO-2026-00314,Q2,Q2,Operations,Jabalpur,V002,Narmada Logistics,Logistics,15393.06,84.87,0,Standard,0,0,0,168.84
+PO-2026-00315,Q2,Q2,Finance,Indore,V004,Central Office Solutions,Office,12909.49,96.14,0,Standard,0,0,0,183.84
+PO-2026-00316,Q2,Q2,Manufacturing,Nagpur,V002,Narmada Logistics,Logistics,26398.31,139.17,0,Standard,0,0,0,128.8
+PO-2026-00317,Q2,Q2,Finance,Pune,V003,Apex Electronics,Electronics,27820.41,96.11,0,Standard,0,0,0,142.25
+PO-2026-00318,Q2,Q2,Operations,Jabalpur,V006,BluePeak Packaging,Packaging,5503.7,109.59,0,Standard,0,0,0,228.83
+PO-2026-00319,Q2,Q2,Manufacturing,Jabalpur,V005,Sterling Components,Industrial,36454.43,94.31,0,Standard,0,0,0,137.61
+PO-2026-00320,Q2,Q2,Finance,Nagpur,V004,Central Office Solutions,Office,23785.91,98.65,0,Standard,0,0,0,186.13
+PO-2026-00321,Q2,Q2,Manufacturing,Nagpur,V006,BluePeak Packaging,Packaging,40667.28,87.99,0,Standard,0,0,0,129.11
+PO-2026-00322,Q2,Q2,Finance,Pune,V006,BluePeak Packaging,Packaging,35723.04,211.13,0,Standard,0,1,0,303.57
+PO-2026-00323,Q2,Q2,Manufacturing,Pune,V006,BluePeak Packaging,Packaging,27382.78,205.01,110.25,Expedited,0,0,0,162.96
+PO-2026-00324,Q2,Q2,Manufacturing,Indore,V003,Apex Electronics,Electronics,38026.02,261.96,0,Standard,1,0,0,612.07
+PO-2026-00325,Q2,Q2,Finance,Pune,V003,Apex Electronics,Electronics,8250.02,154.99,0,Standard,0,0,0,143.17
+PO-2026-00326,Q2,Q2,Manufacturing,Pune,V004,Central Office Solutions,Office,37244.43,87.63,0,Standard,0,0,0,181.33
+PO-2026-00327,Q2,Q2,Operations,Jabalpur,V006,BluePeak Packaging,Packaging,29261.59,144.83,0,Standard,0,0,0,275.69
+PO-2026-00328,Q2,Q2,Operations,Indore,V002,Narmada Logistics,Logistics,35692.84,130.0,0,Standard,0,0,0,141.41
+PO-2026-00329,Q2,Q2,Manufacturing,Pune,V005,Sterling Components,Industrial,10409.27,133.08,0,Standard,0,0,0,130.0
+PO-2026-00330,Q2,Q2,Manufacturing,Indore,V005,Sterling Components,Industrial,14464.51,87.81,0,Standard,0,0,0,115.96
+PO-2026-00331,Q2,Q2,Operations,Nagpur,V005,Sterling Components,Industrial,15082.71,113.64,0,Standard,0,0,0,181.46
+PO-2026-00332,Q2,Q2,Operations,Pune,V002,Narmada Logistics,Logistics,35612.66,267.62,139.65,Expedited,0,0,1,15.38
+PO-2026-00333,Q2,Q2,Manufacturing,Jabalpur,V002,Narmada Logistics,Logistics,23967.28,498.69,144.16,Expedited,1,0,0,544.05
+PO-2026-00334,Q2,Q2,Facilities,Jabalpur,V003,Apex Electronics,Electronics,49789.57,80.94,0,Standard,0,0,0,214.92
+PO-2026-00335,Q2,Q2,Finance,Pune,V002,Narmada Logistics,Logistics,13802.17,100.95,0,Standard,0,0,0,175.47
+PO-2026-00336,Q2,Q2,Manufacturing,Jabalpur,V001,Arvind Industrial Supplies,Industrial,8523.37,97.12,0,Standard,0,0,0,202.46
+PO-2026-00337,Q2,Q2,IT,Pune,V002,Narmada Logistics,Logistics,29347.39,180.42,80.21,Expedited,0,0,0,189.96
+PO-2026-00338,Q2,Q2,Facilities,Pune,V006,BluePeak Packaging,Packaging,21026.08,87.54,0,Standard,0,0,0,168.62
+PO-2026-00339,Q2,Q2,Operations,Jabalpur,V006,BluePeak Packaging,Packaging,20885.47,80.44,0,Standard,0,0,0,130.06
+PO-2026-00340,Q2,Q2,Operations,Indore,V005,Sterling Components,Industrial,47198.19,142.77,0,Standard,0,0,0,148.17
+PO-2026-00341,Q2,Q2,Operations,Pune,V002,Narmada Logistics,Logistics,38612.25,115.76,0,Standard,0,0,0,157.15
+PO-2026-00342,Q2,Q2,Manufacturing,Jabalpur,V003,Apex Electronics,Electronics,45003.08,111.99,0,Standard,0,0,0,174.61
+PO-2026-00343,Q2,Q2,Operations,Pune,V001,Arvind Industrial Supplies,Industrial,4691.91,109.09,0,Standard,0,0,0,204.69
+PO-2026-00344,Q2,Q2,Operations,Nagpur,V004,Central Office Solutions,Office,26184.0,90.01,0,Standard,0,0,0,163.1
+PO-2026-00345,Q2,Q2,Manufacturing,Pune,V002,Narmada Logistics,Logistics,20561.64,102.68,0,Standard,0,0,0,210.52
+PO-2026-00346,Q2,Q2,IT,Nagpur,V004,Central Office Solutions,Office,5167.14,435.83,177.41,Expedited,1,0,0,616.69
+PO-2026-00347,Q2,Q2,Operations,Pune,V004,Central Office Solutions,Office,47700.7,108.66,0,Standard,0,0,0,184.87
+PO-2026-00348,Q2,Q2,IT,Indore,V004,Central Office Solutions,Office,18178.86,82.16,0,Standard,0,0,0,191.2
+PO-2026-00349,Q2,Q2,IT,Indore,V003,Apex Electronics,Electronics,24080.32,93.02,0,Standard,0,0,0,176.08
+PO-2026-00350,Q2,Q2,IT,Jabalpur,V003,Apex Electronics,Electronics,40518.02,139.7,0,Standard,0,0,0,228.4
+PO-2026-00351,Q2,Q2,Manufacturing,Indore,V002,Narmada Logistics,Logistics,17413.13,89.75,0,Standard,0,0,0,177.55
+PO-2026-00352,Q2,Q2,Operations,Indore,V002,Narmada Logistics,Logistics,16778.23,92.45,0,Standard,0,0,0,154.3
+PO-2026-00353,Q2,Q2,Manufacturing,Nagpur,V005,Sterling Components,Industrial,25584.08,88.96,0,Standard,0,0,0,142.76
+PO-2026-00354,Q2,Q2,Finance,Indore,V003,Apex Electronics,Electronics,28511.25,113.64,0,Standard,0,0,0,155.59
+PO-2026-00355,Q2,Q2,Finance,Jabalpur,V003,Apex Electronics,Electronics,33289.59,114.53,0,Standard,0,0,0,151.54
+PO-2026-00356,Q2,Q2,IT,Nagpur,V003,Apex Electronics,Electronics,44945.6,123.42,0,Standard,0,0,0,229.68
+PO-2026-00357,Q2,Q2,IT,Pune,V006,BluePeak Packaging,Packaging,40203.27,95.22,0,Standard,0,0,0,167.66
+PO-2026-00358,Q2,Q2,IT,Pune,V002,Narmada Logistics,Logistics,1487.56,120.67,0,Standard,0,0,0,247.85
+PO-2026-00359,Q2,Q2,IT,Nagpur,V006,BluePeak Packaging,Packaging,12063.95,98.16,0,Standard,0,0,1,14.56
+PO-2026-00360,Q2,Q2,Finance,Pune,V001,Arvind Industrial Supplies,Industrial,28914.92,114.34,0,Standard,0,0,0,202.64
+PO-2026-00361,Q2,Q2,IT,Indore,V004,Central Office Solutions,Office,18709.39,154.84,0,Standard,0,0,0,103.67
+PO-2026-00362,Q2,Q2,Facilities,Nagpur,V002,Narmada Logistics,Logistics,34955.91,255.47,126.38,Expedited,0,0,0,174.08
+PO-2026-00363,Q2,Q2,Operations,Jabalpur,V004,Central Office Solutions,Office,13489.38,138.81,0,Standard,0,0,0,122.79
+PO-2026-00364,Q2,Q2,Operations,Nagpur,V005,Sterling Components,Industrial,26721.77,89.62,0,Standard,0,0,0,204.85
+PO-2026-00365,Q2,Q2,Operations,Indore,V001,Arvind Industrial Supplies,Industrial,30872.66,123.01,0,Standard,0,0,0,170.15
+PO-2026-00366,Q2,Q2,Facilities,Jabalpur,V005,Sterling Components,Industrial,3067.45,137.87,0,Standard,0,0,0,192.25
+PO-2026-00367,Q2,Q2,IT,Jabalpur,V005,Sterling Components,Industrial,13360.82,88.67,0,Standard,0,0,0,157.69
+PO-2026-00368,Q2,Q2,Finance,Jabalpur,V004,Central Office Solutions,Office,44306.18,154.56,0,Standard,0,0,0,182.6
+PO-2026-00369,Q2,Q2,Manufacturing,Jabalpur,V002,Narmada Logistics,Logistics,18003.48,119.62,0,Standard,0,0,0,141.07
+PO-2026-00370,Q2,Q2,Operations,Nagpur,V005,Sterling Components,Industrial,25966.02,103.23,0,Standard,0,0,0,146.69
+PO-2026-00371,Q2,Q2,Operations,Pune,V005,Sterling Components,Industrial,44989.49,133.64,0,Standard,0,0,0,196.4
+PO-2026-00372,Q2,Q2,Operations,Jabalpur,V002,Narmada Logistics,Logistics,46804.55,142.08,0,Standard,0,0,0,253.32
+PO-2026-00373,Q2,Q2,Finance,Nagpur,V005,Sterling Components,Industrial,7813.69,133.34,0,Standard,0,0,0,156.68
+PO-2026-00374,Q2,Q2,Operations,Indore,V005,Sterling Components,Industrial,12168.91,128.79,0,Standard,0,0,0,202.88
+PO-2026-00375,Q2,Q2,Finance,Pune,V003,Apex Electronics,Electronics,46575.04,143.44,0,Standard,0,0,0,175.37
+PO-2026-00376,Q2,Q2,Operations,Pune,V006,BluePeak Packaging,Packaging,34692.29,153.06,0,Standard,0,0,0,136.51
+PO-2026-00377,Q2,Q2,Facilities,Pune,V004,Central Office Solutions,Office,12988.94,120.65,0,Standard,0,0,0,203.97
+PO-2026-00378,Q2,Q2,Operations,Indore,V002,Narmada Logistics,Logistics,40792.56,259.14,128.66,Expedited,0,0,0,155.65
+PO-2026-00379,Q2,Q2,Manufacturing,Indore,V004,Central Office Solutions,Office,16863.61,295.27,141.91,Expedited,0,0,0,128.4
+PO-2026-00380,Q2,Q2,Finance,Nagpur,V006,BluePeak Packaging,Packaging,42063.57,120.29,0,Standard,0,0,0,147.88
+PO-2026-00381,Q2,Q2,Finance,Jabalpur,V006,BluePeak Packaging,Packaging,44679.11,123.2,0,Standard,0,0,0,156.74
+PO-2026-00382,Q2,Q2,Finance,Pune,V005,Sterling Components,Industrial,29399.66,112.35,0,Standard,0,0,0,135.11
+PO-2026-00383,Q2,Q2,Manufacturing,Indore,V005,Sterling Components,Industrial,7479.7,114.48,0,Standard,0,0,0,125.06
+PO-2026-00384,Q2,Q2,Finance,Nagpur,V006,BluePeak Packaging,Packaging,40468.42,108.84,0,Standard,0,0,0,187.42
+PO-2026-00385,Q2,Q2,Operations,Pune,V005,Sterling Components,Industrial,36479.77,134.22,0,Standard,0,0,0,242.76
+PO-2026-00386,Q2,Q2,Finance,Pune,V004,Central Office Solutions,Office,24549.52,81.55,0,Standard,0,0,0,195.11
+PO-2026-00387,Q2,Q2,Operations,Indore,V004,Central Office Solutions,Office,8523.39,319.48,165.53,Expedited,0,0,0,187.88
+PO-2026-00388,Q2,Q2,Operations,Jabalpur,V003,Apex Electronics,Electronics,24440.44,111.64,0,Standard,0,0,0,174.33
+PO-2026-00389,Q2,Q2,Finance,Indore,V005,Sterling Components,Industrial,39883.34,97.42,0,Standard,0,0,0,138.34
+PO-2026-00390,Q2,Q2,Manufacturing,Indore,V004,Central Office Solutions,Office,30867.92,133.23,0,Standard,0,0,0,121.68
+PO-2026-00391,Q2,Q2,Manufacturing,Nagpur,V001,Arvind Industrial Supplies,Industrial,40224.7,152.59,0,Standard,0,0,0,151.16
+PO-2026-00392,Q2,Q2,Operations,Jabalpur,V002,Narmada Logistics,Logistics,26258.51,107.01,0,Standard,0,0,0,120.4
+PO-2026-00393,Q2,Q2,Manufacturing,Jabalpur,V001,Arvind Industrial Supplies,Industrial,36250.19,81.89,0,Standard,0,0,0,141.68
+PO-2026-00394,Q2,Q2,Manufacturing,Jabalpur,V001,Arvind Industrial Supplies,Industrial,6082.11,293.66,158.87,Expedited,0,0,0,181.54
+PO-2026-00395,Q2,Q2,Finance,Jabalpur,V005,Sterling Components,Industrial,48609.41,95.52,0,Standard,0,0,0,175.64
+PO-2026-00396,Q2,Q2,Finance,Jabalpur,V004,Central Office Solutions,Office,27516.05,100.58,0,Standard,0,0,0,135.2
+PO-2026-00397,Q2,Q2,Operations,Indore,V006,BluePeak Packaging,Packaging,2155.3,118.74,0,Standard,0,0,0,193.63
+PO-2026-00398,Q2,Q2,Facilities,Pune,V005,Sterling Components,Industrial,34873.06,92.99,0,Standard,0,0,0,138.48
+PO-2026-00399,Q2,Q2,Manufacturing,Indore,V003,Apex Electronics,Electronics,10789.16,86.55,0,Standard,0,0,0,196.77
+PO-2026-00400,Q2,Q2,Manufacturing,Indore,V002,Narmada Logistics,Logistics,32403.12,93.38,0,Standard,0,0,0,169.15
+PO-2026-00401,Q2,Q2,Manufacturing,Jabalpur,V006,BluePeak Packaging,Packaging,16067.91,184.63,0,Standard,0,1,0,272.24
+PO-2026-00402,Q2,Q2,Manufacturing,Nagpur,V004,Central Office Solutions,Office,1638.49,195.44,0,Standard,0,1,0,210.29
+PO-2026-00403,Q2,Q2,Facilities,Pune,V003,Apex Electronics,Electronics,16173.0,253.85,0,Standard,0,1,0,225.3
+PO-2026-00404,Q2,Q2,Finance,Pune,V005,Sterling Components,Industrial,42504.98,230.9,84.05,Expedited,0,0,0,178.84
+PO-2026-00405,Q2,Q2,IT,Indore,V005,Sterling Components,Industrial,3337.18,122.24,0,Standard,0,0,0,169.4
+PO-2026-00406,Q2,Q2,Operations,Pune,V006,BluePeak Packaging,Packaging,30920.27,110.18,0,Standard,0,0,1,11.14
+PO-2026-00407,Q2,Q2,IT,Pune,V002,Narmada Logistics,Logistics,20098.89,131.64,0,Standard,0,0,0,172.0
+PO-2026-00408,Q2,Q2,Finance,Indore,V001,Arvind Industrial Supplies,Industrial,14229.57,91.25,0,Standard,0,0,0,167.63
+PO-2026-00409,Q2,Q2,IT,Indore,V004,Central Office Solutions,Office,13747.53,98.48,0,Standard,0,0,0,232.86
+PO-2026-00410,Q2,Q2,Manufacturing,Indore,V004,Central Office Solutions,Office,31005.92,153.33,0,Standard,0,0,0,143.94
+PO-2026-00411,Q2,Q2,Manufacturing,Pune,V005,Sterling Components,Industrial,3805.54,109.63,0,Standard,0,0,0,211.55
+PO-2026-00412,Q2,Q2,Manufacturing,Jabalpur,V001,Arvind Industrial Supplies,Industrial,36540.24,89.33,0,Standard,0,0,0,179.5
+PO-2026-00413,Q2,Q2,Facilities,Indore,V005,Sterling Components,Industrial,15255.85,134.94,0,Standard,0,0,0,237.93
+PO-2026-00414,Q2,Q2,Operations,Indore,V003,Apex Electronics,Electronics,47059.29,114.65,0,Standard,0,0,0,99.88
+PO-2026-00415,Q2,Q2,Operations,Pune,V002,Narmada Logistics,Logistics,6483.45,146.4,0,Standard,0,0,0,196.41
+PO-2026-00416,Q2,Q2,Finance,Pune,V005,Sterling Components,Industrial,31163.97,109.79,0,Standard,0,0,0,158.84
+PO-2026-00417,Q2,Q2,Facilities,Jabalpur,V002,Narmada Logistics,Logistics,49233.32,208.9,89.38,Expedited,0,0,0,186.65
+PO-2026-00418,Q2,Q2,Operations,Indore,V004,Central Office Solutions,Office,11074.74,421.78,173.16,Expedited,1,0,0,493.2
+PO-2026-00419,Q2,Q2,Manufacturing,Nagpur,V003,Apex Electronics,Electronics,3371.22,169.57,84.55,Expedited,0,0,0,148.02
+PO-2026-00420,Q2,Q2,Operations,Nagpur,V004,Central Office Solutions,Office,48407.09,113.58,0,Standard,0,0,0,142.95
+PO-2026-00421,Q2,Q2,Finance,Jabalpur,V002,Narmada Logistics,Logistics,30578.28,103.41,0,Standard,0,0,0,162.06
+PO-2026-00422,Q2,Q2,Manufacturing,Indore,V003,Apex Electronics,Electronics,6978.77,127.4,0,Standard,0,0,0,248.03
+PO-2026-00423,Q2,Q2,Finance,Nagpur,V002,Narmada Logistics,Logistics,13165.1,154.74,0,Standard,0,0,0,223.84
+PO-2026-00424,Q2,Q2,Manufacturing,Nagpur,V003,Apex Electronics,Electronics,15063.84,149.44,68.21,Expedited,0,0,0,158.6
+PO-2026-00425,Q2,Q2,IT,Nagpur,V001,Arvind Industrial Supplies,Industrial,22884.17,144.63,0,Standard,0,0,0,192.1
+PO-2026-00426,Q2,Q2,Finance,Nagpur,V005,Sterling Components,Industrial,3012.57,88.08,0,Standard,0,0,0,225.32
+PO-2026-00427,Q2,Q2,Manufacturing,Pune,V003,Apex Electronics,Electronics,9011.93,114.95,0,Standard,0,0,0,180.33
+PO-2026-00428,Q2,Q2,Operations,Jabalpur,V001,Arvind Industrial Supplies,Industrial,42997.27,95.0,0,Standard,0,0,0,189.5
+PO-2026-00429,Q2,Q2,IT,Jabalpur,V004,Central Office Solutions,Office,15901.71,135.27,0,Standard,0,0,0,246.98
+PO-2026-00430,Q2,Q2,Manufacturing,Indore,V005,Sterling Components,Industrial,26404.96,103.04,0,Standard,0,0,0,203.79
+PO-2026-00431,Q2,Q2,Finance,Pune,V003,Apex Electronics,Electronics,13702.0,118.91,0,Standard,0,0,0,223.83
+PO-2026-00432,Q2,Q2,Manufacturing,Indore,V004,Central Office Solutions,Office,12727.59,102.13,0,Standard,0,0,0,86.84
+PO-2026-00433,Q2,Q2,Operations,Nagpur,V002,Narmada Logistics,Logistics,24035.1,148.0,66.47,Expedited,0,0,0,191.68
+PO-2026-00434,Q2,Q2,Manufacturing,Indore,V006,BluePeak Packaging,Packaging,32788.9,120.92,0,Standard,0,0,0,190.93
+PO-2026-00435,Q2,Q2,IT,Pune,V002,Narmada Logistics,Logistics,49253.3,161.12,0,Standard,0,1,0,239.62
+PO-2026-00436,Q2,Q2,Facilities,Indore,V004,Central Office Solutions,Office,29716.2,113.22,0,Standard,0,0,0,226.96
+PO-2026-00437,Q2,Q2,Operations,Pune,V002,Narmada Logistics,Logistics,15860.07,172.01,67.74,Expedited,0,0,0,182.81
+PO-2026-00438,Q2,Q2,Operations,Indore,V005,Sterling Components,Industrial,44510.85,140.49,0,Standard,0,0,0,147.72
+PO-2026-00439,Q2,Q2,Manufacturing,Jabalpur,V003,Apex Electronics,Electronics,32156.52,114.94,0,Standard,0,0,0,154.18
+PO-2026-00440,Q2,Q2,Manufacturing,Jabalpur,V002,Narmada Logistics,Logistics,15633.44,138.99,0,Standard,0,0,0,208.93
+PO-2026-00441,Q2,Q2,Operations,Jabalpur,V003,Apex Electronics,Electronics,24161.96,141.01,0,Standard,0,0,0,227.09
+PO-2026-00442,Q2,Q2,Operations,Pune,V006,BluePeak Packaging,Packaging,5906.84,108.26,0,Standard,0,0,0,150.53
+PO-2026-00443,Q2,Q2,IT,Indore,V006,BluePeak Packaging,Packaging,23798.74,149.65,0,Standard,0,0,0,103.25
+PO-2026-00444,Q2,Q2,Manufacturing,Pune,V003,Apex Electronics,Electronics,38719.53,144.98,0,Standard,0,0,0,137.07
+PO-2026-00445,Q2,Q2,Manufacturing,Jabalpur,V005,Sterling Components,Industrial,18790.03,83.28,0,Standard,0,0,0,140.98
+PO-2026-00446,Q2,Q2,Finance,Pune,V003,Apex Electronics,Electronics,8126.7,249.7,154.12,Expedited,0,0,0,146.97
+PO-2026-00447,Q2,Q2,Manufacturing,Indore,V001,Arvind Industrial Supplies,Industrial,22567.44,125.5,0,Standard,0,0,0,226.19
+PO-2026-00448,Q2,Q2,Finance,Nagpur,V002,Narmada Logistics,Logistics,46319.2,344.61,82.56,Expedited,1,0,0,327.66
+PO-2026-00449,Q2,Q2,Finance,Nagpur,V003,Apex Electronics,Electronics,7115.37,244.6,155.81,Expedited,0,0,0,260.18
+PO-2026-00450,Q2,Q2,Finance,Jabalpur,V001,Arvind Industrial Supplies,Industrial,47687.14,252.43,147.68,Expedited,0,0,0,193.12
+PO-2026-00451,Q2,Q2,IT,Nagpur,V004,Central Office Solutions,Office,34168.47,260.23,0,Standard,1,0,0,463.32
+PO-2026-00452,Q2,Q2,Manufacturing,Jabalpur,V001,Arvind Industrial Supplies,Industrial,29152.71,101.85,0,Standard,0,0,0,162.99
+PO-2026-00453,Q2,Q2,Finance,Pune,V002,Narmada Logistics,Logistics,31214.1,90.24,0,Standard,0,0,0,146.92
+PO-2026-00454,Q2,Q2,IT,Jabalpur,V005,Sterling Components,Industrial,6264.62,119.18,0,Standard,0,0,0,147.51
+PO-2026-00455,Q2,Q2,IT,Pune,V004,Central Office Solutions,Office,21606.63,136.0,0,Standard,0,1,0,252.95
+PO-2026-00456,Q2,Q2,Finance,Jabalpur,V001,Arvind Industrial Supplies,Industrial,8179.11,190.32,0,Standard,0,1,0,293.04
+PO-2026-00457,Q2,Q2,Facilities,Pune,V005,Sterling Components,Industrial,44488.9,116.91,0,Standard,0,1,0,297.19
+PO-2026-00458,Q2,Q2,Manufacturing,Pune,V001,Arvind Industrial Supplies,Industrial,42152.2,82.22,0,Standard,0,0,0,182.43
+PO-2026-00459,Q2,Q2,Manufacturing,Indore,V003,Apex Electronics,Electronics,38964.34,95.28,0,Standard,0,0,0,216.46
+PO-2026-00460,Q2,Q2,Manufacturing,Indore,V002,Narmada Logistics,Logistics,18834.27,149.93,0,Standard,0,0,0,144.18
+PO-2026-00461,Q2,Q2,Finance,Pune,V004,Central Office Solutions,Office,9187.71,284.16,143.63,Expedited,0,0,0,141.93
+PO-2026-00462,Q2,Q2,IT,Indore,V006,BluePeak Packaging,Packaging,13165.04,81.32,0,Standard,0,0,0,222.53
+PO-2026-00463,Q2,Q2,Operations,Pune,V002,Narmada Logistics,Logistics,7948.58,150.27,0,Standard,0,0,0,106.95
+PO-2026-00464,Q2,Q2,Manufacturing,Jabalpur,V006,BluePeak Packaging,Packaging,45019.68,82.89,0,Standard,0,0,0,139.86
+PO-2026-00465,Q2,Q2,Operations,Indore,V004,Central Office Solutions,Office,35984.97,96.38,0,Standard,0,0,0,138.0
+PO-2026-00466,Q2,Q2,IT,Jabalpur,V006,BluePeak Packaging,Packaging,3083.0,150.39,0,Standard,0,0,0,148.94
+PO-2026-00467,Q2,Q2,Manufacturing,Pune,V001,Arvind Industrial Supplies,Industrial,19989.25,113.63,0,Standard,0,0,0,330.09
+PO-2026-00468,Q2,Q2,Facilities,Pune,V003,Apex Electronics,Electronics,33323.17,118.17,0,Standard,0,0,0,148.63
+PO-2026-00469,Q2,Q2,Manufacturing,Jabalpur,V004,Central Office Solutions,Office,27778.48,93.26,0,Standard,0,0,0,155.87
+PO-2026-00470,Q2,Q2,Operations,Indore,V006,BluePeak Packaging,Packaging,15480.53,121.52,0,Standard,0,0,0,159.75
+PO-2026-00471,Q2,Q2,Manufacturing,Jabalpur,V005,Sterling Components,Industrial,23930.24,194.28,62.24,Expedited,0,0,0,207.78
+PO-2026-00472,Q2,Q2,IT,Nagpur,V002,Narmada Logistics,Logistics,23454.95,118.15,0,Standard,0,0,0,193.61
+PO-2026-00473,Q2,Q2,Finance,Jabalpur,V004,Central Office Solutions,Office,17972.86,126.94,0,Standard,0,0,0,139.99
+PO-2026-00474,Q2,Q2,Operations,Pune,V001,Arvind Industrial Supplies,Industrial,11377.08,148.26,0,Standard,0,0,0,156.81
+PO-2026-00475,Q2,Q2,Manufacturing,Indore,V001,Arvind Industrial Supplies,Industrial,7535.9,132.46,0,Standard,0,0,0,152.53
+PO-2026-00476,Q2,Q2,Operations,Jabalpur,V003,Apex Electronics,Electronics,36856.19,261.98,165.46,Expedited,0,0,0,200.57
+PO-2026-00477,Q2,Q2,Operations,Jabalpur,V002,Narmada Logistics,Logistics,49422.59,134.65,0,Standard,0,0,0,158.7
+PO-2026-00478,Q2,Q2,Operations,Pune,V004,Central Office Solutions,Office,43208.12,250.55,162.83,Expedited,0,0,0,196.17
+PO-2026-00479,Q2,Q2,IT,Nagpur,V006,BluePeak Packaging,Packaging,17217.89,89.25,0,Standard,0,0,0,173.18
+PO-2026-00480,Q2,Q2,Operations,Indore,V001,Arvind Industrial Supplies,Industrial,12967.79,92.4,0,Standard,0,0,0,163.72
+PO-2026-00481,Q2,Q2,Manufacturing,Pune,V005,Sterling Components,Industrial,1172.89,329.39,179.29,Expedited,0,0,0,253.16
+PO-2026-00482,Q2,Q2,Operations,Nagpur,V004,Central Office Solutions,Office,15013.37,151.95,0,Standard,0,0,0,171.44
+PO-2026-00483,Q2,Q2,Facilities,Indore,V002,Narmada Logistics,Logistics,17159.05,214.54,0,Standard,0,1,0,265.13
+PO-2026-00484,Q2,Q2,IT,Nagpur,V001,Arvind Industrial Supplies,Industrial,41697.19,147.98,0,Standard,0,0,0,115.04
+PO-2026-00485,Q2,Q2,Manufacturing,Nagpur,V005,Sterling Components,Industrial,23017.38,141.83,0,Standard,0,0,0,175.1
+PO-2026-00486,Q2,Q2,Manufacturing,Jabalpur,V004,Central Office Solutions,Office,27242.74,128.6,0,Standard,0,0,0,130.97
+PO-2026-00487,Q2,Q2,Manufacturing,Indore,V001,Arvind Industrial Supplies,Industrial,26600.11,94.88,0,Standard,0,0,0,139.3
+PO-2026-00488,Q2,Q2,Operations,Indore,V006,BluePeak Packaging,Packaging,5449.16,125.55,0,Standard,0,0,0,165.9
+PO-2026-00489,Q2,Q2,IT,Jabalpur,V006,BluePeak Packaging,Packaging,7695.17,277.9,126.96,Expedited,0,0,0,238.91
+PO-2026-00490,Q2,Q2,IT,Nagpur,V001,Arvind Industrial Supplies,Industrial,49141.51,84.9,0,Standard,0,0,0,200.11
+PO-2026-00491,Q2,Q2,Operations,Nagpur,V001,Arvind Industrial Supplies,Industrial,49639.82,195.64,77.78,Expedited,0,0,0,195.94
+PO-2026-00492,Q2,Q2,Facilities,Jabalpur,V005,Sterling Components,Industrial,49927.24,105.65,0,Standard,0,0,0,169.18
+PO-2026-00493,Q2,Q2,Finance,Indore,V003,Apex Electronics,Electronics,21910.14,144.67,0,Standard,0,0,1,8.89
+PO-2026-00494,Q2,Q2,Finance,Nagpur,V002,Narmada Logistics,Logistics,30947.65,89.75,0,Standard,0,0,0,140.01
+PO-2026-00495,Q2,Q2,Operations,Nagpur,V006,BluePeak Packaging,Packaging,37104.78,123.01,0,Standard,0,0,0,182.72
+PO-2026-00496,Q2,Q2,Manufacturing,Pune,V001,Arvind Industrial Supplies,Industrial,32064.09,152.46,0,Standard,0,0,0,144.59
+PO-2026-00497,Q2,Q2,Manufacturing,Nagpur,V004,Central Office Solutions,Office,27573.89,88.07,0,Standard,0,0,0,144.13
+PO-2026-00498,Q2,Q2,Operations,Nagpur,V001,Arvind Industrial Supplies,Industrial,37446.03,141.0,0,Standard,0,0,1,14.11
+PO-2026-00499,Q2,Q2,Facilities,Indore,V001,Arvind Industrial Supplies,Industrial,23678.78,121.88,0,Standard,0,0,0,195.15
+PO-2026-00500,Q2,Q2,Finance,Nagpur,V001,Arvind Industrial Supplies,Industrial,30781.54,154.16,0,Standard,0,0,1,11.55
+PO-2026-00501,Q2,Q2,Finance,Nagpur,V001,Arvind Industrial Supplies,Industrial,21024.34,115.34,0,Standard,0,0,0,200.5
+PO-2026-00502,Q2,Q2,Finance,Pune,V004,Central Office Solutions,Office,41927.21,114.31,0,Standard,0,0,0,107.26
+PO-2026-00503,Q2,Q2,Manufacturing,Nagpur,V003,Apex Electronics,Electronics,10527.0,237.09,145.9,Expedited,0,0,0,175.32
+PO-2026-00504,Q2,Q2,IT,Nagpur,V001,Arvind Industrial Supplies,Industrial,43962.56,343.82,147.94,Expedited,0,1,0,272.95
+PO-2026-00505,Q2,Q2,Finance,Nagpur,V002,Narmada Logistics,Logistics,12421.74,140.33,0,Standard,0,0,0,167.54
+PO-2026-00506,Q2,Q2,Operations,Jabalpur,V004,Central Office Solutions,Office,20869.04,117.14,0,Standard,0,0,0,227.75
+PO-2026-00507,Q2,Q2,Manufacturing,Nagpur,V002,Narmada Logistics,Logistics,3678.91,115.4,0,Standard,0,0,0,189.71
+PO-2026-00508,Q2,Q2,Manufacturing,Pune,V005,Sterling Components,Industrial,40233.7,214.21,94.64,Expedited,0,0,0,157.27
+PO-2026-00509,Q2,Q2,Finance,Pune,V004,Central Office Solutions,Office,32510.66,90.84,0,Standard,0,0,0,168.54
+PO-2026-00510,Q2,Q2,Manufacturing,Indore,V005,Sterling Components,Industrial,27032.15,243.03,97.59,Expedited,0,0,0,164.96
+PO-2026-00511,Q2,Q2,Operations,Pune,V003,Apex Electronics,Electronics,41619.58,115.02,0,Standard,0,0,0,162.27
+PO-2026-00512,Q2,Q2,Facilities,Pune,V005,Sterling Components,Industrial,3992.68,117.53,0,Standard,0,0,0,202.5
+PO-2026-00513,Q2,Q2,IT,Pune,V005,Sterling Components,Industrial,29215.75,134.54,0,Standard,0,0,0,147.08
+PO-2026-00514,Q2,Q2,Operations,Nagpur,V006,BluePeak Packaging,Packaging,7401.06,148.14,0,Standard,0,0,0,168.17
+PO-2026-00515,Q2,Q2,Operations,Jabalpur,V003,Apex Electronics,Electronics,20007.65,142.07,0,Standard,0,0,0,199.71
+PO-2026-00516,Q2,Q2,Operations,Indore,V004,Central Office Solutions,Office,22869.46,122.61,0,Standard,0,0,0,97.41
+PO-2026-00517,Q2,Q2,Operations,Indore,V001,Arvind Industrial Supplies,Industrial,46089.79,153.11,0,Standard,0,0,0,199.06
+PO-2026-00518,Q2,Q2,Operations,Nagpur,V001,Arvind Industrial Supplies,Industrial,2047.27,104.42,0,Standard,0,0,0,142.93
+PO-2026-00519,Q2,Q2,Facilities,Pune,V003,Apex Electronics,Electronics,34562.0,165.51,69.97,Expedited,0,0,0,193.63
+PO-2026-00520,Q2,Q2,Manufacturing,Pune,V006,BluePeak Packaging,Packaging,11239.91,148.57,0,Standard,0,0,0,188.05
+PO-2026-00521,Q2,Q2,Finance,Indore,V001,Arvind Industrial Supplies,Industrial,23852.81,169.17,85.52,Expedited,0,0,0,158.39
+PO-2026-00522,Q2,Q2,Operations,Indore,V005,Sterling Components,Industrial,34544.38,93.88,0,Standard,0,0,0,216.98
+PO-2026-00523,Q2,Q2,Operations,Pune,V002,Narmada Logistics,Logistics,42176.05,235.64,99.12,Expedited,0,0,0,192.89
+PO-2026-00524,Q2,Q2,Finance,Nagpur,V001,Arvind Industrial Supplies,Industrial,19611.04,127.08,0,Standard,0,0,0,153.45
+PO-2026-00525,Q2,Q2,Operations,Pune,V002,Narmada Logistics,Logistics,9489.56,121.05,0,Standard,0,0,0,136.56
+PO-2026-00526,Q2,Q2,Manufacturing,Indore,V004,Central Office Solutions,Office,18155.6,81.61,0,Standard,0,0,0,230.06
+PO-2026-00527,Q2,Q2,Operations,Indore,V002,Narmada Logistics,Logistics,27913.35,92.53,0,Standard,0,0,1,9.15
+PO-2026-00528,Q2,Q2,IT,Indore,V004,Central Office Solutions,Office,9482.97,329.35,0,Standard,1,0,0,323.44
+PO-2026-00529,Q2,Q2,Manufacturing,Jabalpur,V006,BluePeak Packaging,Packaging,43805.56,119.96,0,Standard,0,0,0,193.9
+PO-2026-00530,Q2,Q2,Manufacturing,Jabalpur,V004,Central Office Solutions,Office,43519.83,296.96,142.05,Expedited,0,0,0,164.15
+PO-2026-00531,Q2,Q2,Operations,Nagpur,V001,Arvind Industrial Supplies,Industrial,45887.99,84.7,0,Standard,0,0,0,139.31
+PO-2026-00532,Q2,Q2,Operations,Nagpur,V001,Arvind Industrial Supplies,Industrial,19492.47,87.06,0,Standard,0,0,0,122.39
+PO-2026-00533,Q2,Q2,Manufacturing,Pune,V002,Narmada Logistics,Logistics,19024.4,210.52,0,Standard,0,1,0,229.97
+PO-2026-00534,Q2,Q2,Manufacturing,Pune,V006,BluePeak Packaging,Packaging,10108.3,206.28,60.36,Expedited,0,0,0,212.19
+PO-2026-00535,Q2,Q2,Finance,Indore,V002,Narmada Logistics,Logistics,31179.86,269.09,165.37,Expedited,0,0,0,199.51
+PO-2026-00536,Q2,Q2,IT,Nagpur,V001,Arvind Industrial Supplies,Industrial,32320.92,123.45,0,Standard,0,0,0,192.89
+PO-2026-00537,Q2,Q2,Manufacturing,Indore,V001,Arvind Industrial Supplies,Industrial,11527.65,112.64,0,Standard,0,0,0,206.23
+PO-2026-00538,Q2,Q2,Operations,Jabalpur,V001,Arvind Industrial Supplies,Industrial,11488.87,273.82,165.2,Expedited,0,0,1,11.04
+PO-2026-00539,Q2,Q2,IT,Nagpur,V003,Apex Electronics,Electronics,41637.75,91.9,0,Standard,0,0,1,15.08
+PO-2026-00540,Q2,Q2,IT,Nagpur,V005,Sterling Components,Industrial,17364.59,99.21,0,Standard,0,0,0,225.45
+PO-2026-00541,Q2,Q2,Operations,Indore,V003,Apex Electronics,Electronics,42793.19,216.77,86.24,Expedited,0,0,0,116.66
+PO-2026-00542,Q2,Q2,Operations,Nagpur,V001,Arvind Industrial Supplies,Industrial,43806.78,285.28,136.36,Expedited,0,0,0,152.75
+PO-2026-00543,Q2,Q2,Operations,Jabalpur,V003,Apex Electronics,Electronics,44784.92,104.82,0,Standard,0,0,0,142.32
+PO-2026-00544,Q2,Q2,Operations,Indore,V005,Sterling Components,Industrial,45108.81,238.52,104.25,Expedited,0,0,0,204.87
+PO-2026-00545,Q2,Q2,Operations,Nagpur,V004,Central Office Solutions,Office,49577.28,144.08,0,Standard,0,0,0,171.92
+PO-2026-00546,Q2,Q2,Operations,Jabalpur,V006,BluePeak Packaging,Packaging,37287.34,108.38,0,Standard,0,0,0,164.7
+PO-2026-00547,Q2,Q2,Operations,Pune,V004,Central Office Solutions,Office,24445.19,129.12,0,Standard,0,0,0,194.77
+PO-2026-00548,Q2,Q2,Manufacturing,Jabalpur,V004,Central Office Solutions,Office,42230.19,113.73,0,Standard,0,0,0,146.47
+PO-2026-00549,Q2,Q2,Finance,Jabalpur,V001,Arvind Industrial Supplies,Industrial,44032.87,117.15,0,Standard,0,0,0,183.48
+PO-2026-00550,Q2,Q2,IT,Pune,V005,Sterling Components,Industrial,19835.88,135.78,0,Standard,0,0,0,184.39
+PO-2026-00551,Q2,Q2,Manufacturing,Nagpur,V006,BluePeak Packaging,Packaging,30166.86,150.62,0,Standard,0,0,0,176.52
+PO-2026-00552,Q2,Q2,Facilities,Indore,V002,Narmada Logistics,Logistics,9611.42,262.84,161.47,Expedited,0,0,0,138.21
+PO-2026-00553,Q2,Q2,Finance,Pune,V003,Apex Electronics,Electronics,4358.42,142.75,0,Standard,0,0,0,172.22
+PO-2026-00554,Q2,Q2,Finance,Pune,V003,Apex Electronics,Electronics,46428.55,243.38,161.6,Expedited,0,0,0,146.06
+PO-2026-00555,Q2,Q2,Manufacturing,Indore,V002,Narmada Logistics,Logistics,36483.75,87.93,0,Standard,0,0,0,229.9
+PO-2026-00556,Q2,Q2,Operations,Nagpur,V004,Central Office Solutions,Office,41311.46,143.02,0,Standard,0,0,0,183.57
+PO-2026-00557,Q2,Q2,Manufacturing,Nagpur,V001,Arvind Industrial Supplies,Industrial,40786.09,152.29,0,Standard,0,0,0,165.37
+PO-2026-00558,Q2,Q2,Operations,Nagpur,V005,Sterling Components,Industrial,12575.56,85.39,0,Standard,0,0,0,190.83
+PO-2026-00559,Q2,Q2,Facilities,Pune,V004,Central Office Solutions,Office,35400.41,84.25,0,Standard,0,0,0,157.47
+PO-2026-00560,Q2,Q2,Facilities,Pune,V006,BluePeak Packaging,Packaging,36780.83,101.77,0,Standard,0,0,0,218.09
+PO-2026-00561,Q2,Q2,Manufacturing,Jabalpur,V005,Sterling Components,Industrial,10219.68,149.45,0,Standard,0,0,0,188.26
+PO-2026-00562,Q2,Q2,IT,Jabalpur,V002,Narmada Logistics,Logistics,21226.88,142.48,0,Standard,0,0,0,220.02
+PO-2026-00563,Q2,Q2,IT,Jabalpur,V004,Central Office Solutions,Office,39022.33,148.33,0,Standard,0,0,0,175.01
+PO-2026-00564,Q2,Q2,Manufacturing,Indore,V001,Arvind Industrial Supplies,Industrial,28407.46,136.44,0,Standard,0,0,0,175.68
+PO-2026-00565,Q2,Q2,Manufacturing,Indore,V001,Arvind Industrial Supplies,Industrial,44286.69,90.42,0,Standard,0,0,0,185.95
+PO-2026-00566,Q2,Q2,Finance,Nagpur,V006,BluePeak Packaging,Packaging,26567.31,145.77,0,Standard,0,0,0,187.45
+PO-2026-00567,Q2,Q2,Manufacturing,Jabalpur,V004,Central Office Solutions,Office,38286.02,333.3,82.17,Expedited,1,0,0,380.09
+PO-2026-00568,Q2,Q2,Manufacturing,Nagpur,V001,Arvind Industrial Supplies,Industrial,21500.94,234.47,0,Standard,1,0,0,605.29
+PO-2026-00569,Q2,Q2,Manufacturing,Pune,V001,Arvind Industrial Supplies,Industrial,35722.89,151.08,0,Standard,0,0,0,284.59
+PO-2026-00570,Q2,Q2,IT,Nagpur,V002,Narmada Logistics,Logistics,36516.36,121.29,0,Standard,0,0,0,153.66
+PO-2026-00571,Q2,Q2,Finance,Jabalpur,V002,Narmada Logistics,Logistics,33782.4,151.74,0,Standard,0,0,0,174.11
+PO-2026-00572,Q2,Q2,Facilities,Jabalpur,V006,BluePeak Packaging,Packaging,33821.69,152.89,0,Standard,0,0,0,202.17
+PO-2026-00573,Q2,Q2,Operations,Nagpur,V001,Arvind Industrial Supplies,Industrial,34201.69,247.08,125.46,Expedited,0,0,0,167.0
+PO-2026-00574,Q2,Q2,Manufacturing,Indore,V002,Narmada Logistics,Logistics,36400.05,129.7,0,Standard,0,0,0,162.61
+PO-2026-00575,Q2,Q2,Finance,Indore,V001,Arvind Industrial Supplies,Industrial,18938.63,91.76,0,Standard,0,0,0,142.97
+PO-2026-00576,Q2,Q2,Manufacturing,Jabalpur,V004,Central Office Solutions,Office,18272.44,103.46,0,Standard,0,0,0,177.72
+PO-2026-00577,Q2,Q2,Operations,Jabalpur,V005,Sterling Components,Industrial,29881.09,103.85,0,Standard,0,0,0,171.36
+PO-2026-00578,Q2,Q2,IT,Jabalpur,V005,Sterling Components,Industrial,4356.49,198.72,88.7,Expedited,0,0,0,255.81
+PO-2026-00579,Q2,Q2,Finance,Nagpur,V001,Arvind Industrial Supplies,Industrial,7521.91,96.42,0,Standard,0,0,0,142.79
+PO-2026-00580,Q2,Q2,Operations,Indore,V006,BluePeak Packaging,Packaging,46834.99,150.17,0,Standard,0,0,0,162.5
+PO-2026-00581,Q2,Q2,Manufacturing,Indore,V001,Arvind Industrial Supplies,Industrial,6087.9,104.57,0,Standard,0,0,0,241.45
+PO-2026-00582,Q2,Q2,Manufacturing,Jabalpur,V001,Arvind Industrial Supplies,Industrial,21493.91,148.23,0,Standard,0,0,0,243.13
+PO-2026-00583,Q2,Q2,Finance,Jabalpur,V003,Apex Electronics,Electronics,39222.84,114.26,0,Standard,0,0,0,140.41
+PO-2026-00584,Q2,Q2,Manufacturing,Jabalpur,V006,BluePeak Packaging,Packaging,44176.56,156.32,65.99,Expedited,0,0,1,14.88
+PO-2026-00585,Q2,Q2,Operations,Jabalpur,V003,Apex Electronics,Electronics,26794.47,196.54,65.02,Expedited,0,0,0,191.08
+PO-2026-00586,Q2,Q2,Finance,Jabalpur,V001,Arvind Industrial Supplies,Industrial,13840.75,131.69,0,Standard,0,0,0,161.88
+PO-2026-00587,Q2,Q2,Operations,Indore,V001,Arvind Industrial Supplies,Industrial,10055.35,120.43,0,Standard,0,0,0,174.3
+PO-2026-00588,Q2,Q2,Facilities,Indore,V003,Apex Electronics,Electronics,41947.96,82.39,0,Standard,0,0,0,136.65
+PO-2026-00589,Q2,Q2,Manufacturing,Pune,V006,BluePeak Packaging,Packaging,23184.32,193.13,90.55,Expedited,0,0,0,158.25
+PO-2026-00590,Q2,Q2,IT,Indore,V002,Narmada Logistics,Logistics,38223.68,94.47,0,Standard,0,0,0,158.02
+PO-2026-00591,Q2,Q2,Manufacturing,Jabalpur,V001,Arvind Industrial Supplies,Industrial,30786.2,150.71,0,Standard,0,0,0,187.43
+PO-2026-00592,Q2,Q2,Manufacturing,Pune,V002,Narmada Logistics,Logistics,29204.81,195.44,106.38,Expedited,0,0,0,206.56
+PO-2026-00593,Q2,Q2,Operations,Pune,V004,Central Office Solutions,Office,35067.06,141.0,0,Standard,0,0,0,170.98
+PO-2026-00594,Q2,Q2,Finance,Pune,V005,Sterling Components,Industrial,2213.91,143.73,0,Standard,0,0,0,194.67
+PO-2026-00595,Q2,Q2,IT,Indore,V002,Narmada Logistics,Logistics,17236.96,81.35,0,Standard,0,0,0,215.12
+PO-2026-00596,Q2,Q2,Manufacturing,Pune,V003,Apex Electronics,Electronics,49519.61,212.81,132.57,Expedited,0,0,0,168.62
+PO-2026-00597,Q2,Q2,Operations,Pune,V006,BluePeak Packaging,Packaging,5345.89,145.59,0,Standard,0,0,0,194.4
+PO-2026-00598,Q2,Q2,Manufacturing,Jabalpur,V004,Central Office Solutions,Office,25621.36,102.02,0,Standard,0,0,0,194.57
+PO-2026-00599,Q2,Q2,IT,Nagpur,V003,Apex Electronics,Electronics,13642.9,132.16,0,Standard,0,0,0,136.58
+PO-2026-00600,Q2,Q2,Finance,Pune,V004,Central Office Solutions,Office,10188.54,103.28,0,Standard,0,0,0,142.38
+PO-2026-00601,Q2,Q2,Facilities,Indore,V004,Central Office Solutions,Office,41301.33,111.35,0,Standard,0,0,0,258.85
+PO-2026-00602,Q2,Q2,Finance,Jabalpur,V003,Apex Electronics,Electronics,32424.73,269.26,156.37,Expedited,0,0,0,114.62
+PO-2026-00603,Q2,Q2,Facilities,Jabalpur,V004,Central Office Solutions,Office,25083.18,117.14,0,Standard,0,0,0,173.18
+PO-2026-00604,Q2,Q2,IT,Pune,V006,BluePeak Packaging,Packaging,20517.16,89.44,0,Standard,0,0,0,134.52
+PO-2026-00605,Q2,Q2,Manufacturing,Indore,V001,Arvind Industrial Supplies,Industrial,32324.22,141.65,0,Standard,0,0,0,170.96
+PO-2026-00606,Q2,Q2,Finance,Pune,V006,BluePeak Packaging,Packaging,41463.98,159.6,70.57,Expedited,0,0,0,187.55
+PO-2026-00607,Q2,Q2,Manufacturing,Jabalpur,V006,BluePeak Packaging,Packaging,10005.91,140.99,0,Standard,0,0,0,136.34
+PO-2026-00608,Q2,Q2,Operations,Indore,V004,Central Office Solutions,Office,33494.03,152.22,0,Standard,0,0,1,12.55
+PO-2026-00609,Q2,Q2,IT,Indore,V002,Narmada Logistics,Logistics,19627.25,119.38,0,Standard,0,0,0,172.86
+PO-2026-00610,Q2,Q2,Facilities,Pune,V005,Sterling Components,Industrial,14400.91,142.77,0,Standard,0,0,0,193.41
+PO-2026-00611,Q2,Q2,IT,Pune,V004,Central Office Solutions,Office,12830.49,89.57,0,Standard,0,0,0,158.03
+PO-2026-00612,Q2,Q2,IT,Indore,V003,Apex Electronics,Electronics,47549.37,83.78,0,Standard,0,0,0,161.8
+PO-2026-00613,Q2,Q2,IT,Indore,V001,Arvind Industrial Supplies,Industrial,47387.19,93.02,0,Standard,0,0,0,213.34
+PO-2026-00614,Q2,Q2,Manufacturing,Jabalpur,V001,Arvind Industrial Supplies,Industrial,41301.1,122.9,0,Standard,0,0,0,230.23
+PO-2026-00615,Q2,Q2,Operations,Jabalpur,V001,Arvind Industrial Supplies,Industrial,42086.33,152.87,0,Standard,0,0,0,172.35
+PO-2026-00616,Q2,Q2,IT,Jabalpur,V001,Arvind Industrial Supplies,Industrial,48855.83,99.53,0,Standard,0,0,0,225.14
+PO-2026-00617,Q2,Q2,Operations,Pune,V001,Arvind Industrial Supplies,Industrial,3059.56,186.67,0,Standard,0,1,0,242.62
+PO-2026-00618,Q2,Q2,Facilities,Nagpur,V001,Arvind Industrial Supplies,Industrial,16299.53,149.89,0,Standard,0,0,0,181.49
+PO-2026-00619,Q2,Q2,Operations,Pune,V005,Sterling Components,Industrial,28386.97,148.23,0,Standard,0,0,0,119.3
+PO-2026-00620,Q2,Q2,Manufacturing,Jabalpur,V006,BluePeak Packaging,Packaging,37157.6,198.13,0,Standard,0,1,0,365.27
+PO-2026-00621,Q2,Q2,Operations,Jabalpur,V003,Apex Electronics,Electronics,1395.8,150.87,0,Standard,0,0,0,177.3
+PO-2026-00622,Q2,Q2,Finance,Pune,V003,Apex Electronics,Electronics,33535.66,298.99,153.78,Expedited,0,0,0,155.34
+PO-2026-00623,Q2,Q2,Manufacturing,Nagpur,V006,BluePeak Packaging,Packaging,46807.93,262.67,167.09,Expedited,0,0,0,122.24
+PO-2026-00624,Q2,Q2,Operations,Jabalpur,V005,Sterling Components,Industrial,18171.07,80.55,0,Standard,0,0,0,178.48
+PO-2026-00625,Q2,Q2,IT,Nagpur,V002,Narmada Logistics,Logistics,24745.48,98.03,0,Standard,0,0,0,216.78
+PO-2026-00626,Q2,Q2,Finance,Nagpur,V002,Narmada Logistics,Logistics,18084.28,127.13,0,Standard,0,0,0,172.95
+PO-2026-00627,Q2,Q2,Manufacturing,Jabalpur,V002,Narmada Logistics,Logistics,28547.84,358.32,0,Standard,1,1,0,625.07
+PO-2026-00628,Q2,Q2,Facilities,Indore,V006,BluePeak Packaging,Packaging,28695.43,88.24,0,Standard,0,0,0,149.83
+PO-2026-00629,Q2,Q2,Operations,Nagpur,V006,BluePeak Packaging,Packaging,5662.68,117.25,0,Standard,0,0,0,149.25
+PO-2026-00630,Q2,Q2,Facilities,Indore,V003,Apex Electronics,Electronics,44675.49,208.94,0,Standard,0,1,0,275.95
+PO-2026-00631,Q2,Q2,Operations,Indore,V006,BluePeak Packaging,Packaging,44290.16,149.81,0,Standard,0,0,0,249.6
+PO-2026-00632,Q2,Q2,Manufacturing,Nagpur,V004,Central Office Solutions,Office,5865.57,133.8,0,Standard,0,0,0,162.77
+PO-2026-00633,Q2,Q2,Operations,Pune,V002,Narmada Logistics,Logistics,44965.62,127.81,0,Standard,0,0,0,159.12
+PO-2026-00634,Q2,Q2,Finance,Nagpur,V005,Sterling Components,Industrial,45967.43,125.72,0,Standard,0,0,0,204.04
+PO-2026-00635,Q2,Q2,Finance,Pune,V003,Apex Electronics,Electronics,4998.6,226.98,112.54,Expedited,0,0,0,187.77
+PO-2026-00636,Q2,Q2,Manufacturing,Nagpur,V005,Sterling Components,Industrial,7803.61,144.76,0,Standard,0,0,0,162.23
+PO-2026-00637,Q2,Q2,Facilities,Nagpur,V006,BluePeak Packaging,Packaging,41404.25,210.97,74.13,Expedited,0,0,1,14.67
+PO-2026-00638,Q2,Q2,Finance,Nagpur,V001,Arvind Industrial Supplies,Industrial,47299.51,123.84,0,Standard,0,0,0,187.49
+PO-2026-00639,Q2,Q2,Finance,Nagpur,V003,Apex Electronics,Electronics,44624.4,123.8,0,Standard,0,0,0,145.06
+PO-2026-00640,Q2,Q2,Manufacturing,Indore,V002,Narmada Logistics,Logistics,20858.06,94.8,0,Standard,0,0,0,178.56
+PO-2026-00641,Q2,Q2,Manufacturing,Nagpur,V005,Sterling Components,Industrial,16440.39,132.54,0,Standard,0,0,0,215.89
+PO-2026-00642,Q2,Q2,Finance,Indore,V002,Narmada Logistics,Logistics,9810.5,120.77,0,Standard,0,0,0,154.84
+PO-2026-00643,Q2,Q2,Operations,Nagpur,V001,Arvind Industrial Supplies,Industrial,12026.97,228.73,0,Standard,0,1,0,266.58
+PO-2026-00644,Q2,Q2,Manufacturing,Jabalpur,V003,Apex Electronics,Electronics,24536.43,241.13,0,Standard,0,1,0,199.3
+PO-2026-00645,Q2,Q2,Operations,Pune,V005,Sterling Components,Industrial,37393.18,274.48,136.04,Expedited,0,0,0,180.75
+PO-2026-00646,Q2,Q2,IT,Nagpur,V001,Arvind Industrial Supplies,Industrial,32211.66,83.8,0,Standard,0,0,0,138.04
+PO-2026-00647,Q2,Q2,Manufacturing,Jabalpur,V004,Central Office Solutions,Office,14112.26,151.22,0,Standard,0,0,0,129.09
+PO-2026-00648,Q2,Q2,Facilities,Pune,V006,BluePeak Packaging,Packaging,46683.36,130.45,0,Standard,0,0,0,169.8
+PO-2026-00649,Q2,Q2,Finance,Pune,V003,Apex Electronics,Electronics,43553.95,203.89,78.5,Expedited,0,0,0,154.62
+PO-2026-00650,Q2,Q2,IT,Pune,V001,Arvind Industrial Supplies,Industrial,8639.67,90.24,0,Standard,0,0,0,170.69
+PO-2026-00651,Q2,Q2,Operations,Indore,V006,BluePeak Packaging,Packaging,49660.65,361.93,0,Standard,1,1,0,466.96
+PO-2026-00652,Q2,Q2,Facilities,Jabalpur,V003,Apex Electronics,Electronics,28285.16,149.09,0,Standard,0,0,0,133.25
+PO-2026-00653,Q2,Q2,IT,Jabalpur,V004,Central Office Solutions,Office,32065.36,89.5,0,Standard,0,0,0,207.9
+PO-2026-00654,Q2,Q2,IT,Nagpur,V003,Apex Electronics,Electronics,25746.92,118.74,0,Standard,0,0,0,185.09
+PO-2026-00655,Q2,Q2,Operations,Indore,V005,Sterling Components,Industrial,43392.59,108.63,0,Standard,0,0,0,207.47
+PO-2026-00656,Q2,Q2,Operations,Pune,V003,Apex Electronics,Electronics,40692.82,115.28,0,Standard,0,0,0,147.8
+PO-2026-00657,Q2,Q2,IT,Pune,V006,BluePeak Packaging,Packaging,32012.21,129.28,0,Standard,0,0,0,146.48
+PO-2026-00658,Q2,Q2,Finance,Pune,V004,Central Office Solutions,Office,28334.51,114.5,0,Standard,0,0,0,180.71
+PO-2026-00659,Q2,Q2,Manufacturing,Nagpur,V004,Central Office Solutions,Office,15651.67,93.32,0,Standard,0,0,0,171.77
+PO-2026-00660,Q2,Q2,Manufacturing,Indore,V004,Central Office Solutions,Office,24642.62,228.88,146.76,Expedited,0,0,0,165.52
+PO-2026-00661,Q2,Q2,Finance,Pune,V002,Narmada Logistics,Logistics,15584.11,147.25,0,Standard,0,0,0,147.84
+PO-2026-00662,Q2,Q2,Operations,Pune,V002,Narmada Logistics,Logistics,24321.65,98.53,0,Standard,0,0,0,212.21
+PO-2026-00663,Q2,Q2,Operations,Jabalpur,V003,Apex Electronics,Electronics,21995.4,107.66,0,Standard,0,0,0,149.55
+PO-2026-00664,Q2,Q2,Finance,Pune,V004,Central Office Solutions,Office,16810.04,117.81,0,Standard,0,0,0,200.46
+PO-2026-00665,Q2,Q2,Finance,Nagpur,V001,Arvind Industrial Supplies,Industrial,47822.2,141.06,0,Standard,0,0,0,167.65
+PO-2026-00666,Q2,Q2,Manufacturing,Pune,V002,Narmada Logistics,Logistics,4619.98,145.83,0,Standard,0,0,0,115.49
+PO-2026-00667,Q2,Q2,Finance,Jabalpur,V003,Apex Electronics,Electronics,15451.73,113.81,0,Standard,0,0,0,170.36
+PO-2026-00668,Q2,Q2,Operations,Indore,V001,Arvind Industrial Supplies,Industrial,9006.39,271.49,125.14,Expedited,0,0,0,196.9
+PO-2026-00669,Q2,Q2,Operations,Jabalpur,V002,Narmada Logistics,Logistics,22682.01,123.58,0,Standard,0,0,0,160.75
+PO-2026-00670,Q2,Q2,Finance,Nagpur,V004,Central Office Solutions,Office,22289.08,145.21,0,Standard,0,0,0,156.46
+PO-2026-00671,Q2,Q2,Manufacturing,Pune,V004,Central Office Solutions,Office,44589.33,242.61,139.06,Expedited,0,0,0,141.45
+PO-2026-00672,Q2,Q2,Facilities,Pune,V001,Arvind Industrial Supplies,Industrial,21594.2,91.52,0,Standard,0,0,0,150.23
+PO-2026-00673,Q2,Q2,Manufacturing,Indore,V006,BluePeak Packaging,Packaging,17564.22,273.04,156.48,Expedited,0,0,0,177.34
+PO-2026-00674,Q2,Q2,Finance,Nagpur,V006,BluePeak Packaging,Packaging,9035.84,201.23,0,Standard,0,1,0,272.46
+PO-2026-00675,Q2,Q2,Finance,Indore,V004,Central Office Solutions,Office,35018.06,269.49,128.24,Expedited,0,0,0,148.82
+PO-2026-00676,Q2,Q2,Facilities,Nagpur,V002,Narmada Logistics,Logistics,42914.77,226.11,111.4,Expedited,0,0,0,114.61
+PO-2026-00677,Q2,Q2,Facilities,Pune,V005,Sterling Components,Industrial,13592.03,149.67,0,Standard,0,0,0,160.12
+PO-2026-00678,Q2,Q2,Operations,Jabalpur,V006,BluePeak Packaging,Packaging,33355.57,179.12,0,Standard,0,1,0,178.96
+PO-2026-00679,Q2,Q2,Finance,Nagpur,V006,BluePeak Packaging,Packaging,23090.17,239.91,0,Standard,0,1,0,239.48
+PO-2026-00680,Q2,Q2,IT,Indore,V005,Sterling Components,Industrial,19470.0,276.29,0,Standard,1,0,0,532.66
+PO-2026-00681,Q2,Q2,Operations,Nagpur,V001,Arvind Industrial Supplies,Industrial,24317.29,116.77,0,Standard,0,0,0,222.26
+PO-2026-00682,Q2,Q2,Operations,Pune,V002,Narmada Logistics,Logistics,13795.65,111.13,0,Standard,0,0,0,188.02
+PO-2026-00683,Q2,Q2,Manufacturing,Pune,V003,Apex Electronics,Electronics,20515.77,136.81,0,Standard,0,0,0,119.3
+PO-2026-00684,Q2,Q2,Finance,Pune,V005,Sterling Components,Industrial,40275.42,136.89,0,Standard,0,0,1,13.52
+PO-2026-00685,Q2,Q2,Operations,Jabalpur,V001,Arvind Industrial Supplies,Industrial,44554.52,221.62,114.3,Expedited,0,0,0,171.98
+PO-2026-00686,Q2,Q2,Facilities,Indore,V005,Sterling Components,Industrial,25219.91,92.97,0,Standard,0,0,0,256.15
+PO-2026-00687,Q2,Q2,Finance,Nagpur,V003,Apex Electronics,Electronics,11360.04,103.94,0,Standard,0,0,0,127.13
+PO-2026-00688,Q2,Q2,Operations,Jabalpur,V004,Central Office Solutions,Office,2644.05,86.2,0,Standard,0,0,0,189.78
+PO-2026-00689,Q2,Q2,Manufacturing,Jabalpur,V003,Apex Electronics,Electronics,29421.67,299.43,154.72,Expedited,0,0,0,208.87
+PO-2026-00690,Q2,Q2,Operations,Indore,V001,Arvind Industrial Supplies,Industrial,48417.48,248.62,165.76,Expedited,0,0,0,163.36
+PO-2026-00691,Q2,Q2,Manufacturing,Jabalpur,V001,Arvind Industrial Supplies,Industrial,46051.14,145.73,0,Standard,0,0,0,197.34
+PO-2026-00692,Q2,Q2,Finance,Pune,V002,Narmada Logistics,Logistics,17935.32,121.22,0,Standard,0,0,0,235.19
+PO-2026-00693,Q2,Q2,Finance,Pune,V003,Apex Electronics,Electronics,12221.85,234.4,153.27,Expedited,0,0,1,11.77
+PO-2026-00694,Q2,Q2,IT,Jabalpur,V003,Apex Electronics,Electronics,14079.86,153.42,0,Standard,0,0,0,137.75
+PO-2026-00695,Q2,Q2,Manufacturing,Nagpur,V004,Central Office Solutions,Office,18368.03,152.87,0,Standard,0,0,0,213.86
+PO-2026-00696,Q2,Q2,Manufacturing,Indore,V003,Apex Electronics,Electronics,37902.83,138.35,0,Standard,0,0,0,240.7
+PO-2026-00697,Q2,Q2,Facilities,Nagpur,V004,Central Office Solutions,Office,32666.19,88.57,0,Standard,0,0,0,132.82
+PO-2026-00698,Q2,Q2,Manufacturing,Nagpur,V003,Apex Electronics,Electronics,38310.56,122.37,0,Standard,0,0,0,278.51
+PO-2026-00699,Q2,Q2,Finance,Pune,V006,BluePeak Packaging,Packaging,12002.65,123.75,0,Standard,0,0,0,256.49
+PO-2026-00700,Q2,Q2,Operations,Nagpur,V006,BluePeak Packaging,Packaging,38730.63,111.59,0,Standard,0,0,0,145.55
+PO-2026-00701,Q2,Q2,Facilities,Jabalpur,V003,Apex Electronics,Electronics,27276.32,303.23,0,Standard,1,0,1,14.85
+PO-2026-00702,Q2,Q2,Operations,Nagpur,V006,BluePeak Packaging,Packaging,8215.95,96.02,0,Standard,0,0,0,149.19
+PO-2026-00703,Q2,Q2,IT,Indore,V001,Arvind Industrial Supplies,Industrial,34638.73,83.34,0,Standard,0,0,0,133.75
+PO-2026-00704,Q2,Q2,Manufacturing,Jabalpur,V004,Central Office Solutions,Office,9891.68,118.09,0,Standard,0,0,0,140.5
+PO-2026-00705,Q2,Q2,Operations,Pune,V005,Sterling Components,Industrial,41157.45,125.69,0,Standard,0,0,0,174.61
+PO-2026-00706,Q2,Q2,IT,Jabalpur,V003,Apex Electronics,Electronics,7526.07,112.21,0,Standard,0,0,0,268.23
+PO-2026-00707,Q2,Q2,Finance,Nagpur,V004,Central Office Solutions,Office,18693.13,125.73,0,Standard,0,0,0,192.24
+PO-2026-00708,Q2,Q2,Finance,Jabalpur,V001,Arvind Industrial Supplies,Industrial,45650.65,248.07,104.07,Expedited,0,0,0,156.5
+PO-2026-00709,Q2,Q2,Finance,Pune,V006,BluePeak Packaging,Packaging,40120.46,213.27,0,Standard,0,1,0,267.01
+PO-2026-00710,Q2,Q2,Manufacturing,Pune,V003,Apex Electronics,Electronics,27043.36,253.09,121.69,Expedited,0,0,0,141.65
+PO-2026-00711,Q2,Q2,Finance,Pune,V005,Sterling Components,Industrial,24056.99,86.52,0,Standard,0,0,1,14.4
+PO-2026-00712,Q2,Q2,Finance,Nagpur,V004,Central Office Solutions,Office,13575.4,136.34,0,Standard,0,0,0,162.33
+PO-2026-00713,Q2,Q2,Manufacturing,Jabalpur,V005,Sterling Components,Industrial,3703.42,111.01,0,Standard,0,0,0,190.45
+PO-2026-00714,Q2,Q2,IT,Nagpur,V003,Apex Electronics,Electronics,25506.76,85.11,0,Standard,0,0,0,161.97
+PO-2026-00715,Q2,Q2,Manufacturing,Nagpur,V004,Central Office Solutions,Office,37342.82,104.62,0,Standard,0,0,0,220.24
+PO-2026-00716,Q2,Q2,Finance,Jabalpur,V006,BluePeak Packaging,Packaging,2180.12,90.09,0,Standard,0,0,0,215.43
+PO-2026-00717,Q2,Q2,IT,Pune,V006,BluePeak Packaging,Packaging,16525.6,131.46,0,Standard,0,0,0,132.91
+PO-2026-00718,Q2,Q2,Manufacturing,Jabalpur,V005,Sterling Components,Industrial,16941.38,134.78,0,Standard,0,0,0,183.45
+PO-2026-00719,Q2,Q2,Operations,Indore,V002,Narmada Logistics,Logistics,33766.94,109.62,0,Standard,0,0,0,175.56
+PO-2026-00720,Q2,Q2,Operations,Nagpur,V002,Narmada Logistics,Logistics,22397.09,153.4,0,Standard,0,0,0,177.47
+PO-2026-00721,Q2,Q2,Manufacturing,Indore,V006,BluePeak Packaging,Packaging,38126.75,129.98,0,Standard,0,0,0,146.83
+PO-2026-00722,Q2,Q2,Facilities,Indore,V002,Narmada Logistics,Logistics,8303.87,116.52,0,Standard,0,0,0,166.87
+PO-2026-00723,Q2,Q2,IT,Pune,V004,Central Office Solutions,Office,16941.58,88.47,0,Standard,0,0,0,169.47
+PO-2026-00724,Q2,Q2,IT,Nagpur,V005,Sterling Components,Industrial,7242.68,152.64,0,Standard,0,0,0,135.8
+PO-2026-00725,Q2,Q2,Operations,Nagpur,V006,BluePeak Packaging,Packaging,44423.7,130.81,0,Standard,0,0,1,20.17
+PO-2026-00726,Q2,Q2,Operations,Nagpur,V006,BluePeak Packaging,Packaging,25499.91,117.9,0,Standard,0,0,0,188.27
+PO-2026-00727,Q2,Q2,Facilities,Nagpur,V002,Narmada Logistics,Logistics,20415.79,91.94,0,Standard,0,0,0,181.94
+PO-2026-00728,Q2,Q2,Operations,Nagpur,V003,Apex Electronics,Electronics,25713.15,91.84,0,Standard,0,0,0,139.74
+PO-2026-00729,Q2,Q2,Finance,Nagpur,V001,Arvind Industrial Supplies,Industrial,3393.73,119.68,0,Standard,0,0,0,138.16
+PO-2026-00730,Q2,Q2,IT,Jabalpur,V006,BluePeak Packaging,Packaging,14689.64,97.4,0,Standard,0,0,0,228.23
+PO-2026-00731,Q2,Q2,Manufacturing,Pune,V001,Arvind Industrial Supplies,Industrial,29169.62,92.44,0,Standard,0,0,0,168.89
+PO-2026-00732,Q2,Q2,Operations,Pune,V001,Arvind Industrial Supplies,Industrial,6187.96,101.32,0,Standard,0,0,0,246.13
+PO-2026-00733,Q2,Q2,Operations,Jabalpur,V006,BluePeak Packaging,Packaging,19739.7,90.18,0,Standard,0,0,0,185.17
+PO-2026-00734,Q2,Q2,Facilities,Jabalpur,V006,BluePeak Packaging,Packaging,20077.95,110.97,0,Standard,0,0,0,192.23
+PO-2026-00735,Q2,Q2,Facilities,Jabalpur,V006,BluePeak Packaging,Packaging,37617.89,89.24,0,Standard,0,0,0,182.46
+PO-2026-00736,Q2,Q2,IT,Nagpur,V005,Sterling Components,Industrial,17439.41,152.73,0,Standard,0,0,0,174.62
+PO-2026-00737,Q2,Q2,IT,Nagpur,V002,Narmada Logistics,Logistics,21576.21,120.13,0,Standard,0,0,0,164.37
+PO-2026-00738,Q2,Q2,Manufacturing,Indore,V003,Apex Electronics,Electronics,13193.27,154.09,0,Standard,0,0,0,163.15
+PO-2026-00739,Q2,Q2,Operations,Nagpur,V001,Arvind Industrial Supplies,Industrial,12288.69,82.88,0,Standard,0,0,0,190.12
+PO-2026-00740,Q2,Q2,Manufacturing,Nagpur,V005,Sterling Components,Industrial,30996.73,162.86,70.29,Expedited,0,0,0,231.81
+PO-2026-00741,Q2,Q2,Operations,Pune,V003,Apex Electronics,Electronics,1304.44,115.96,0,Standard,0,0,0,155.94
+PO-2026-00742,Q2,Q2,Finance,Indore,V004,Central Office Solutions,Office,4742.04,154.84,0,Standard,0,0,0,129.14
+PO-2026-00743,Q2,Q2,Manufacturing,Indore,V004,Central Office Solutions,Office,10718.77,158.71,66.42,Expedited,0,0,0,178.93
+PO-2026-00744,Q2,Q2,IT,Nagpur,V006,BluePeak Packaging,Packaging,16117.4,92.43,0,Standard,0,0,0,242.89
+PO-2026-00745,Q2,Q2,Manufacturing,Indore,V001,Arvind Industrial Supplies,Industrial,15751.34,134.74,0,Standard,0,0,0,205.48
+PO-2026-00746,Q2,Q2,Finance,Pune,V006,BluePeak Packaging,Packaging,16257.08,108.37,0,Standard,0,0,0,130.04
+PO-2026-00747,Q2,Q2,Facilities,Nagpur,V004,Central Office Solutions,Office,11200.1,262.8,126.88,Expedited,0,0,0,167.45
+PO-2026-00748,Q2,Q2,Finance,Jabalpur,V002,Narmada Logistics,Logistics,26687.64,264.51,140.7,Expedited,0,0,0,170.71
+PO-2026-00749,Q2,Q2,Manufacturing,Indore,V001,Arvind Industrial Supplies,Industrial,25464.82,153.2,0,Standard,0,0,0,157.62
+PO-2026-00750,Q2,Q2,Operations,Pune,V004,Central Office Solutions,Office,43729.58,195.95,0,Standard,0,1,0,214.76
+PO-2026-00751,Q3,Q3,Operations,Nagpur,V004,Central Office Solutions,Office,33513.08,125.86,0,Standard,0,0,0,139.7
+PO-2026-00752,Q3,Q3,Operations,Indore,V006,BluePeak Packaging,Packaging,3496.55,124.65,0,Standard,0,0,0,156.01
+PO-2026-00753,Q3,Q3,Operations,Pune,V005,Sterling Components,Industrial,24383.76,134.37,0,Standard,0,0,0,168.81
+PO-2026-00754,Q3,Q3,Manufacturing,Nagpur,V003,Apex Electronics,Electronics,18545.16,179.67,0,Standard,0,0,0,152.95
+PO-2026-00755,Q3,Q3,Manufacturing,Pune,V001,Arvind Industrial Supplies,Industrial,25457.01,117.34,0,Standard,0,0,0,182.87
+PO-2026-00756,Q3,Q3,Manufacturing,Jabalpur,V002,Narmada Logistics,Logistics,34264.53,303.6,163.72,Expedited,0,0,0,218.36
+PO-2026-00757,Q3,Q3,Manufacturing,Pune,V004,Central Office Solutions,Office,35320.85,270.44,0,Standard,1,0,0,513.09
+PO-2026-00758,Q3,Q3,Operations,Jabalpur,V002,Narmada Logistics,Logistics,40663.51,252.39,136.27,Expedited,0,0,0,132.49
+PO-2026-00759,Q3,Q3,Finance,Pune,V006,BluePeak Packaging,Packaging,40223.83,312.84,0,Standard,1,0,0,444.25
+PO-2026-00760,Q3,Q3,Operations,Nagpur,V001,Arvind Industrial Supplies,Industrial,18985.66,132.7,0,Standard,0,0,1,10.16
+PO-2026-00761,Q3,Q3,Facilities,Jabalpur,V005,Sterling Components,Industrial,8831.58,372.47,0,Standard,1,1,0,550.42
+PO-2026-00762,Q3,Q3,Facilities,Jabalpur,V004,Central Office Solutions,Office,3879.26,148.5,0,Standard,0,0,0,182.13
+PO-2026-00763,Q3,Q3,Operations,Jabalpur,V006,BluePeak Packaging,Packaging,8622.23,293.09,134.05,Expedited,0,0,0,161.6
+PO-2026-00764,Q3,Q3,Finance,Indore,V004,Central Office Solutions,Office,32932.59,125.0,0,Standard,0,0,0,207.81
+PO-2026-00765,Q3,Q3,Finance,Jabalpur,V004,Central Office Solutions,Office,10692.01,274.6,118.14,Expedited,0,0,0,195.08
+PO-2026-00766,Q3,Q3,Operations,Pune,V004,Central Office Solutions,Office,33690.32,137.14,0,Standard,0,0,0,171.66
+PO-2026-00767,Q3,Q3,IT,Indore,V006,BluePeak Packaging,Packaging,3730.7,269.28,155.34,Expedited,0,0,0,160.37
+PO-2026-00768,Q3,Q3,Operations,Pune,V005,Sterling Components,Industrial,20677.14,141.96,0,Standard,0,0,0,189.12
+PO-2026-00769,Q3,Q3,Finance,Jabalpur,V006,BluePeak Packaging,Packaging,29888.17,246.28,94.01,Expedited,0,0,0,231.89
+PO-2026-00770,Q3,Q3,Facilities,Pune,V001,Arvind Industrial Supplies,Industrial,23471.69,237.82,75.98,Expedited,0,0,0,150.94
+PO-2026-00771,Q3,Q3,Manufacturing,Indore,V003,Apex Electronics,Electronics,33251.57,277.61,0,Standard,1,0,0,449.79
+PO-2026-00772,Q3,Q3,Operations,Pune,V003,Apex Electronics,Electronics,30943.11,112.32,0,Standard,0,0,0,182.28
+PO-2026-00773,Q3,Q3,Operations,Indore,V003,Apex Electronics,Electronics,43635.04,171.43,0,Standard,0,0,0,196.16
+PO-2026-00774,Q3,Q3,Finance,Pune,V003,Apex Electronics,Electronics,35137.37,239.84,119.63,Expedited,0,0,0,125.64
+PO-2026-00775,Q3,Q3,Operations,Pune,V004,Central Office Solutions,Office,8024.31,350.58,0,Standard,1,0,0,368.32
+PO-2026-00776,Q3,Q3,IT,Pune,V004,Central Office Solutions,Office,5671.75,121.33,0,Standard,0,0,0,119.24
+PO-2026-00777,Q3,Q3,IT,Indore,V003,Apex Electronics,Electronics,16194.72,316.3,135.76,Expedited,0,1,0,240.16
+PO-2026-00778,Q3,Q3,Operations,Jabalpur,V004,Central Office Solutions,Office,32301.64,172.16,0,Standard,0,0,0,199.01
+PO-2026-00779,Q3,Q3,IT,Indore,V002,Narmada Logistics,Logistics,22024.1,373.41,133.03,Expedited,1,0,0,406.23
+PO-2026-00780,Q3,Q3,Facilities,Jabalpur,V003,Apex Electronics,Electronics,46449.83,107.2,0,Standard,0,0,0,141.77
+PO-2026-00781,Q3,Q3,Operations,Jabalpur,V004,Central Office Solutions,Office,39662.9,272.45,65.32,Expedited,0,1,0,253.16
+PO-2026-00782,Q3,Q3,IT,Indore,V002,Narmada Logistics,Logistics,12744.65,248.24,75.82,Expedited,0,0,0,210.87
+PO-2026-00783,Q3,Q3,Finance,Pune,V006,BluePeak Packaging,Packaging,8241.08,327.76,158.14,Expedited,0,0,0,228.7
+PO-2026-00784,Q3,Q3,Facilities,Nagpur,V005,Sterling Components,Industrial,21768.87,222.26,0,Standard,0,1,0,257.79
+PO-2026-00785,Q3,Q3,Finance,Pune,V005,Sterling Components,Industrial,8401.92,176.13,0,Standard,0,0,0,128.75
+PO-2026-00786,Q3,Q3,Finance,Jabalpur,V001,Arvind Industrial Supplies,Industrial,12865.28,327.01,163.19,Expedited,0,0,0,180.05
+PO-2026-00787,Q3,Q3,IT,Jabalpur,V003,Apex Electronics,Electronics,18725.56,139.79,0,Standard,0,0,0,187.5
+PO-2026-00788,Q3,Q3,Operations,Pune,V003,Apex Electronics,Electronics,16627.3,117.6,0,Standard,0,0,0,107.56
+PO-2026-00789,Q3,Q3,Finance,Indore,V006,BluePeak Packaging,Packaging,11199.54,128.52,0,Standard,0,0,0,184.84
+PO-2026-00790,Q3,Q3,IT,Indore,V006,BluePeak Packaging,Packaging,12829.95,143.09,0,Standard,0,0,0,180.64
+PO-2026-00791,Q3,Q3,Operations,Nagpur,V005,Sterling Components,Industrial,23286.79,496.68,99.74,Expedited,1,1,0,472.63
+PO-2026-00792,Q3,Q3,Operations,Pune,V006,BluePeak Packaging,Packaging,40645.15,124.01,0,Standard,0,0,0,162.37
+PO-2026-00793,Q3,Q3,Manufacturing,Nagpur,V004,Central Office Solutions,Office,44507.24,117.89,0,Standard,0,0,0,157.36
+PO-2026-00794,Q3,Q3,Facilities,Jabalpur,V002,Narmada Logistics,Logistics,48424.67,334.22,0,Standard,1,0,0,465.89
+PO-2026-00795,Q3,Q3,Operations,Pune,V004,Central Office Solutions,Office,13305.78,155.88,0,Standard,0,0,0,193.11
+PO-2026-00796,Q3,Q3,Manufacturing,Jabalpur,V005,Sterling Components,Industrial,12551.32,295.29,118.4,Expedited,0,0,0,177.55
+PO-2026-00797,Q3,Q3,Manufacturing,Indore,V003,Apex Electronics,Electronics,28572.26,274.27,0,Standard,1,0,0,587.67
+PO-2026-00798,Q3,Q3,Operations,Indore,V003,Apex Electronics,Electronics,44826.54,120.29,0,Standard,0,0,0,215.69
+PO-2026-00799,Q3,Q3,Finance,Nagpur,V003,Apex Electronics,Electronics,39007.33,237.85,0,Standard,0,1,0,201.29
+PO-2026-00800,Q3,Q3,Manufacturing,Jabalpur,V003,Apex Electronics,Electronics,23304.01,105.33,0,Standard,0,0,0,191.66
+PO-2026-00801,Q3,Q3,Facilities,Pune,V001,Arvind Industrial Supplies,Industrial,18804.95,143.73,0,Standard,0,0,0,127.91
+PO-2026-00802,Q3,Q3,Manufacturing,Jabalpur,V004,Central Office Solutions,Office,44759.92,158.92,0,Standard,0,0,0,112.29
+PO-2026-00803,Q3,Q3,Manufacturing,Pune,V003,Apex Electronics,Electronics,3323.89,310.99,74.36,Expedited,1,0,0,438.49
+PO-2026-00804,Q3,Q3,Finance,Indore,V004,Central Office Solutions,Office,40593.35,218.15,112.38,Expedited,0,0,0,163.37
+PO-2026-00805,Q3,Q3,Manufacturing,Jabalpur,V002,Narmada Logistics,Logistics,3024.12,266.93,161.03,Expedited,0,0,0,150.58
+PO-2026-00806,Q3,Q3,Finance,Nagpur,V004,Central Office Solutions,Office,26149.85,442.92,137.63,Expedited,1,0,0,410.52
+PO-2026-00807,Q3,Q3,Manufacturing,Pune,V003,Apex Electronics,Electronics,34985.99,165.02,0,Standard,0,0,0,236.14
+PO-2026-00808,Q3,Q3,Operations,Jabalpur,V004,Central Office Solutions,Office,45149.61,125.64,0,Standard,0,0,0,203.08
+PO-2026-00809,Q3,Q3,Manufacturing,Nagpur,V003,Apex Electronics,Electronics,35639.67,154.84,0,Standard,0,0,0,150.78
+PO-2026-00810,Q3,Q3,Operations,Pune,V002,Narmada Logistics,Logistics,17815.98,289.92,174.33,Expedited,0,0,0,203.13
+PO-2026-00811,Q3,Q3,Manufacturing,Nagpur,V004,Central Office Solutions,Office,18014.75,132.3,0,Standard,0,0,0,172.61
+PO-2026-00812,Q3,Q3,Operations,Indore,V002,Narmada Logistics,Logistics,24073.9,422.06,61.48,Expedited,1,1,0,585.17
+PO-2026-00813,Q3,Q3,IT,Nagpur,V006,BluePeak Packaging,Packaging,31802.29,240.63,135.57,Expedited,0,0,0,142.21
+PO-2026-00814,Q3,Q3,Manufacturing,Jabalpur,V006,BluePeak Packaging,Packaging,36887.05,113.7,0,Standard,0,0,0,125.13
+PO-2026-00815,Q3,Q3,Operations,Pune,V005,Sterling Components,Industrial,15128.17,146.47,0,Standard,0,0,0,131.8
+PO-2026-00816,Q3,Q3,Operations,Jabalpur,V001,Arvind Industrial Supplies,Industrial,40201.45,247.44,84.41,Expedited,0,0,0,205.22
+PO-2026-00817,Q3,Q3,Manufacturing,Indore,V006,BluePeak Packaging,Packaging,7513.38,240.32,0,Standard,1,0,0,474.2
+PO-2026-00818,Q3,Q3,IT,Nagpur,V001,Arvind Industrial Supplies,Industrial,20228.34,138.63,0,Standard,0,0,0,145.17
+PO-2026-00819,Q3,Q3,Manufacturing,Pune,V006,BluePeak Packaging,Packaging,38766.39,173.29,0,Standard,0,0,0,192.79
+PO-2026-00820,Q3,Q3,Finance,Indore,V003,Apex Electronics,Electronics,48630.86,298.14,0,Standard,1,0,0,583.95
+PO-2026-00821,Q3,Q3,Finance,Indore,V004,Central Office Solutions,Office,4971.75,114.3,0,Standard,0,0,0,152.77
+PO-2026-00822,Q3,Q3,Finance,Nagpur,V002,Narmada Logistics,Logistics,10901.34,204.0,98.62,Expedited,0,0,0,233.56
+PO-2026-00823,Q3,Q3,IT,Pune,V005,Sterling Components,Industrial,42034.19,154.16,0,Standard,0,0,0,199.22
+PO-2026-00824,Q3,Q3,Finance,Nagpur,V001,Arvind Industrial Supplies,Industrial,13112.47,137.88,0,Standard,0,0,0,217.26
+PO-2026-00825,Q3,Q3,Manufacturing,Nagpur,V003,Apex Electronics,Electronics,49310.15,159.25,0,Standard,0,0,0,158.09
+PO-2026-00826,Q3,Q3,IT,Pune,V002,Narmada Logistics,Logistics,7757.74,250.6,98.14,Expedited,0,0,0,198.56
+PO-2026-00827,Q3,Q3,Operations,Nagpur,V003,Apex Electronics,Electronics,29934.56,199.03,61.97,Expedited,0,0,0,139.74
+PO-2026-00828,Q3,Q3,IT,Pune,V003,Apex Electronics,Electronics,29574.79,276.51,0,Standard,1,0,0,441.35
+PO-2026-00829,Q3,Q3,Finance,Nagpur,V003,Apex Electronics,Electronics,28505.64,164.9,0,Standard,0,0,0,167.22
+PO-2026-00830,Q3,Q3,Operations,Indore,V004,Central Office Solutions,Office,11123.94,115.02,0,Standard,0,0,0,179.78
+PO-2026-00831,Q3,Q3,IT,Jabalpur,V003,Apex Electronics,Electronics,22372.98,158.01,0,Standard,0,0,0,197.76
+PO-2026-00832,Q3,Q3,Operations,Indore,V004,Central Office Solutions,Office,46964.65,178.75,0,Standard,0,0,0,142.85
+PO-2026-00833,Q3,Q3,Manufacturing,Jabalpur,V001,Arvind Industrial Supplies,Industrial,18230.79,516.06,146.64,Expedited,1,0,0,500.97
+PO-2026-00834,Q3,Q3,Manufacturing,Nagpur,V003,Apex Electronics,Electronics,15259.61,286.29,131.94,Expedited,0,0,0,126.69
+PO-2026-00835,Q3,Q3,IT,Nagpur,V004,Central Office Solutions,Office,11544.11,399.75,156.7,Expedited,1,0,0,448.36
+PO-2026-00836,Q3,Q3,Facilities,Jabalpur,V004,Central Office Solutions,Office,17014.78,315.28,95.71,Expedited,0,1,0,227.75
+PO-2026-00837,Q3,Q3,Operations,Pune,V005,Sterling Components,Industrial,22078.51,292.0,160.43,Expedited,0,0,0,183.0
+PO-2026-00838,Q3,Q3,Operations,Jabalpur,V006,BluePeak Packaging,Packaging,49307.91,106.78,0,Standard,0,0,0,147.82
+PO-2026-00839,Q3,Q3,Operations,Jabalpur,V003,Apex Electronics,Electronics,17147.79,133.41,0,Standard,0,0,0,247.62
+PO-2026-00840,Q3,Q3,Facilities,Pune,V002,Narmada Logistics,Logistics,4958.24,132.64,0,Standard,0,0,0,155.91
+PO-2026-00841,Q3,Q3,Operations,Nagpur,V003,Apex Electronics,Electronics,44572.63,117.16,0,Standard,0,0,0,168.24
+PO-2026-00842,Q3,Q3,Operations,Nagpur,V004,Central Office Solutions,Office,17649.72,235.47,109.21,Expedited,0,0,0,248.06
+PO-2026-00843,Q3,Q3,Manufacturing,Pune,V002,Narmada Logistics,Logistics,4809.56,300.35,120.58,Expedited,0,0,0,143.36
+PO-2026-00844,Q3,Q3,Operations,Jabalpur,V001,Arvind Industrial Supplies,Industrial,47809.93,149.52,0,Standard,0,0,0,214.08
+PO-2026-00845,Q3,Q3,Finance,Pune,V002,Narmada Logistics,Logistics,32068.23,125.76,0,Standard,0,0,0,144.34
+PO-2026-00846,Q3,Q3,Operations,Indore,V006,BluePeak Packaging,Packaging,30004.63,120.53,0,Standard,0,0,0,275.32
+PO-2026-00847,Q3,Q3,Finance,Jabalpur,V001,Arvind Industrial Supplies,Industrial,11616.19,307.51,0,Standard,1,0,0,580.8
+PO-2026-00848,Q3,Q3,Operations,Indore,V002,Narmada Logistics,Logistics,21837.35,167.88,0,Standard,0,0,0,97.85
+PO-2026-00849,Q3,Q3,IT,Pune,V003,Apex Electronics,Electronics,41819.24,257.12,0,Standard,0,1,0,289.25
+PO-2026-00850,Q3,Q3,Manufacturing,Jabalpur,V004,Central Office Solutions,Office,22461.15,128.14,0,Standard,0,0,0,181.03
+PO-2026-00851,Q3,Q3,Finance,Nagpur,V001,Arvind Industrial Supplies,Industrial,21791.51,224.35,112.24,Expedited,0,0,0,161.49
+PO-2026-00852,Q3,Q3,Operations,Indore,V001,Arvind Industrial Supplies,Industrial,33034.57,274.09,93.95,Expedited,0,1,0,307.49
+PO-2026-00853,Q3,Q3,Finance,Jabalpur,V003,Apex Electronics,Electronics,47146.7,301.96,144.12,Expedited,0,0,0,166.32
+PO-2026-00854,Q3,Q3,Facilities,Jabalpur,V004,Central Office Solutions,Office,45036.41,312.51,0,Standard,1,0,0,481.85
+PO-2026-00855,Q3,Q3,Finance,Jabalpur,V006,BluePeak Packaging,Packaging,48377.39,137.1,0,Standard,0,0,0,149.71
+PO-2026-00856,Q3,Q3,Operations,Jabalpur,V001,Arvind Industrial Supplies,Industrial,43277.79,151.63,0,Standard,0,0,0,137.08
+PO-2026-00857,Q3,Q3,Finance,Pune,V006,BluePeak Packaging,Packaging,36555.93,334.78,93.39,Expedited,1,0,0,632.93
+PO-2026-00858,Q3,Q3,IT,Indore,V005,Sterling Components,Industrial,32682.92,281.87,0,Standard,1,0,0,462.25
+PO-2026-00859,Q3,Q3,Manufacturing,Pune,V002,Narmada Logistics,Logistics,44776.1,122.84,0,Standard,0,0,0,218.22
+PO-2026-00860,Q3,Q3,Operations,Nagpur,V001,Arvind Industrial Supplies,Industrial,34249.52,153.04,0,Standard,0,0,0,160.49
+PO-2026-00861,Q3,Q3,Manufacturing,Nagpur,V002,Narmada Logistics,Logistics,18695.17,113.84,0,Standard,0,0,0,180.44
+PO-2026-00862,Q3,Q3,Operations,Pune,V006,BluePeak Packaging,Packaging,13262.49,178.83,0,Standard,0,0,0,174.54
+PO-2026-00863,Q3,Q3,Finance,Indore,V004,Central Office Solutions,Office,35491.29,150.97,0,Standard,0,0,0,182.27
+PO-2026-00864,Q3,Q3,Operations,Indore,V001,Arvind Industrial Supplies,Industrial,47383.16,146.96,0,Standard,0,1,0,188.5
+PO-2026-00865,Q3,Q3,Manufacturing,Nagpur,V006,BluePeak Packaging,Packaging,25022.19,255.57,0,Standard,0,1,0,260.29
+PO-2026-00866,Q3,Q3,Finance,Nagpur,V005,Sterling Components,Industrial,30269.48,153.02,0,Standard,0,0,0,133.82
+PO-2026-00867,Q3,Q3,IT,Indore,V006,BluePeak Packaging,Packaging,3044.15,173.84,0,Standard,0,0,0,165.78
+PO-2026-00868,Q3,Q3,Manufacturing,Nagpur,V002,Narmada Logistics,Logistics,35220.93,158.27,0,Standard,0,0,0,182.92
+PO-2026-00869,Q3,Q3,IT,Nagpur,V002,Narmada Logistics,Logistics,14009.35,453.97,110.46,Expedited,1,0,0,506.13
+PO-2026-00870,Q3,Q3,Finance,Indore,V006,BluePeak Packaging,Packaging,33398.58,233.51,109.7,Expedited,0,0,0,164.36
+PO-2026-00871,Q3,Q3,Facilities,Jabalpur,V001,Arvind Industrial Supplies,Industrial,15966.77,280.39,132.5,Expedited,0,0,0,142.3
+PO-2026-00872,Q3,Q3,Operations,Pune,V002,Narmada Logistics,Logistics,31680.12,255.8,0,Standard,0,1,0,307.76
+PO-2026-00873,Q3,Q3,Manufacturing,Jabalpur,V004,Central Office Solutions,Office,44350.24,130.9,0,Standard,0,0,0,153.24
+PO-2026-00874,Q3,Q3,Operations,Indore,V001,Arvind Industrial Supplies,Industrial,1109.64,137.89,0,Standard,0,0,1,10.42
+PO-2026-00875,Q3,Q3,Operations,Nagpur,V004,Central Office Solutions,Office,46233.33,230.44,0,Standard,1,0,0,445.63
+PO-2026-00876,Q3,Q3,Operations,Nagpur,V001,Arvind Industrial Supplies,Industrial,20308.48,172.73,0,Standard,0,0,0,199.48
+PO-2026-00877,Q3,Q3,Manufacturing,Indore,V001,Arvind Industrial Supplies,Industrial,24093.93,243.8,98.57,Expedited,0,0,0,212.98
+PO-2026-00878,Q3,Q3,Operations,Pune,V003,Apex Electronics,Electronics,33828.14,115.55,0,Standard,0,0,0,133.58
+PO-2026-00879,Q3,Q3,IT,Nagpur,V005,Sterling Components,Industrial,10123.55,172.9,0,Standard,0,0,0,156.09
+PO-2026-00880,Q3,Q3,Facilities,Indore,V003,Apex Electronics,Electronics,38106.15,148.94,0,Standard,0,0,0,169.18
+PO-2026-00881,Q3,Q3,Operations,Pune,V002,Narmada Logistics,Logistics,26300.69,301.78,0,Standard,1,0,0,503.36
+PO-2026-00882,Q3,Q3,Finance,Jabalpur,V002,Narmada Logistics,Logistics,41933.03,168.11,0,Standard,0,0,0,114.34
+PO-2026-00883,Q3,Q3,Facilities,Jabalpur,V006,BluePeak Packaging,Packaging,44661.66,163.64,0,Standard,0,0,0,199.74
+PO-2026-00884,Q3,Q3,Finance,Nagpur,V002,Narmada Logistics,Logistics,12655.82,505.8,166.62,Expedited,1,0,0,473.15
+PO-2026-00885,Q3,Q3,Finance,Jabalpur,V003,Apex Electronics,Electronics,25034.39,261.4,0,Standard,1,0,0,355.13
+PO-2026-00886,Q3,Q3,Finance,Pune,V003,Apex Electronics,Electronics,31861.41,332.44,160.6,Expedited,0,0,0,140.66
+PO-2026-00887,Q3,Q3,Operations,Indore,V002,Narmada Logistics,Logistics,38074.5,143.22,0,Standard,0,0,0,120.51
+PO-2026-00888,Q3,Q3,Finance,Jabalpur,V006,BluePeak Packaging,Packaging,1600.32,153.5,0,Standard,0,0,0,360.69
+PO-2026-00889,Q3,Q3,Finance,Nagpur,V001,Arvind Industrial Supplies,Industrial,16418.43,282.56,116.49,Expedited,0,0,0,128.23
+PO-2026-00890,Q3,Q3,Finance,Pune,V005,Sterling Components,Industrial,29427.77,591.44,123.21,Expedited,1,1,0,630.53
+PO-2026-00891,Q3,Q3,Operations,Pune,V003,Apex Electronics,Electronics,15768.11,302.84,128.71,Expedited,0,0,0,194.76
+PO-2026-00892,Q3,Q3,Operations,Jabalpur,V004,Central Office Solutions,Office,42321.77,322.04,78.93,Expedited,1,0,0,593.3
+PO-2026-00893,Q3,Q3,Facilities,Nagpur,V003,Apex Electronics,Electronics,24790.69,151.06,0,Standard,0,0,0,177.91
+PO-2026-00894,Q3,Q3,Manufacturing,Pune,V002,Narmada Logistics,Logistics,37053.53,137.45,0,Standard,0,0,0,185.39
+PO-2026-00895,Q3,Q3,IT,Indore,V003,Apex Electronics,Electronics,36273.27,129.58,0,Standard,0,0,1,12.49
+PO-2026-00896,Q3,Q3,Operations,Nagpur,V006,BluePeak Packaging,Packaging,5871.63,143.09,0,Standard,0,0,0,108.81
+PO-2026-00897,Q3,Q3,Finance,Indore,V001,Arvind Industrial Supplies,Industrial,15123.9,463.35,0,Standard,1,1,0,449.26
+PO-2026-00898,Q3,Q3,Operations,Indore,V004,Central Office Solutions,Office,19025.31,143.38,0,Standard,0,0,0,185.68
+PO-2026-00899,Q3,Q3,IT,Nagpur,V006,BluePeak Packaging,Packaging,18797.54,106.5,0,Standard,0,0,0,157.13
+PO-2026-00900,Q3,Q3,IT,Indore,V003,Apex Electronics,Electronics,35225.26,162.82,0,Standard,0,0,0,187.57
+PO-2026-00901,Q3,Q3,Finance,Nagpur,V002,Narmada Logistics,Logistics,39224.17,237.65,0,Standard,1,0,0,378.31
+PO-2026-00902,Q3,Q3,Facilities,Pune,V001,Arvind Industrial Supplies,Industrial,35173.51,130.14,0,Standard,0,0,0,115.11
+PO-2026-00903,Q3,Q3,IT,Indore,V003,Apex Electronics,Electronics,10118.37,120.27,0,Standard,0,0,0,164.8
+PO-2026-00904,Q3,Q3,Operations,Nagpur,V004,Central Office Solutions,Office,11069.8,210.18,65.08,Expedited,0,0,0,200.77
+PO-2026-00905,Q3,Q3,Manufacturing,Nagpur,V002,Narmada Logistics,Logistics,13305.39,167.23,0,Standard,0,0,0,137.19
+PO-2026-00906,Q3,Q3,Operations,Nagpur,V004,Central Office Solutions,Office,3005.46,121.59,0,Standard,0,0,0,179.12
+PO-2026-00907,Q3,Q3,Operations,Indore,V005,Sterling Components,Industrial,25013.47,141.18,0,Standard,0,0,0,210.82
+PO-2026-00908,Q3,Q3,Manufacturing,Pune,V003,Apex Electronics,Electronics,24778.88,232.41,66.39,Expedited,0,0,0,154.62
+PO-2026-00909,Q3,Q3,Facilities,Jabalpur,V006,BluePeak Packaging,Packaging,33177.74,259.57,94.74,Expedited,0,0,0,144.87
+PO-2026-00910,Q3,Q3,Finance,Pune,V001,Arvind Industrial Supplies,Industrial,6772.81,210.61,68.58,Expedited,0,0,0,140.69
+PO-2026-00911,Q3,Q3,Finance,Pune,V004,Central Office Solutions,Office,33938.81,445.07,61.86,Expedited,1,0,0,652.0
+PO-2026-00912,Q3,Q3,Operations,Pune,V006,BluePeak Packaging,Packaging,46908.37,161.59,0,Standard,0,0,0,166.5
+PO-2026-00913,Q3,Q3,Manufacturing,Indore,V003,Apex Electronics,Electronics,17086.22,230.55,86.27,Expedited,0,0,0,136.5
+PO-2026-00914,Q3,Q3,Finance,Indore,V005,Sterling Components,Industrial,49929.7,326.95,0,Standard,1,0,0,589.72
+PO-2026-00915,Q3,Q3,IT,Jabalpur,V002,Narmada Logistics,Logistics,47030.9,302.45,171.09,Expedited,0,0,0,213.84
+PO-2026-00916,Q3,Q3,Manufacturing,Jabalpur,V001,Arvind Industrial Supplies,Industrial,34275.99,159.15,0,Standard,0,0,0,127.51
+PO-2026-00917,Q3,Q3,Finance,Jabalpur,V006,BluePeak Packaging,Packaging,22482.39,259.31,0,Standard,1,0,0,512.78
+PO-2026-00918,Q3,Q3,Finance,Nagpur,V001,Arvind Industrial Supplies,Industrial,9823.72,162.83,0,Standard,0,0,0,320.81
+PO-2026-00919,Q3,Q3,Manufacturing,Nagpur,V006,BluePeak Packaging,Packaging,30784.76,156.03,0,Standard,0,0,0,176.53
+PO-2026-00920,Q3,Q3,Manufacturing,Nagpur,V005,Sterling Components,Industrial,9065.92,333.62,0,Standard,1,0,0,573.67
+PO-2026-00921,Q3,Q3,Operations,Pune,V002,Narmada Logistics,Logistics,42472.39,316.56,139.22,Expedited,0,1,0,244.24
+PO-2026-00922,Q3,Q3,Operations,Indore,V006,BluePeak Packaging,Packaging,22242.54,118.92,0,Standard,0,0,0,249.67
+PO-2026-00923,Q3,Q3,Operations,Indore,V005,Sterling Components,Industrial,42881.87,121.74,0,Standard,0,0,0,182.98
+PO-2026-00924,Q3,Q3,Finance,Nagpur,V003,Apex Electronics,Electronics,36769.09,289.35,165.26,Expedited,0,0,0,129.98
+PO-2026-00925,Q3,Q3,IT,Pune,V005,Sterling Components,Industrial,27792.0,437.05,173.12,Expedited,1,0,0,429.2
+PO-2026-00926,Q3,Q3,Finance,Nagpur,V005,Sterling Components,Industrial,18476.07,410.78,116.15,Expedited,1,0,0,521.14
+PO-2026-00927,Q3,Q3,Operations,Indore,V005,Sterling Components,Industrial,2975.56,220.43,89.49,Expedited,0,0,0,134.96
+PO-2026-00928,Q3,Q3,Facilities,Nagpur,V006,BluePeak Packaging,Packaging,22560.59,109.7,0,Standard,0,0,0,138.47
+PO-2026-00929,Q3,Q3,Facilities,Indore,V006,BluePeak Packaging,Packaging,3127.93,271.11,150.8,Expedited,0,0,0,184.94
+PO-2026-00930,Q3,Q3,Manufacturing,Indore,V005,Sterling Components,Industrial,44932.77,122.95,0,Standard,0,0,0,161.72
+PO-2026-00931,Q3,Q3,Finance,Jabalpur,V003,Apex Electronics,Electronics,46757.88,252.99,0,Standard,1,0,0,474.01
+PO-2026-00932,Q3,Q3,Operations,Nagpur,V006,BluePeak Packaging,Packaging,43111.96,301.59,162.12,Expedited,0,0,0,171.87
+PO-2026-00933,Q3,Q3,Finance,Indore,V005,Sterling Components,Industrial,32775.41,117.87,0,Standard,0,0,0,178.54
+PO-2026-00934,Q3,Q3,Operations,Nagpur,V003,Apex Electronics,Electronics,39173.09,240.14,91.61,Expedited,0,0,0,223.78
+PO-2026-00935,Q3,Q3,Facilities,Nagpur,V004,Central Office Solutions,Office,45302.17,282.49,162.8,Expedited,0,0,0,172.46
+PO-2026-00936,Q3,Q3,Operations,Pune,V003,Apex Electronics,Electronics,13461.14,402.04,169.92,Expedited,0,1,0,254.28
+PO-2026-00937,Q3,Q3,Finance,Jabalpur,V002,Narmada Logistics,Logistics,35609.83,251.13,0,Standard,1,0,0,668.26
+PO-2026-00938,Q3,Q3,Facilities,Jabalpur,V001,Arvind Industrial Supplies,Industrial,45085.79,175.78,0,Standard,0,0,0,294.56
+PO-2026-00939,Q3,Q3,Facilities,Pune,V003,Apex Electronics,Electronics,14248.79,153.38,0,Standard,0,0,0,148.11
+PO-2026-00940,Q3,Q3,Operations,Pune,V006,BluePeak Packaging,Packaging,44368.87,226.54,0,Standard,0,1,0,234.51
+PO-2026-00941,Q3,Q3,IT,Jabalpur,V006,BluePeak Packaging,Packaging,24917.81,330.07,130.14,Expedited,0,1,0,264.62
+PO-2026-00942,Q3,Q3,Operations,Nagpur,V004,Central Office Solutions,Office,37202.96,233.17,114.04,Expedited,0,0,0,177.75
+PO-2026-00943,Q3,Q3,Manufacturing,Jabalpur,V002,Narmada Logistics,Logistics,1861.2,268.23,141.84,Expedited,0,0,0,173.2
+PO-2026-00944,Q3,Q3,Manufacturing,Jabalpur,V002,Narmada Logistics,Logistics,5103.58,108.96,0,Standard,0,0,0,188.83
+PO-2026-00945,Q3,Q3,Manufacturing,Indore,V005,Sterling Components,Industrial,35307.98,316.54,0,Standard,1,0,0,551.68
+PO-2026-00946,Q3,Q3,IT,Jabalpur,V004,Central Office Solutions,Office,16597.69,235.81,120.03,Expedited,0,0,0,171.62
+PO-2026-00947,Q3,Q3,Manufacturing,Jabalpur,V006,BluePeak Packaging,Packaging,16544.15,178.52,0,Standard,0,0,0,164.16
+PO-2026-00948,Q3,Q3,IT,Jabalpur,V006,BluePeak Packaging,Packaging,25276.23,151.37,0,Standard,0,0,0,140.92
+PO-2026-00949,Q3,Q3,Manufacturing,Indore,V003,Apex Electronics,Electronics,37738.25,265.06,118.64,Expedited,0,0,0,220.28
+PO-2026-00950,Q3,Q3,Finance,Pune,V003,Apex Electronics,Electronics,23870.54,187.29,0,Standard,0,1,0,293.43
+PO-2026-00951,Q3,Q3,Manufacturing,Nagpur,V004,Central Office Solutions,Office,44180.75,259.85,135.21,Expedited,0,0,0,203.29
+PO-2026-00952,Q3,Q3,Manufacturing,Pune,V006,BluePeak Packaging,Packaging,36953.96,345.93,166.9,Expedited,0,0,0,147.74
+PO-2026-00953,Q3,Q3,Finance,Nagpur,V006,BluePeak Packaging,Packaging,25754.39,260.85,101.53,Expedited,0,0,0,139.73
+PO-2026-00954,Q3,Q3,IT,Nagpur,V003,Apex Electronics,Electronics,29414.09,262.6,83.25,Expedited,0,0,0,159.98
+PO-2026-00955,Q3,Q3,Manufacturing,Pune,V005,Sterling Components,Industrial,23281.95,141.49,0,Standard,0,0,0,166.62
+PO-2026-00956,Q3,Q3,Manufacturing,Jabalpur,V003,Apex Electronics,Electronics,48097.61,310.45,148.05,Expedited,0,0,0,171.44
+PO-2026-00957,Q3,Q3,Manufacturing,Indore,V003,Apex Electronics,Electronics,11615.03,350.91,0,Standard,1,1,0,494.0
+PO-2026-00958,Q3,Q3,Operations,Nagpur,V002,Narmada Logistics,Logistics,40138.67,307.14,129.25,Expedited,0,0,0,197.82
+PO-2026-00959,Q3,Q3,Facilities,Indore,V004,Central Office Solutions,Office,19896.42,290.15,134.93,Expedited,0,0,0,134.77
+PO-2026-00960,Q3,Q3,Finance,Jabalpur,V005,Sterling Components,Industrial,6998.54,148.27,0,Standard,0,0,0,193.68
+PO-2026-00961,Q3,Q3,Operations,Nagpur,V003,Apex Electronics,Electronics,12876.21,173.97,62.21,Expedited,0,0,0,267.31
+PO-2026-00962,Q3,Q3,Manufacturing,Jabalpur,V003,Apex Electronics,Electronics,11720.97,252.13,0,Standard,1,0,0,358.68
+PO-2026-00963,Q3,Q3,IT,Indore,V006,BluePeak Packaging,Packaging,24647.12,232.88,119.16,Expedited,0,0,0,170.47
+PO-2026-00964,Q3,Q3,Finance,Nagpur,V004,Central Office Solutions,Office,12634.87,275.43,123.33,Expedited,0,0,0,132.64
+PO-2026-00965,Q3,Q3,Manufacturing,Pune,V001,Arvind Industrial Supplies,Industrial,13254.59,343.13,86.06,Expedited,1,0,0,452.71
+PO-2026-00966,Q3,Q3,Facilities,Jabalpur,V004,Central Office Solutions,Office,25486.67,173.18,0,Standard,0,0,0,162.37
+PO-2026-00967,Q3,Q3,Facilities,Nagpur,V001,Arvind Industrial Supplies,Industrial,2052.09,203.75,0,Standard,0,1,0,327.35
+PO-2026-00968,Q3,Q3,IT,Pune,V003,Apex Electronics,Electronics,39022.45,144.27,0,Standard,0,0,0,196.93
+PO-2026-00969,Q3,Q3,Operations,Jabalpur,V003,Apex Electronics,Electronics,28919.05,113.44,0,Standard,0,0,0,152.13
+PO-2026-00970,Q3,Q3,Manufacturing,Pune,V003,Apex Electronics,Electronics,30633.07,130.51,0,Standard,0,0,0,215.65
+PO-2026-00971,Q3,Q3,Manufacturing,Nagpur,V002,Narmada Logistics,Logistics,15542.89,141.16,0,Standard,0,0,0,163.79
+PO-2026-00972,Q3,Q3,Finance,Pune,V004,Central Office Solutions,Office,43536.03,274.59,118.05,Expedited,0,0,0,169.86
+PO-2026-00973,Q3,Q3,Operations,Pune,V005,Sterling Components,Industrial,17920.09,161.25,0,Standard,0,0,0,186.79
+PO-2026-00974,Q3,Q3,Facilities,Indore,V006,BluePeak Packaging,Packaging,8952.79,190.79,75.44,Expedited,0,0,0,180.4
+PO-2026-00975,Q3,Q3,Finance,Jabalpur,V002,Narmada Logistics,Logistics,40256.99,220.68,0,Standard,0,1,0,304.81
+PO-2026-00976,Q3,Q3,Finance,Nagpur,V005,Sterling Components,Industrial,34155.06,242.5,118.79,Expedited,0,0,0,195.66
+PO-2026-00977,Q3,Q3,Manufacturing,Indore,V002,Narmada Logistics,Logistics,12359.89,168.66,0,Standard,0,0,0,164.86
+PO-2026-00978,Q3,Q3,Finance,Jabalpur,V004,Central Office Solutions,Office,29853.6,163.27,0,Standard,0,0,0,146.98
+PO-2026-00979,Q3,Q3,Manufacturing,Indore,V002,Narmada Logistics,Logistics,13043.54,138.24,0,Standard,0,0,0,193.87
+PO-2026-00980,Q3,Q3,Finance,Pune,V003,Apex Electronics,Electronics,25493.65,144.95,0,Standard,0,0,0,221.27
+PO-2026-00981,Q3,Q3,Operations,Pune,V001,Arvind Industrial Supplies,Industrial,39471.34,166.54,0,Standard,0,0,0,178.26
+PO-2026-00982,Q3,Q3,Manufacturing,Pune,V001,Arvind Industrial Supplies,Industrial,22265.85,148.21,0,Standard,0,0,0,131.05
+PO-2026-00983,Q3,Q3,Finance,Jabalpur,V003,Apex Electronics,Electronics,8593.55,470.09,140.05,Expedited,1,0,0,567.48
+PO-2026-00984,Q3,Q3,Manufacturing,Pune,V002,Narmada Logistics,Logistics,38375.64,240.87,71.11,Expedited,0,0,0,153.78
+PO-2026-00985,Q3,Q3,Manufacturing,Jabalpur,V001,Arvind Industrial Supplies,Industrial,26041.74,217.62,75.05,Expedited,0,0,1,9.38
+PO-2026-00986,Q3,Q3,Manufacturing,Indore,V004,Central Office Solutions,Office,37204.07,131.53,0,Standard,0,0,1,8.75
+PO-2026-00987,Q3,Q3,IT,Jabalpur,V005,Sterling Components,Industrial,3516.31,107.21,0,Standard,0,0,0,167.35
+PO-2026-00988,Q3,Q3,Finance,Nagpur,V003,Apex Electronics,Electronics,41092.74,127.79,0,Standard,0,0,0,138.86
+PO-2026-00989,Q3,Q3,Operations,Jabalpur,V006,BluePeak Packaging,Packaging,16990.45,192.15,0,Standard,0,1,1,81.84
+PO-2026-00990,Q3,Q3,Manufacturing,Indore,V006,BluePeak Packaging,Packaging,30347.28,299.36,135.94,Expedited,0,0,0,127.87
+PO-2026-00991,Q3,Q3,Operations,Pune,V004,Central Office Solutions,Office,9249.39,176.74,0,Standard,0,0,0,199.41
+PO-2026-00992,Q3,Q3,Finance,Indore,V002,Narmada Logistics,Logistics,29147.42,109.08,0,Standard,0,0,0,178.88
+PO-2026-00993,Q3,Q3,IT,Indore,V002,Narmada Logistics,Logistics,23394.55,172.4,0,Standard,0,0,0,225.49
+PO-2026-00994,Q3,Q3,Facilities,Nagpur,V005,Sterling Components,Industrial,45381.48,114.57,0,Standard,0,0,0,194.19
+PO-2026-00995,Q3,Q3,Manufacturing,Nagpur,V002,Narmada Logistics,Logistics,17591.13,135.94,0,Standard,0,0,0,306.71
+PO-2026-00996,Q3,Q3,Finance,Indore,V003,Apex Electronics,Electronics,23149.31,333.21,0,Standard,1,0,0,393.62
+PO-2026-00997,Q3,Q3,Manufacturing,Indore,V004,Central Office Solutions,Office,31647.57,177.13,0,Standard,0,0,0,206.87
+PO-2026-00998,Q3,Q3,Finance,Pune,V001,Arvind Industrial Supplies,Industrial,33979.84,136.88,0,Standard,0,0,0,168.31
+PO-2026-00999,Q3,Q3,Manufacturing,Jabalpur,V004,Central Office Solutions,Office,26703.51,240.21,81.04,Expedited,0,0,0,135.74
+PO-2026-01000,Q3,Q3,IT,Nagpur,V006,BluePeak Packaging,Packaging,42707.71,150.64,0,Standard,0,0,0,162.5
+PO-2026-01001,Q3,Q3,Operations,Nagpur,V006,BluePeak Packaging,Packaging,36227.22,144.91,0,Standard,0,0,0,126.65
+PO-2026-01002,Q3,Q3,Operations,Indore,V001,Arvind Industrial Supplies,Industrial,34813.83,114.18,0,Standard,0,0,0,155.7
+PO-2026-01003,Q3,Q3,Finance,Indore,V004,Central Office Solutions,Office,14659.71,461.86,165.29,Expedited,1,0,0,596.04
+PO-2026-01004,Q3,Q3,Manufacturing,Jabalpur,V006,BluePeak Packaging,Packaging,9379.01,123.5,0,Standard,0,0,0,151.77
+PO-2026-01005,Q3,Q3,IT,Nagpur,V004,Central Office Solutions,Office,29206.55,251.4,120.3,Expedited,0,0,0,212.25
+PO-2026-01006,Q3,Q3,IT,Jabalpur,V005,Sterling Components,Industrial,41265.49,276.75,114.56,Expedited,0,0,0,179.79
+PO-2026-01007,Q3,Q3,IT,Pune,V004,Central Office Solutions,Office,11883.54,199.21,0,Standard,0,1,0,327.38
+PO-2026-01008,Q3,Q3,Operations,Pune,V002,Narmada Logistics,Logistics,36441.26,334.86,177.76,Expedited,0,0,0,257.31
+PO-2026-01009,Q3,Q3,Manufacturing,Jabalpur,V004,Central Office Solutions,Office,12137.17,116.63,0,Standard,0,0,0,154.2
+PO-2026-01010,Q3,Q3,Manufacturing,Indore,V001,Arvind Industrial Supplies,Industrial,49954.79,403.61,164.48,Expedited,0,1,0,320.02
+PO-2026-01011,Q3,Q3,IT,Jabalpur,V003,Apex Electronics,Electronics,10440.19,176.21,0,Standard,0,0,0,150.05
+PO-2026-01012,Q3,Q3,Manufacturing,Nagpur,V005,Sterling Components,Industrial,38664.62,125.71,0,Standard,0,0,0,220.06
+PO-2026-01013,Q3,Q3,Finance,Pune,V003,Apex Electronics,Electronics,11757.77,287.86,0,Standard,1,0,0,607.77
+PO-2026-01014,Q3,Q3,Manufacturing,Jabalpur,V001,Arvind Industrial Supplies,Industrial,39121.45,168.48,0,Standard,0,0,0,204.36
+PO-2026-01015,Q3,Q3,Finance,Jabalpur,V002,Narmada Logistics,Logistics,4053.22,152.21,0,Standard,0,0,0,220.6
+PO-2026-01016,Q3,Q3,Facilities,Indore,V005,Sterling Components,Industrial,45020.88,247.64,0,Standard,0,1,0,210.85
+PO-2026-01017,Q3,Q3,Manufacturing,Indore,V004,Central Office Solutions,Office,1734.6,110.07,0,Standard,0,0,0,158.45
+PO-2026-01018,Q3,Q3,Manufacturing,Indore,V001,Arvind Industrial Supplies,Industrial,27651.27,375.88,77.47,Expedited,1,0,0,475.68
+PO-2026-01019,Q3,Q3,IT,Jabalpur,V005,Sterling Components,Industrial,31064.48,114.7,0,Standard,0,0,0,132.15
+PO-2026-01020,Q3,Q3,Finance,Pune,V006,BluePeak Packaging,Packaging,44800.63,213.6,102.55,Expedited,0,0,0,138.18
+PO-2026-01021,Q3,Q3,Manufacturing,Nagpur,V004,Central Office Solutions,Office,12690.46,142.1,0,Standard,0,0,0,175.65
+PO-2026-01022,Q3,Q3,Operations,Jabalpur,V005,Sterling Components,Industrial,9869.27,171.32,0,Standard,0,0,0,173.96
+PO-2026-01023,Q3,Q3,Manufacturing,Jabalpur,V006,BluePeak Packaging,Packaging,42213.41,116.3,0,Standard,0,0,0,167.11
+PO-2026-01024,Q3,Q3,Facilities,Nagpur,V005,Sterling Components,Industrial,14465.88,185.37,0,Standard,0,1,0,306.28
+PO-2026-01025,Q3,Q3,Finance,Indore,V002,Narmada Logistics,Logistics,48290.46,165.12,0,Standard,0,0,0,122.26
+PO-2026-01026,Q3,Q3,Finance,Nagpur,V003,Apex Electronics,Electronics,40484.32,292.07,136.33,Expedited,0,0,0,105.73
+PO-2026-01027,Q3,Q3,IT,Jabalpur,V001,Arvind Industrial Supplies,Industrial,41631.32,174.91,0,Standard,0,0,0,211.98
+PO-2026-01028,Q3,Q3,IT,Jabalpur,V006,BluePeak Packaging,Packaging,31561.59,275.44,108.27,Expedited,0,0,0,181.17
+PO-2026-01029,Q3,Q3,Manufacturing,Pune,V001,Arvind Industrial Supplies,Industrial,37289.76,226.33,66.06,Expedited,0,0,0,164.76
+PO-2026-01030,Q3,Q3,Operations,Pune,V006,BluePeak Packaging,Packaging,48069.38,126.22,0,Standard,0,0,0,146.08
+PO-2026-01031,Q3,Q3,Facilities,Jabalpur,V002,Narmada Logistics,Logistics,23989.22,116.02,0,Standard,0,0,0,140.92
+PO-2026-01032,Q3,Q3,Manufacturing,Pune,V003,Apex Electronics,Electronics,45527.15,201.8,0,Standard,0,1,0,312.14
+PO-2026-01033,Q3,Q3,Facilities,Pune,V004,Central Office Solutions,Office,24095.53,159.66,0,Standard,0,0,0,178.29
+PO-2026-01034,Q3,Q3,Facilities,Pune,V003,Apex Electronics,Electronics,25819.23,196.42,76.95,Expedited,0,0,0,297.74
+PO-2026-01035,Q3,Q3,Facilities,Pune,V005,Sterling Components,Industrial,46605.76,161.83,0,Standard,0,0,1,8.9
+PO-2026-01036,Q3,Q3,Manufacturing,Jabalpur,V001,Arvind Industrial Supplies,Industrial,35415.37,411.13,71.14,Expedited,1,1,0,429.34
+PO-2026-01037,Q3,Q3,Manufacturing,Pune,V005,Sterling Components,Industrial,23842.5,151.39,0,Standard,0,0,0,165.59
+PO-2026-01038,Q3,Q3,IT,Indore,V003,Apex Electronics,Electronics,43202.2,169.87,0,Standard,0,0,0,144.35
+PO-2026-01039,Q3,Q3,IT,Nagpur,V003,Apex Electronics,Electronics,8683.66,115.3,0,Standard,0,0,0,177.39
+PO-2026-01040,Q3,Q3,Operations,Jabalpur,V006,BluePeak Packaging,Packaging,8616.11,164.84,0,Standard,0,0,0,141.26
+PO-2026-01041,Q3,Q3,Manufacturing,Indore,V001,Arvind Industrial Supplies,Industrial,29063.32,244.71,0,Standard,0,1,0,239.44
+PO-2026-01042,Q3,Q3,Finance,Indore,V002,Narmada Logistics,Logistics,31375.86,334.97,132.98,Expedited,0,1,0,231.24
+PO-2026-01043,Q3,Q3,Finance,Pune,V001,Arvind Industrial Supplies,Industrial,49572.06,160.95,0,Standard,0,0,0,133.05
+PO-2026-01044,Q3,Q3,Operations,Nagpur,V001,Arvind Industrial Supplies,Industrial,31708.09,177.54,0,Standard,0,0,0,203.31
+PO-2026-01045,Q3,Q3,Manufacturing,Nagpur,V001,Arvind Industrial Supplies,Industrial,15438.72,165.17,0,Standard,0,0,0,155.96
+PO-2026-01046,Q3,Q3,Operations,Nagpur,V005,Sterling Components,Industrial,22929.64,149.88,0,Standard,0,0,1,15.63
+PO-2026-01047,Q3,Q3,Finance,Nagpur,V003,Apex Electronics,Electronics,19326.08,117.73,0,Standard,0,0,0,206.89
+PO-2026-01048,Q3,Q3,Operations,Indore,V001,Arvind Industrial Supplies,Industrial,40204.71,260.84,120.97,Expedited,0,0,0,173.39
+PO-2026-01049,Q3,Q3,Finance,Nagpur,V006,BluePeak Packaging,Packaging,1606.33,262.1,138.87,Expedited,0,0,0,201.26
+PO-2026-01050,Q3,Q3,IT,Jabalpur,V004,Central Office Solutions,Office,16559.82,111.14,0,Standard,0,0,0,170.12
+PO-2026-01051,Q3,Q3,Operations,Jabalpur,V006,BluePeak Packaging,Packaging,9149.86,250.0,144.56,Expedited,0,0,0,141.76
+PO-2026-01052,Q3,Q3,Operations,Nagpur,V003,Apex Electronics,Electronics,23514.63,516.57,167.67,Expedited,1,0,0,387.83
+PO-2026-01053,Q3,Q3,Facilities,Indore,V005,Sterling Components,Industrial,39881.47,513.22,149.8,Expedited,1,1,0,580.26
+PO-2026-01054,Q3,Q3,Facilities,Jabalpur,V005,Sterling Components,Industrial,49457.93,314.2,154.95,Expedited,0,0,0,148.56
+PO-2026-01055,Q3,Q3,Operations,Nagpur,V002,Narmada Logistics,Logistics,11468.63,132.46,0,Standard,0,0,0,141.78
+PO-2026-01056,Q3,Q3,Facilities,Jabalpur,V004,Central Office Solutions,Office,34160.89,134.28,0,Standard,0,0,0,156.34
+PO-2026-01057,Q3,Q3,Manufacturing,Indore,V004,Central Office Solutions,Office,11712.32,132.51,0,Standard,0,0,0,165.4
+PO-2026-01058,Q3,Q3,Manufacturing,Jabalpur,V004,Central Office Solutions,Office,25543.71,321.75,163.59,Expedited,0,0,0,181.44
+PO-2026-01059,Q3,Q3,Operations,Nagpur,V006,BluePeak Packaging,Packaging,4601.06,248.83,95.26,Expedited,0,0,0,193.04
+PO-2026-01060,Q3,Q3,Manufacturing,Jabalpur,V005,Sterling Components,Industrial,3044.2,107.97,0,Standard,0,0,0,181.77
+PO-2026-01061,Q3,Q3,Facilities,Pune,V003,Apex Electronics,Electronics,44106.39,377.19,0,Standard,1,1,0,566.57
+PO-2026-01062,Q3,Q3,Operations,Pune,V003,Apex Electronics,Electronics,21305.6,143.6,0,Standard,0,0,0,147.51
+PO-2026-01063,Q3,Q3,Operations,Indore,V002,Narmada Logistics,Logistics,10076.19,132.05,0,Standard,0,0,0,165.33
+PO-2026-01064,Q3,Q3,Finance,Jabalpur,V003,Apex Electronics,Electronics,7693.1,211.71,0,Standard,1,0,0,439.59
+PO-2026-01065,Q3,Q3,IT,Pune,V001,Arvind Industrial Supplies,Industrial,46791.98,147.74,0,Standard,0,0,0,125.08
+PO-2026-01066,Q3,Q3,IT,Pune,V001,Arvind Industrial Supplies,Industrial,11122.99,232.49,0,Standard,0,1,0,260.34
+PO-2026-01067,Q3,Q3,Operations,Indore,V002,Narmada Logistics,Logistics,17919.1,202.0,0,Standard,0,1,0,346.19
+PO-2026-01068,Q3,Q3,Facilities,Indore,V004,Central Office Solutions,Office,39913.31,250.69,0,Standard,1,0,0,446.97
+PO-2026-01069,Q3,Q3,Finance,Jabalpur,V004,Central Office Solutions,Office,12027.39,212.97,66.56,Expedited,0,0,0,202.35
+PO-2026-01070,Q3,Q3,IT,Jabalpur,V005,Sterling Components,Industrial,42884.32,259.21,133.36,Expedited,0,0,0,133.45
+PO-2026-01071,Q3,Q3,Operations,Nagpur,V002,Narmada Logistics,Logistics,41722.19,217.88,79.01,Expedited,0,0,0,179.33
+PO-2026-01072,Q3,Q3,Manufacturing,Indore,V003,Apex Electronics,Electronics,36523.2,137.08,0,Standard,0,0,0,163.16
+PO-2026-01073,Q3,Q3,Finance,Nagpur,V001,Arvind Industrial Supplies,Industrial,11765.51,258.05,0,Standard,1,0,0,647.83
+PO-2026-01074,Q3,Q3,Finance,Nagpur,V005,Sterling Components,Industrial,21794.96,318.77,140.57,Expedited,0,0,0,160.79
+PO-2026-01075,Q3,Q3,Finance,Indore,V003,Apex Electronics,Electronics,1884.02,241.31,114.94,Expedited,0,0,0,142.36
+PO-2026-01076,Q3,Q3,IT,Nagpur,V001,Arvind Industrial Supplies,Industrial,15638.92,167.03,0,Standard,0,0,0,128.35
+PO-2026-01077,Q3,Q3,Manufacturing,Nagpur,V003,Apex Electronics,Electronics,2414.85,118.6,0,Standard,0,0,0,164.82
+PO-2026-01078,Q3,Q3,Operations,Indore,V001,Arvind Industrial Supplies,Industrial,34354.94,313.78,139.27,Expedited,0,0,0,175.41
+PO-2026-01079,Q3,Q3,Operations,Indore,V001,Arvind Industrial Supplies,Industrial,26153.89,183.29,0,Standard,0,1,0,251.31
+PO-2026-01080,Q3,Q3,IT,Indore,V005,Sterling Components,Industrial,39056.06,150.51,0,Standard,0,0,0,206.04
+PO-2026-01081,Q3,Q3,Finance,Nagpur,V006,BluePeak Packaging,Packaging,27499.35,156.77,0,Standard,0,0,0,152.0
+PO-2026-01082,Q3,Q3,Operations,Pune,V006,BluePeak Packaging,Packaging,43054.14,112.4,0,Standard,0,0,0,195.46
+PO-2026-01083,Q3,Q3,Manufacturing,Jabalpur,V001,Arvind Industrial Supplies,Industrial,11430.83,138.39,0,Standard,0,0,0,219.19
+PO-2026-01084,Q3,Q3,IT,Indore,V004,Central Office Solutions,Office,7022.39,230.34,66.04,Expedited,0,0,0,96.14
+PO-2026-01085,Q3,Q3,Operations,Indore,V002,Narmada Logistics,Logistics,49599.04,166.64,0,Standard,0,0,0,153.5
+PO-2026-01086,Q3,Q3,Manufacturing,Indore,V002,Narmada Logistics,Logistics,39473.55,150.45,0,Standard,0,0,0,161.3
+PO-2026-01087,Q3,Q3,Operations,Jabalpur,V003,Apex Electronics,Electronics,28765.39,141.27,0,Standard,0,0,0,229.37
+PO-2026-01088,Q3,Q3,IT,Pune,V004,Central Office Solutions,Office,23630.15,311.74,141.88,Expedited,0,0,0,272.46
+PO-2026-01089,Q3,Q3,Operations,Indore,V002,Narmada Logistics,Logistics,46147.74,237.11,0,Standard,0,1,0,364.9
+PO-2026-01090,Q3,Q3,Facilities,Jabalpur,V001,Arvind Industrial Supplies,Industrial,42681.46,260.21,101.17,Expedited,0,0,0,191.2
+PO-2026-01091,Q3,Q3,Operations,Jabalpur,V005,Sterling Components,Industrial,31164.81,287.49,124.78,Expedited,0,0,0,328.88
+PO-2026-01092,Q3,Q3,Finance,Jabalpur,V002,Narmada Logistics,Logistics,6169.61,175.11,0,Standard,0,0,0,148.58
+PO-2026-01093,Q3,Q3,Operations,Jabalpur,V002,Narmada Logistics,Logistics,21528.58,172.76,0,Standard,0,0,0,187.97
+PO-2026-01094,Q3,Q3,Manufacturing,Nagpur,V003,Apex Electronics,Electronics,21455.33,192.05,0,Standard,0,1,0,240.25
+PO-2026-01095,Q3,Q3,Finance,Pune,V004,Central Office Solutions,Office,21288.93,113.17,0,Standard,0,0,0,180.92
+PO-2026-01096,Q3,Q3,Manufacturing,Nagpur,V002,Narmada Logistics,Logistics,11272.94,134.56,0,Standard,0,0,0,157.25
+PO-2026-01097,Q3,Q3,Facilities,Nagpur,V005,Sterling Components,Industrial,6058.98,258.63,0,Standard,0,1,0,309.56
+PO-2026-01098,Q3,Q3,Finance,Indore,V003,Apex Electronics,Electronics,2955.84,177.96,0,Standard,0,1,0,267.0
+PO-2026-01099,Q3,Q3,Facilities,Pune,V005,Sterling Components,Industrial,1575.6,177.46,65.46,Expedited,0,0,0,197.3
+PO-2026-01100,Q3,Q3,Manufacturing,Jabalpur,V006,BluePeak Packaging,Packaging,2162.38,140.66,0,Standard,0,0,0,238.61
+PO-2026-01101,Q3,Q3,IT,Nagpur,V004,Central Office Solutions,Office,8371.39,422.97,140.05,Expedited,1,0,0,460.45
+PO-2026-01102,Q3,Q3,IT,Indore,V003,Apex Electronics,Electronics,28852.39,112.12,0,Standard,0,0,1,12.3
+PO-2026-01103,Q3,Q3,Facilities,Nagpur,V003,Apex Electronics,Electronics,21193.8,268.28,103.85,Expedited,0,0,0,150.65
+PO-2026-01104,Q3,Q3,Manufacturing,Jabalpur,V003,Apex Electronics,Electronics,43533.25,289.8,62.19,Expedited,0,1,0,234.98
+PO-2026-01105,Q3,Q3,Manufacturing,Nagpur,V005,Sterling Components,Industrial,31219.09,134.63,0,Standard,0,0,0,201.17
+PO-2026-01106,Q3,Q3,Facilities,Pune,V006,BluePeak Packaging,Packaging,12998.0,125.09,0,Standard,0,0,0,185.58
+PO-2026-01107,Q3,Q3,Operations,Indore,V002,Narmada Logistics,Logistics,31862.18,106.77,0,Standard,0,0,0,144.31
+PO-2026-01108,Q3,Q3,Finance,Jabalpur,V003,Apex Electronics,Electronics,24250.52,271.51,151.97,Expedited,0,0,0,190.8
+PO-2026-01109,Q3,Q3,Operations,Pune,V003,Apex Electronics,Electronics,45653.93,258.39,0,Standard,1,0,0,428.81
+PO-2026-01110,Q3,Q3,Operations,Indore,V003,Apex Electronics,Electronics,16919.63,220.29,72.29,Expedited,0,0,0,212.58
+PO-2026-01111,Q3,Q3,Manufacturing,Indore,V005,Sterling Components,Industrial,29533.12,118.09,0,Standard,0,0,0,160.95
+PO-2026-01112,Q3,Q3,Operations,Indore,V001,Arvind Industrial Supplies,Industrial,18948.16,139.08,0,Standard,0,0,0,153.3
+PO-2026-01113,Q3,Q3,Finance,Pune,V001,Arvind Industrial Supplies,Industrial,31562.52,157.8,0,Standard,0,0,0,156.05
+PO-2026-01114,Q3,Q3,Facilities,Nagpur,V006,BluePeak Packaging,Packaging,35871.22,206.9,0,Standard,0,1,0,285.13
+PO-2026-01115,Q3,Q3,Manufacturing,Nagpur,V006,BluePeak Packaging,Packaging,48233.11,147.75,0,Standard,0,0,0,193.81
+PO-2026-01116,Q3,Q3,IT,Jabalpur,V002,Narmada Logistics,Logistics,16709.07,150.58,0,Standard,0,0,0,91.32
+PO-2026-01117,Q3,Q3,IT,Indore,V002,Narmada Logistics,Logistics,15078.54,107.9,0,Standard,0,0,0,126.9
+PO-2026-01118,Q3,Q3,Manufacturing,Indore,V005,Sterling Components,Industrial,4870.75,239.09,130.64,Expedited,0,0,0,126.61
+PO-2026-01119,Q3,Q3,Finance,Nagpur,V001,Arvind Industrial Supplies,Industrial,43919.06,168.72,0,Standard,0,0,0,242.41
+PO-2026-01120,Q3,Q3,Facilities,Jabalpur,V003,Apex Electronics,Electronics,7330.04,136.59,0,Standard,0,0,0,309.55
+PO-2026-01121,Q3,Q3,Operations,Jabalpur,V005,Sterling Components,Industrial,3725.66,241.96,122.56,Expedited,0,0,0,152.95
+PO-2026-01122,Q3,Q3,Manufacturing,Jabalpur,V004,Central Office Solutions,Office,40020.58,338.69,92.7,Expedited,0,1,0,286.92
+PO-2026-01123,Q3,Q3,Facilities,Nagpur,V002,Narmada Logistics,Logistics,7933.68,177.74,0,Standard,0,1,0,203.86
+PO-2026-01124,Q3,Q3,Operations,Nagpur,V005,Sterling Components,Industrial,38843.88,223.94,62.11,Expedited,0,0,0,323.41
+PO-2026-01125,Q3,Q3,Operations,Jabalpur,V004,Central Office Solutions,Office,41714.59,315.6,0,Standard,1,0,0,552.55
+PO-2026-01126,Q3,Q3,IT,Pune,V003,Apex Electronics,Electronics,40376.03,250.9,72.02,Expedited,0,0,0,139.44
+PO-2026-01127,Q3,Q3,Finance,Jabalpur,V003,Apex Electronics,Electronics,39480.69,266.4,0,Standard,1,0,0,555.66
+PO-2026-01128,Q3,Q3,Finance,Indore,V003,Apex Electronics,Electronics,32981.9,136.19,0,Standard,0,0,0,180.33
+PO-2026-01129,Q3,Q3,Finance,Nagpur,V002,Narmada Logistics,Logistics,29353.82,265.75,99.76,Expedited,0,0,0,204.3
+PO-2026-01130,Q3,Q3,Facilities,Jabalpur,V005,Sterling Components,Industrial,33274.09,227.43,0,Standard,0,1,0,282.32
+PO-2026-01131,Q3,Q3,Operations,Pune,V001,Arvind Industrial Supplies,Industrial,23231.33,226.32,64.44,Expedited,0,0,0,171.06
+PO-2026-01132,Q3,Q3,Finance,Nagpur,V004,Central Office Solutions,Office,11746.17,271.98,124.91,Expedited,0,0,0,206.53
+PO-2026-01133,Q3,Q3,IT,Pune,V004,Central Office Solutions,Office,46843.16,271.48,105.64,Expedited,0,0,0,161.57
+PO-2026-01134,Q3,Q3,Finance,Jabalpur,V005,Sterling Components,Industrial,49694.82,129.01,0,Standard,0,0,0,255.85
+PO-2026-01135,Q3,Q3,IT,Pune,V005,Sterling Components,Industrial,20078.09,145.29,0,Standard,0,0,0,131.36
+PO-2026-01136,Q3,Q3,IT,Jabalpur,V006,BluePeak Packaging,Packaging,20573.03,174.79,0,Standard,0,0,0,189.2
+PO-2026-01137,Q3,Q3,Finance,Indore,V003,Apex Electronics,Electronics,46885.26,158.44,0,Standard,0,0,0,150.04
+PO-2026-01138,Q3,Q3,Manufacturing,Indore,V003,Apex Electronics,Electronics,36884.92,267.34,129.49,Expedited,0,0,0,164.56
+PO-2026-01139,Q3,Q3,Finance,Jabalpur,V005,Sterling Components,Industrial,32057.25,324.26,163.23,Expedited,0,0,0,159.64
+PO-2026-01140,Q3,Q3,Finance,Nagpur,V003,Apex Electronics,Electronics,29263.75,353.66,174.95,Expedited,0,0,0,169.64
+PO-2026-01141,Q3,Q3,Manufacturing,Pune,V005,Sterling Components,Industrial,17020.34,218.09,86.14,Expedited,0,0,0,131.79
+PO-2026-01142,Q3,Q3,Manufacturing,Nagpur,V006,BluePeak Packaging,Packaging,45412.76,341.48,0,Standard,1,0,0,505.8
+PO-2026-01143,Q3,Q3,Manufacturing,Pune,V003,Apex Electronics,Electronics,23981.15,131.46,0,Standard,0,0,0,207.26
+PO-2026-01144,Q3,Q3,Operations,Nagpur,V002,Narmada Logistics,Logistics,24918.78,234.92,0,Standard,1,0,0,585.72
+PO-2026-01145,Q3,Q3,Manufacturing,Jabalpur,V001,Arvind Industrial Supplies,Industrial,24728.83,475.59,93.44,Expedited,1,1,0,688.58
+PO-2026-01146,Q3,Q3,IT,Indore,V003,Apex Electronics,Electronics,39032.53,336.11,159.04,Expedited,0,0,0,158.89
+PO-2026-01147,Q3,Q3,Operations,Pune,V005,Sterling Components,Industrial,23510.8,130.29,0,Standard,0,0,0,137.84
+PO-2026-01148,Q3,Q3,Finance,Nagpur,V006,BluePeak Packaging,Packaging,37743.31,108.4,0,Standard,0,0,0,200.1
+PO-2026-01149,Q3,Q3,Manufacturing,Indore,V005,Sterling Components,Industrial,21841.4,226.35,116.83,Expedited,0,0,0,113.68
+PO-2026-01150,Q3,Q3,Manufacturing,Pune,V003,Apex Electronics,Electronics,21359.96,306.76,0,Standard,1,0,0,562.73
+PO-2026-01151,Q3,Q3,Finance,Pune,V001,Arvind Industrial Supplies,Industrial,1221.66,164.31,0,Standard,0,1,0,217.75
+PO-2026-01152,Q3,Q3,Finance,Nagpur,V002,Narmada Logistics,Logistics,33850.83,110.23,0,Standard,0,0,0,162.55
+PO-2026-01153,Q3,Q3,Finance,Jabalpur,V002,Narmada Logistics,Logistics,49876.51,167.89,0,Standard,0,0,0,177.55
+PO-2026-01154,Q3,Q3,Finance,Jabalpur,V004,Central Office Solutions,Office,43453.64,251.03,0,Standard,1,0,0,662.01
+PO-2026-01155,Q3,Q3,Finance,Jabalpur,V005,Sterling Components,Industrial,34534.05,142.89,0,Standard,0,0,0,162.86
+PO-2026-01156,Q3,Q3,Manufacturing,Nagpur,V001,Arvind Industrial Supplies,Industrial,17918.73,278.38,0,Standard,1,0,0,404.86
+PO-2026-01157,Q3,Q3,Operations,Pune,V004,Central Office Solutions,Office,48136.69,282.38,0,Standard,1,0,0,524.04
+PO-2026-01158,Q3,Q3,Facilities,Indore,V001,Arvind Industrial Supplies,Industrial,45613.03,251.0,88.38,Expedited,0,0,0,189.04
+PO-2026-01159,Q3,Q3,Operations,Nagpur,V001,Arvind Industrial Supplies,Industrial,37649.74,263.55,145.09,Expedited,0,0,0,194.58
+PO-2026-01160,Q3,Q3,Manufacturing,Nagpur,V005,Sterling Components,Industrial,27141.65,164.86,0,Standard,0,0,0,197.57
+PO-2026-01161,Q3,Q3,Manufacturing,Indore,V003,Apex Electronics,Electronics,14503.57,397.89,124.73,Expedited,1,0,0,439.02
+PO-2026-01162,Q3,Q3,Operations,Pune,V003,Apex Electronics,Electronics,22880.76,304.94,129.28,Expedited,0,0,0,179.05
+PO-2026-01163,Q3,Q3,Manufacturing,Pune,V001,Arvind Industrial Supplies,Industrial,47434.52,118.42,0,Standard,0,0,0,155.64
+PO-2026-01164,Q3,Q3,Manufacturing,Nagpur,V001,Arvind Industrial Supplies,Industrial,34275.11,151.67,0,Standard,0,0,0,139.83
+PO-2026-01165,Q3,Q3,IT,Nagpur,V002,Narmada Logistics,Logistics,23463.1,273.23,0,Standard,1,0,0,494.3
+PO-2026-01166,Q3,Q3,Manufacturing,Jabalpur,V002,Narmada Logistics,Logistics,20982.28,147.28,0,Standard,0,0,0,182.67
+PO-2026-01167,Q3,Q3,Operations,Jabalpur,V001,Arvind Industrial Supplies,Industrial,6518.79,290.84,0,Standard,1,0,0,611.99
+PO-2026-01168,Q3,Q3,IT,Jabalpur,V004,Central Office Solutions,Office,28143.96,168.02,0,Standard,0,0,0,180.69
+PO-2026-01169,Q3,Q3,Operations,Pune,V002,Narmada Logistics,Logistics,30656.91,130.61,0,Standard,0,0,0,180.21
+PO-2026-01170,Q3,Q3,Manufacturing,Pune,V006,BluePeak Packaging,Packaging,11862.76,141.48,0,Standard,0,0,0,148.82
+PO-2026-01171,Q3,Q3,Manufacturing,Indore,V005,Sterling Components,Industrial,29238.41,236.71,0,Standard,1,0,0,521.33
+PO-2026-01172,Q3,Q3,Operations,Indore,V002,Narmada Logistics,Logistics,36348.83,416.34,151.53,Expedited,0,1,0,201.28
+PO-2026-01173,Q3,Q3,Manufacturing,Jabalpur,V003,Apex Electronics,Electronics,2425.15,155.86,0,Standard,0,0,0,147.64
+PO-2026-01174,Q3,Q3,Finance,Pune,V004,Central Office Solutions,Office,26470.94,109.84,0,Standard,0,0,0,171.45
+PO-2026-01175,Q3,Q3,Manufacturing,Jabalpur,V006,BluePeak Packaging,Packaging,9151.95,162.52,0,Standard,0,0,0,163.13
+PO-2026-01176,Q3,Q3,Facilities,Indore,V004,Central Office Solutions,Office,20921.87,127.13,0,Standard,0,0,0,163.83
+PO-2026-01177,Q3,Q3,Operations,Indore,V001,Arvind Industrial Supplies,Industrial,18512.27,255.33,147.44,Expedited,0,0,0,159.76
+PO-2026-01178,Q3,Q3,Finance,Indore,V006,BluePeak Packaging,Packaging,26386.48,278.93,0,Standard,0,1,0,228.79
+PO-2026-01179,Q3,Q3,Manufacturing,Indore,V006,BluePeak Packaging,Packaging,20824.87,284.74,0,Standard,1,0,0,647.19
+PO-2026-01180,Q3,Q3,Operations,Indore,V006,BluePeak Packaging,Packaging,6236.7,146.94,0,Standard,0,0,0,136.7
+PO-2026-01181,Q3,Q3,Finance,Pune,V002,Narmada Logistics,Logistics,1341.97,159.62,0,Standard,0,0,0,200.81
+PO-2026-01182,Q3,Q3,Facilities,Nagpur,V006,BluePeak Packaging,Packaging,43423.14,122.63,0,Standard,0,0,0,241.68
+PO-2026-01183,Q3,Q3,Operations,Nagpur,V001,Arvind Industrial Supplies,Industrial,16566.86,300.54,140.24,Expedited,0,0,0,167.26
+PO-2026-01184,Q3,Q3,Finance,Pune,V003,Apex Electronics,Electronics,41908.54,120.5,0,Standard,0,0,0,134.24
+PO-2026-01185,Q3,Q3,Finance,Pune,V004,Central Office Solutions,Office,41298.18,253.53,121.78,Expedited,0,0,1,9.34
+PO-2026-01186,Q3,Q3,IT,Indore,V002,Narmada Logistics,Logistics,14726.74,303.02,170.02,Expedited,0,0,0,112.77
+PO-2026-01187,Q3,Q3,Finance,Pune,V005,Sterling Components,Industrial,2851.06,231.15,0,Standard,1,0,0,519.53
+PO-2026-01188,Q3,Q3,Operations,Jabalpur,V006,BluePeak Packaging,Packaging,16516.58,376.06,105.45,Expedited,1,0,0,590.92
+PO-2026-01189,Q3,Q3,Operations,Jabalpur,V005,Sterling Components,Industrial,21216.43,213.63,0,Standard,0,1,0,275.42
+PO-2026-01190,Q3,Q3,Manufacturing,Indore,V003,Apex Electronics,Electronics,13172.05,266.61,119.61,Expedited,0,0,0,118.18
+PO-2026-01191,Q3,Q3,Manufacturing,Pune,V004,Central Office Solutions,Office,27698.86,135.75,0,Standard,0,0,0,178.22
+PO-2026-01192,Q3,Q3,Finance,Pune,V005,Sterling Components,Industrial,49385.72,321.15,150.33,Expedited,0,0,0,134.01
+PO-2026-01193,Q3,Q3,Operations,Pune,V002,Narmada Logistics,Logistics,29140.55,297.18,0,Standard,1,0,0,643.29
+PO-2026-01194,Q3,Q3,Operations,Indore,V006,BluePeak Packaging,Packaging,6643.34,153.22,0,Standard,0,0,0,192.66
+PO-2026-01195,Q3,Q3,IT,Pune,V004,Central Office Solutions,Office,48478.62,144.46,0,Standard,0,0,0,184.8
+PO-2026-01196,Q3,Q3,IT,Indore,V001,Arvind Industrial Supplies,Industrial,31882.16,337.74,177.1,Expedited,0,0,0,159.52
+PO-2026-01197,Q3,Q3,Manufacturing,Nagpur,V001,Arvind Industrial Supplies,Industrial,13920.72,149.42,0,Standard,0,0,0,165.48
+PO-2026-01198,Q3,Q3,Manufacturing,Pune,V005,Sterling Components,Industrial,7406.43,516.08,148.01,Expedited,1,0,0,438.83
+PO-2026-01199,Q3,Q3,IT,Jabalpur,V001,Arvind Industrial Supplies,Industrial,19873.52,300.68,0,Standard,1,0,0,574.79
+PO-2026-01200,Q3,Q3,Operations,Nagpur,V001,Arvind Industrial Supplies,Industrial,31534.26,120.89,0,Standard,0,0,0,208.8
+PO-2026-01201,Q3,Q3,Finance,Jabalpur,V002,Narmada Logistics,Logistics,31328.39,147.77,0,Standard,0,0,0,146.91
+PO-2026-01202,Q3,Q3,IT,Pune,V006,BluePeak Packaging,Packaging,7072.55,108.71,0,Standard,0,0,0,187.41
+PO-2026-01203,Q3,Q3,IT,Jabalpur,V004,Central Office Solutions,Office,45655.15,207.64,72.6,Expedited,0,0,0,208.39
+PO-2026-01204,Q3,Q3,IT,Pune,V006,BluePeak Packaging,Packaging,4784.52,292.26,103.38,Expedited,0,1,0,367.65
+PO-2026-01205,Q3,Q3,Manufacturing,Indore,V002,Narmada Logistics,Logistics,24678.48,114.07,0,Standard,0,0,0,151.4
+PO-2026-01206,Q3,Q3,Finance,Indore,V006,BluePeak Packaging,Packaging,29728.62,293.93,137.49,Expedited,0,0,0,219.42
+PO-2026-01207,Q3,Q3,IT,Pune,V001,Arvind Industrial Supplies,Industrial,31518.39,279.14,163.39,Expedited,0,0,0,162.55
+PO-2026-01208,Q3,Q3,Finance,Jabalpur,V006,BluePeak Packaging,Packaging,28875.67,146.53,0,Standard,0,0,0,169.31
+PO-2026-01209,Q3,Q3,IT,Nagpur,V003,Apex Electronics,Electronics,44905.39,251.84,145.39,Expedited,0,0,0,168.03
+PO-2026-01210,Q3,Q3,Operations,Jabalpur,V004,Central Office Solutions,Office,17907.21,138.09,0,Standard,0,0,0,204.08
+PO-2026-01211,Q3,Q3,Operations,Pune,V001,Arvind Industrial Supplies,Industrial,2093.73,210.38,90.57,Expedited,0,0,1,11.53
+PO-2026-01212,Q3,Q3,IT,Indore,V003,Apex Electronics,Electronics,12383.6,249.9,103.85,Expedited,0,0,0,158.49
+PO-2026-01213,Q3,Q3,Operations,Jabalpur,V002,Narmada Logistics,Logistics,43953.43,174.36,0,Standard,0,0,0,202.43
+PO-2026-01214,Q3,Q3,Operations,Jabalpur,V005,Sterling Components,Industrial,44171.52,137.68,0,Standard,0,0,0,170.56
+PO-2026-01215,Q3,Q3,Operations,Nagpur,V006,BluePeak Packaging,Packaging,47366.61,105.57,0,Standard,0,0,0,184.19
+PO-2026-01216,Q3,Q3,Facilities,Jabalpur,V002,Narmada Logistics,Logistics,6498.68,171.89,60.75,Expedited,0,0,0,131.57
+PO-2026-01217,Q3,Q3,Finance,Pune,V004,Central Office Solutions,Office,46060.52,173.91,0,Standard,0,0,0,166.54
+PO-2026-01218,Q3,Q3,Manufacturing,Pune,V006,BluePeak Packaging,Packaging,22869.18,111.81,0,Standard,0,0,0,269.97
+PO-2026-01219,Q3,Q3,Finance,Jabalpur,V006,BluePeak Packaging,Packaging,8562.97,137.21,0,Standard,0,0,0,233.95
+PO-2026-01220,Q3,Q3,Finance,Jabalpur,V005,Sterling Components,Industrial,6990.9,274.57,134.18,Expedited,0,0,0,319.67
+PO-2026-01221,Q3,Q3,Operations,Jabalpur,V006,BluePeak Packaging,Packaging,13317.97,154.4,0,Standard,0,0,0,109.14
+PO-2026-01222,Q3,Q3,Facilities,Nagpur,V001,Arvind Industrial Supplies,Industrial,35434.63,122.43,0,Standard,0,0,0,151.42
+PO-2026-01223,Q3,Q3,Operations,Jabalpur,V005,Sterling Components,Industrial,47087.64,132.98,0,Standard,0,0,0,170.47
+PO-2026-01224,Q3,Q3,Manufacturing,Nagpur,V005,Sterling Components,Industrial,10284.37,274.83,119.62,Expedited,0,0,0,130.67
+PO-2026-01225,Q3,Q3,Finance,Nagpur,V002,Narmada Logistics,Logistics,5974.18,230.32,0,Standard,0,1,0,265.47
+PO-2026-01226,Q3,Q3,Operations,Nagpur,V003,Apex Electronics,Electronics,44734.56,253.67,107.41,Expedited,0,0,0,133.25
+PO-2026-01227,Q3,Q3,Finance,Jabalpur,V002,Narmada Logistics,Logistics,26883.64,172.3,0,Standard,0,0,0,158.2
+PO-2026-01228,Q3,Q3,Manufacturing,Nagpur,V003,Apex Electronics,Electronics,47751.17,167.75,0,Standard,0,0,0,170.4
+PO-2026-01229,Q3,Q3,IT,Indore,V002,Narmada Logistics,Logistics,39601.23,112.88,0,Standard,0,0,0,252.26
+PO-2026-01230,Q3,Q3,Finance,Pune,V003,Apex Electronics,Electronics,3215.98,134.09,0,Standard,0,0,0,221.48
+PO-2026-01231,Q3,Q3,IT,Jabalpur,V003,Apex Electronics,Electronics,46321.46,164.3,0,Standard,0,0,0,220.34
+PO-2026-01232,Q3,Q3,Facilities,Pune,V002,Narmada Logistics,Logistics,25691.38,423.87,146.29,Expedited,1,0,0,445.84
+PO-2026-01233,Q3,Q3,Operations,Jabalpur,V001,Arvind Industrial Supplies,Industrial,18550.45,262.91,134.58,Expedited,0,0,0,225.13
+PO-2026-01234,Q3,Q3,Manufacturing,Pune,V004,Central Office Solutions,Office,13052.44,242.53,120.67,Expedited,0,0,1,9.91
+PO-2026-01235,Q3,Q3,IT,Jabalpur,V002,Narmada Logistics,Logistics,18638.81,202.02,0,Standard,0,1,0,265.48
+PO-2026-01236,Q3,Q3,Facilities,Nagpur,V001,Arvind Industrial Supplies,Industrial,24450.44,124.69,0,Standard,0,0,0,193.47
+PO-2026-01237,Q3,Q3,Operations,Pune,V006,BluePeak Packaging,Packaging,48014.43,110.2,0,Standard,0,0,0,198.17
+PO-2026-01238,Q3,Q3,Facilities,Pune,V002,Narmada Logistics,Logistics,34752.96,304.41,124.99,Expedited,0,0,0,144.07
+PO-2026-01239,Q3,Q3,IT,Pune,V003,Apex Electronics,Electronics,6072.18,141.03,0,Standard,0,0,0,147.57
+PO-2026-01240,Q3,Q3,Manufacturing,Jabalpur,V006,BluePeak Packaging,Packaging,20295.66,173.15,0,Standard,0,0,0,112.03
+PO-2026-01241,Q3,Q3,Manufacturing,Indore,V003,Apex Electronics,Electronics,13175.31,338.11,112.34,Expedited,1,0,0,502.28
+PO-2026-01242,Q3,Q3,Operations,Jabalpur,V006,BluePeak Packaging,Packaging,20957.42,118.98,0,Standard,0,0,0,173.17
+PO-2026-01243,Q3,Q3,Operations,Nagpur,V001,Arvind Industrial Supplies,Industrial,25158.08,129.65,0,Standard,0,0,0,244.24
+PO-2026-01244,Q3,Q3,Finance,Nagpur,V005,Sterling Components,Industrial,45981.79,290.57,157.19,Expedited,0,0,0,180.25
+PO-2026-01245,Q3,Q3,Facilities,Nagpur,V002,Narmada Logistics,Logistics,12052.0,224.83,115.9,Expedited,0,0,0,174.59
+PO-2026-01246,Q3,Q3,Manufacturing,Indore,V002,Narmada Logistics,Logistics,16899.82,147.8,0,Standard,0,0,0,166.66
+PO-2026-01247,Q3,Q3,Finance,Nagpur,V004,Central Office Solutions,Office,37885.79,153.21,0,Standard,0,0,0,242.17
+PO-2026-01248,Q3,Q3,Operations,Pune,V004,Central Office Solutions,Office,14626.83,345.98,102.87,Expedited,0,1,0,178.62
+PO-2026-01249,Q3,Q3,Manufacturing,Indore,V006,BluePeak Packaging,Packaging,33458.67,358.27,144.09,Expedited,0,1,0,199.39
+PO-2026-01250,Q3,Q3,Manufacturing,Jabalpur,V005,Sterling Components,Industrial,49059.58,120.77,0,Standard,0,0,0,143.25
+PO-2026-01251,Q3,Q3,Facilities,Jabalpur,V003,Apex Electronics,Electronics,8684.26,160.58,0,Standard,0,0,0,160.26
+PO-2026-01252,Q3,Q3,Manufacturing,Jabalpur,V003,Apex Electronics,Electronics,49371.29,219.86,73.86,Expedited,0,0,0,155.71
+PO-2026-01253,Q3,Q3,Finance,Indore,V002,Narmada Logistics,Logistics,19992.19,342.86,156.18,Expedited,0,1,0,252.14
+PO-2026-01254,Q3,Q3,Operations,Indore,V004,Central Office Solutions,Office,38271.85,268.11,95.93,Expedited,0,0,0,151.53
+PO-2026-01255,Q3,Q3,Operations,Indore,V006,BluePeak Packaging,Packaging,11499.0,154.27,0,Standard,0,0,0,241.41
+PO-2026-01256,Q3,Q3,Facilities,Nagpur,V004,Central Office Solutions,Office,46696.72,380.14,168.33,Expedited,0,1,0,265.23
+PO-2026-01257,Q3,Q3,IT,Jabalpur,V004,Central Office Solutions,Office,22041.66,186.13,0,Standard,0,1,0,256.21
+PO-2026-01258,Q3,Q3,Operations,Pune,V006,BluePeak Packaging,Packaging,6422.56,167.13,0,Standard,0,0,0,206.85
+PO-2026-01259,Q3,Q3,Operations,Jabalpur,V004,Central Office Solutions,Office,17250.16,123.65,0,Standard,0,0,0,264.44
+PO-2026-01260,Q3,Q3,Manufacturing,Nagpur,V003,Apex Electronics,Electronics,35829.54,156.93,0,Standard,0,0,0,283.29
+PO-2026-01261,Q3,Q3,Manufacturing,Jabalpur,V001,Arvind Industrial Supplies,Industrial,41624.84,303.25,155.61,Expedited,0,0,0,173.72
+PO-2026-01262,Q3,Q3,Operations,Indore,V003,Apex Electronics,Electronics,6132.17,149.64,0,Standard,0,0,0,204.2
+PO-2026-01263,Q3,Q3,Operations,Jabalpur,V003,Apex Electronics,Electronics,18975.81,249.67,115.83,Expedited,0,0,0,139.68
+PO-2026-01264,Q3,Q3,Manufacturing,Jabalpur,V004,Central Office Solutions,Office,5369.78,132.78,0,Standard,0,0,0,238.56
+PO-2026-01265,Q3,Q3,Manufacturing,Pune,V005,Sterling Components,Industrial,13329.8,491.26,156.02,Expedited,1,0,0,618.55
+PO-2026-01266,Q3,Q3,Operations,Indore,V003,Apex Electronics,Electronics,20414.07,135.53,0,Standard,0,0,0,149.12
+PO-2026-01267,Q3,Q3,Facilities,Pune,V003,Apex Electronics,Electronics,2968.79,253.98,142.54,Expedited,0,0,0,179.12
+PO-2026-01268,Q3,Q3,Operations,Jabalpur,V006,BluePeak Packaging,Packaging,30560.09,168.65,0,Standard,0,0,0,163.4
+PO-2026-01269,Q3,Q3,Finance,Pune,V003,Apex Electronics,Electronics,24101.22,257.39,0,Standard,0,1,0,268.63
+PO-2026-01270,Q3,Q3,Finance,Pune,V006,BluePeak Packaging,Packaging,19684.07,213.24,108.09,Expedited,0,0,0,141.14
+PO-2026-01271,Q3,Q3,Manufacturing,Jabalpur,V006,BluePeak Packaging,Packaging,20402.27,289.04,0,Standard,1,0,0,398.1
+PO-2026-01272,Q3,Q3,Manufacturing,Jabalpur,V006,BluePeak Packaging,Packaging,7046.12,150.82,0,Standard,0,0,0,180.38
+PO-2026-01273,Q3,Q3,Operations,Pune,V006,BluePeak Packaging,Packaging,22057.42,109.78,0,Standard,0,0,0,175.58
+PO-2026-01274,Q3,Q3,Finance,Jabalpur,V006,BluePeak Packaging,Packaging,18613.78,245.84,117.16,Expedited,0,0,0,287.18
+PO-2026-01275,Q3,Q3,Facilities,Jabalpur,V004,Central Office Solutions,Office,9847.74,266.12,0,Standard,1,0,0,396.96
+PO-2026-01276,Q3,Q3,Operations,Jabalpur,V006,BluePeak Packaging,Packaging,29032.87,336.89,173.81,Expedited,0,0,0,170.95
+PO-2026-01277,Q3,Q3,Finance,Jabalpur,V001,Arvind Industrial Supplies,Industrial,26293.9,191.78,66.71,Expedited,0,0,0,141.42
+PO-2026-01278,Q3,Q3,Finance,Jabalpur,V006,BluePeak Packaging,Packaging,37753.66,158.9,0,Standard,0,0,1,12.76
+PO-2026-01279,Q3,Q3,Finance,Jabalpur,V004,Central Office Solutions,Office,9451.9,299.67,130.41,Expedited,0,0,0,304.44
+PO-2026-01280,Q3,Q3,IT,Nagpur,V001,Arvind Industrial Supplies,Industrial,6267.49,196.31,71.73,Expedited,0,0,0,190.43
+PO-2026-01281,Q3,Q3,IT,Jabalpur,V006,BluePeak Packaging,Packaging,27846.47,478.2,102.93,Expedited,1,0,0,465.26
+PO-2026-01282,Q3,Q3,Operations,Jabalpur,V001,Arvind Industrial Supplies,Industrial,17431.96,464.16,0,Standard,1,1,0,469.81
+PO-2026-01283,Q3,Q3,Facilities,Nagpur,V006,BluePeak Packaging,Packaging,19109.65,304.2,148.11,Expedited,0,0,0,206.89
+PO-2026-01284,Q3,Q3,IT,Jabalpur,V003,Apex Electronics,Electronics,9945.68,177.29,0,Standard,0,0,0,165.76
+PO-2026-01285,Q3,Q3,Finance,Indore,V001,Arvind Industrial Supplies,Industrial,29902.91,152.14,0,Standard,0,1,0,258.64
+PO-2026-01286,Q3,Q3,Facilities,Nagpur,V001,Arvind Industrial Supplies,Industrial,26277.75,395.88,104.74,Expedited,1,0,0,491.4
+PO-2026-01287,Q3,Q3,Operations,Indore,V004,Central Office Solutions,Office,22419.28,430.77,128.78,Expedited,1,0,0,398.52
+PO-2026-01288,Q3,Q3,Manufacturing,Jabalpur,V004,Central Office Solutions,Office,36611.14,368.5,0,Standard,1,0,0,464.07
+PO-2026-01289,Q3,Q3,Operations,Indore,V004,Central Office Solutions,Office,7555.89,396.37,163.32,Expedited,1,0,0,554.37
+PO-2026-01290,Q3,Q3,Manufacturing,Pune,V005,Sterling Components,Industrial,28769.27,559.59,97.57,Expedited,1,1,0,582.92
+PO-2026-01291,Q3,Q3,Finance,Nagpur,V003,Apex Electronics,Electronics,34125.8,108.17,0,Standard,0,0,0,141.86
+PO-2026-01292,Q3,Q3,Operations,Nagpur,V006,BluePeak Packaging,Packaging,25940.55,168.12,0,Standard,0,0,1,14.47
+PO-2026-01293,Q3,Q3,Finance,Jabalpur,V004,Central Office Solutions,Office,28219.14,300.73,146.13,Expedited,0,1,0,268.89
+PO-2026-01294,Q3,Q3,Manufacturing,Indore,V003,Apex Electronics,Electronics,41465.34,141.47,0,Standard,0,0,0,199.74
+PO-2026-01295,Q3,Q3,Manufacturing,Jabalpur,V005,Sterling Components,Industrial,28223.61,342.2,0,Standard,1,0,0,426.7
+PO-2026-01296,Q3,Q3,Manufacturing,Indore,V002,Narmada Logistics,Logistics,10066.9,435.0,177.05,Expedited,1,0,0,547.26
+PO-2026-01297,Q3,Q3,Manufacturing,Pune,V004,Central Office Solutions,Office,16639.66,355.52,0,Standard,1,1,0,522.15
+PO-2026-01298,Q3,Q3,Facilities,Nagpur,V006,BluePeak Packaging,Packaging,4921.91,373.34,66.7,Expedited,1,0,0,416.21
+PO-2026-01299,Q3,Q3,IT,Indore,V006,BluePeak Packaging,Packaging,37853.81,162.26,0,Standard,0,0,0,324.17
+PO-2026-01300,Q3,Q3,Operations,Jabalpur,V003,Apex Electronics,Electronics,34963.95,128.89,0,Standard,0,0,0,243.88
+PO-2026-01301,Q3,Q3,IT,Indore,V002,Narmada Logistics,Logistics,26726.98,327.94,162.5,Expedited,0,0,0,151.47
+PO-2026-01302,Q3,Q3,Manufacturing,Pune,V001,Arvind Industrial Supplies,Industrial,15285.33,147.01,0,Standard,0,0,0,119.26
+PO-2026-01303,Q3,Q3,Finance,Indore,V003,Apex Electronics,Electronics,43523.54,132.03,0,Standard,0,0,0,254.4
+PO-2026-01304,Q3,Q3,Manufacturing,Indore,V003,Apex Electronics,Electronics,42952.98,269.21,158.46,Expedited,0,0,0,310.36
+PO-2026-01305,Q3,Q3,Finance,Indore,V003,Apex Electronics,Electronics,31102.19,143.0,0,Standard,0,0,0,101.91
+PO-2026-01306,Q3,Q3,IT,Pune,V004,Central Office Solutions,Office,42406.59,251.86,0,Standard,0,1,0,278.96
+PO-2026-01307,Q3,Q3,Manufacturing,Nagpur,V003,Apex Electronics,Electronics,30924.17,283.28,120.92,Expedited,0,0,0,228.01
+PO-2026-01308,Q3,Q3,Manufacturing,Indore,V004,Central Office Solutions,Office,21337.55,171.64,0,Standard,0,0,0,166.92
+PO-2026-01309,Q3,Q3,Facilities,Indore,V001,Arvind Industrial Supplies,Industrial,47690.12,520.15,151.47,Expedited,1,0,0,409.46
+PO-2026-01310,Q3,Q3,Facilities,Nagpur,V005,Sterling Components,Industrial,22112.02,220.11,77.81,Expedited,0,0,0,188.45
+PO-2026-01311,Q3,Q3,Operations,Pune,V001,Arvind Industrial Supplies,Industrial,15595.15,262.42,0,Standard,0,1,0,260.97
+PO-2026-01312,Q3,Q3,Facilities,Pune,V002,Narmada Logistics,Logistics,9466.55,144.06,0,Standard,0,0,0,213.14
+PO-2026-01313,Q3,Q3,Facilities,Jabalpur,V001,Arvind Industrial Supplies,Industrial,26934.0,170.63,0,Standard,0,0,0,266.81
+PO-2026-01314,Q3,Q3,Operations,Indore,V005,Sterling Components,Industrial,34186.89,150.52,0,Standard,0,0,1,9.42
+PO-2026-01315,Q3,Q3,IT,Nagpur,V002,Narmada Logistics,Logistics,49743.83,222.55,67.32,Expedited,0,0,0,109.01
+PO-2026-01316,Q3,Q3,Manufacturing,Indore,V006,BluePeak Packaging,Packaging,29571.82,194.57,74.03,Expedited,0,0,0,121.86
+PO-2026-01317,Q3,Q3,Manufacturing,Indore,V003,Apex Electronics,Electronics,49147.07,141.42,0,Standard,0,0,0,214.86
+PO-2026-01318,Q3,Q3,Facilities,Indore,V001,Arvind Industrial Supplies,Industrial,23084.17,175.62,0,Standard,0,0,0,140.87
+PO-2026-01319,Q3,Q3,Finance,Jabalpur,V005,Sterling Components,Industrial,29097.83,153.29,0,Standard,0,0,0,228.13
+PO-2026-01320,Q3,Q3,Manufacturing,Indore,V004,Central Office Solutions,Office,39027.88,162.04,0,Standard,0,0,0,217.71
+PO-2026-01321,Q3,Q3,Manufacturing,Pune,V002,Narmada Logistics,Logistics,23294.61,106.42,0,Standard,0,0,0,155.0
+PO-2026-01322,Q3,Q3,Operations,Jabalpur,V006,BluePeak Packaging,Packaging,15231.25,290.37,121.88,Expedited,0,0,0,198.95
+PO-2026-01323,Q3,Q3,Finance,Indore,V004,Central Office Solutions,Office,30439.9,341.6,0,Standard,1,0,0,552.68
+PO-2026-01324,Q3,Q3,Manufacturing,Pune,V001,Arvind Industrial Supplies,Industrial,30256.66,163.63,0,Standard,0,0,0,204.13
+PO-2026-01325,Q3,Q3,Facilities,Nagpur,V002,Narmada Logistics,Logistics,48740.27,227.94,87.87,Expedited,0,0,0,183.88
+PO-2026-01326,Q3,Q3,Operations,Pune,V004,Central Office Solutions,Office,8279.12,178.99,0,Standard,0,0,0,220.61
+PO-2026-01327,Q3,Q3,Manufacturing,Nagpur,V002,Narmada Logistics,Logistics,3572.94,315.97,165.54,Expedited,0,0,0,125.2
+PO-2026-01328,Q3,Q3,Operations,Indore,V003,Apex Electronics,Electronics,14589.26,125.09,0,Standard,0,0,0,193.32
+PO-2026-01329,Q3,Q3,Manufacturing,Nagpur,V006,BluePeak Packaging,Packaging,13628.2,120.19,0,Standard,0,0,0,126.85
+PO-2026-01330,Q3,Q3,IT,Nagpur,V002,Narmada Logistics,Logistics,15241.83,133.64,0,Standard,0,0,0,161.85
+PO-2026-01331,Q3,Q3,Manufacturing,Nagpur,V001,Arvind Industrial Supplies,Industrial,7850.03,230.77,74.93,Expedited,0,0,0,143.81
+PO-2026-01332,Q3,Q3,Manufacturing,Pune,V003,Apex Electronics,Electronics,41057.37,316.36,0,Standard,1,0,0,468.55
+PO-2026-01333,Q3,Q3,Finance,Indore,V001,Arvind Industrial Supplies,Industrial,8789.42,148.31,0,Standard,0,0,0,148.29
+PO-2026-01334,Q3,Q3,Facilities,Jabalpur,V003,Apex Electronics,Electronics,22848.49,280.08,154.6,Expedited,0,0,0,167.68
+PO-2026-01335,Q3,Q3,Operations,Nagpur,V004,Central Office Solutions,Office,3897.75,300.47,100.0,Expedited,0,1,0,263.73
+PO-2026-01336,Q3,Q3,Operations,Indore,V004,Central Office Solutions,Office,38862.96,106.54,0,Standard,0,0,0,209.97
+PO-2026-01337,Q3,Q3,Operations,Nagpur,V004,Central Office Solutions,Office,47671.83,263.88,113.63,Expedited,0,0,0,244.5
+PO-2026-01338,Q3,Q3,IT,Nagpur,V005,Sterling Components,Industrial,20674.63,173.71,62.96,Expedited,0,0,0,143.53
+PO-2026-01339,Q3,Q3,Finance,Nagpur,V003,Apex Electronics,Electronics,33491.19,159.93,0,Standard,0,0,0,143.43
+PO-2026-01340,Q3,Q3,Manufacturing,Indore,V005,Sterling Components,Industrial,8301.06,489.9,101.12,Expedited,1,0,0,499.87
+PO-2026-01341,Q3,Q3,Operations,Jabalpur,V005,Sterling Components,Industrial,43132.39,154.51,0,Standard,0,0,1,12.78
+PO-2026-01342,Q3,Q3,Operations,Indore,V003,Apex Electronics,Electronics,46754.6,105.34,0,Standard,0,0,0,147.25
+PO-2026-01343,Q3,Q3,Finance,Nagpur,V005,Sterling Components,Industrial,2277.48,167.17,0,Standard,0,0,0,172.78
+PO-2026-01344,Q3,Q3,Operations,Indore,V006,BluePeak Packaging,Packaging,45462.68,131.83,0,Standard,0,0,0,174.07
+PO-2026-01345,Q3,Q3,Manufacturing,Indore,V002,Narmada Logistics,Logistics,1605.62,317.53,0,Standard,1,0,0,438.92
+PO-2026-01346,Q3,Q3,Operations,Nagpur,V006,BluePeak Packaging,Packaging,12364.22,233.39,0,Standard,0,1,0,265.63
+PO-2026-01347,Q3,Q3,Operations,Nagpur,V004,Central Office Solutions,Office,30679.26,292.78,160.0,Expedited,0,0,0,357.26
+PO-2026-01348,Q3,Q3,Manufacturing,Nagpur,V004,Central Office Solutions,Office,21185.1,453.22,142.14,Expedited,1,0,0,495.43
+PO-2026-01349,Q3,Q3,Finance,Jabalpur,V004,Central Office Solutions,Office,49411.74,336.07,176.81,Expedited,0,0,0,203.64
+PO-2026-01350,Q3,Q3,Operations,Nagpur,V001,Arvind Industrial Supplies,Industrial,36857.76,152.03,0,Standard,0,0,0,192.63
+PO-2026-01351,Q3,Q3,Operations,Jabalpur,V002,Narmada Logistics,Logistics,7353.83,417.09,159.78,Expedited,1,0,0,565.72
+PO-2026-01352,Q3,Q3,Operations,Jabalpur,V002,Narmada Logistics,Logistics,1881.55,139.06,0,Standard,0,0,0,134.24
+PO-2026-01353,Q3,Q3,Finance,Pune,V006,BluePeak Packaging,Packaging,23487.26,246.13,118.97,Expedited,0,0,0,155.68
+PO-2026-01354,Q3,Q3,Operations,Pune,V004,Central Office Solutions,Office,27183.86,324.39,177.56,Expedited,0,0,0,224.69
+PO-2026-01355,Q3,Q3,Facilities,Indore,V001,Arvind Industrial Supplies,Industrial,45650.25,271.19,97.77,Expedited,0,0,0,189.81
+PO-2026-01356,Q3,Q3,Manufacturing,Pune,V001,Arvind Industrial Supplies,Industrial,28686.81,165.46,0,Standard,0,0,0,122.12
+PO-2026-01357,Q3,Q3,Manufacturing,Indore,V002,Narmada Logistics,Logistics,12874.74,352.95,0,Standard,1,0,0,539.09
+PO-2026-01358,Q3,Q3,IT,Pune,V006,BluePeak Packaging,Packaging,46529.48,194.24,0,Standard,0,1,0,216.52
+PO-2026-01359,Q3,Q3,IT,Nagpur,V001,Arvind Industrial Supplies,Industrial,15863.51,217.79,82.88,Expedited,0,0,0,236.6
+PO-2026-01360,Q3,Q3,Manufacturing,Nagpur,V006,BluePeak Packaging,Packaging,37421.7,283.44,141.07,Expedited,0,0,0,140.96
+PO-2026-01361,Q3,Q3,Manufacturing,Pune,V006,BluePeak Packaging,Packaging,2330.9,237.23,75.49,Expedited,0,0,0,173.41
+PO-2026-01362,Q3,Q3,Manufacturing,Indore,V005,Sterling Components,Industrial,12833.9,207.09,80.62,Expedited,0,0,0,145.85
+PO-2026-01363,Q3,Q3,Manufacturing,Jabalpur,V003,Apex Electronics,Electronics,37024.53,227.87,0,Standard,1,0,0,504.55
+PO-2026-01364,Q3,Q3,Operations,Indore,V005,Sterling Components,Industrial,46883.04,259.69,147.86,Expedited,0,0,0,204.45
+PO-2026-01365,Q3,Q3,Operations,Indore,V001,Arvind Industrial Supplies,Industrial,9861.91,322.03,63.05,Expedited,1,0,0,321.37
+PO-2026-01366,Q3,Q3,Facilities,Nagpur,V004,Central Office Solutions,Office,2154.97,175.95,0,Standard,0,0,0,151.55
+PO-2026-01367,Q3,Q3,Operations,Jabalpur,V002,Narmada Logistics,Logistics,8848.35,113.82,0,Standard,0,0,0,175.09
+PO-2026-01368,Q3,Q3,IT,Nagpur,V006,BluePeak Packaging,Packaging,36886.99,286.94,0,Standard,0,1,0,224.21
+PO-2026-01369,Q3,Q3,Finance,Pune,V003,Apex Electronics,Electronics,42491.89,153.71,0,Standard,0,0,0,163.14
+PO-2026-01370,Q3,Q3,Operations,Jabalpur,V005,Sterling Components,Industrial,8503.07,260.82,118.55,Expedited,0,0,0,217.07
+PO-2026-01371,Q3,Q3,IT,Nagpur,V002,Narmada Logistics,Logistics,23478.8,169.66,0,Standard,0,0,0,128.88
+PO-2026-01372,Q3,Q3,Finance,Nagpur,V002,Narmada Logistics,Logistics,11062.98,291.69,93.22,Expedited,0,1,0,364.53
+PO-2026-01373,Q3,Q3,Finance,Jabalpur,V004,Central Office Solutions,Office,30067.82,246.79,99.58,Expedited,0,0,0,262.87
+PO-2026-01374,Q3,Q3,Manufacturing,Pune,V006,BluePeak Packaging,Packaging,23234.17,162.31,0,Standard,0,0,0,203.83
+PO-2026-01375,Q3,Q3,Finance,Indore,V006,BluePeak Packaging,Packaging,27360.56,555.86,159.72,Expedited,1,1,0,487.69
+PO-2026-01376,Q3,Q3,Manufacturing,Jabalpur,V006,BluePeak Packaging,Packaging,46302.56,298.84,142.95,Expedited,0,0,0,206.76
+PO-2026-01377,Q3,Q3,Finance,Jabalpur,V006,BluePeak Packaging,Packaging,16174.5,293.88,137.27,Expedited,0,0,0,132.83
+PO-2026-01378,Q3,Q3,Operations,Nagpur,V002,Narmada Logistics,Logistics,14035.61,224.99,70.04,Expedited,0,0,0,163.24
+PO-2026-01379,Q3,Q3,Operations,Indore,V006,BluePeak Packaging,Packaging,19679.58,125.59,0,Standard,0,0,0,216.93
+PO-2026-01380,Q3,Q3,Operations,Jabalpur,V006,BluePeak Packaging,Packaging,32301.78,191.09,76.21,Expedited,0,0,0,200.45
+PO-2026-01381,Q3,Q3,Facilities,Jabalpur,V006,BluePeak Packaging,Packaging,45569.54,108.64,0,Standard,0,0,0,142.43
+PO-2026-01382,Q3,Q3,Operations,Pune,V003,Apex Electronics,Electronics,18739.27,326.45,146.92,Expedited,0,0,0,163.94
+PO-2026-01383,Q3,Q3,Operations,Nagpur,V001,Arvind Industrial Supplies,Industrial,22021.21,124.07,0,Standard,0,0,0,224.24
+PO-2026-01384,Q3,Q3,Manufacturing,Pune,V003,Apex Electronics,Electronics,31066.78,172.8,0,Standard,0,0,0,177.63
+PO-2026-01385,Q3,Q3,Operations,Jabalpur,V001,Arvind Industrial Supplies,Industrial,2848.82,268.23,89.74,Expedited,0,0,0,143.76
+PO-2026-01386,Q3,Q3,Facilities,Pune,V001,Arvind Industrial Supplies,Industrial,15718.41,303.06,157.23,Expedited,0,0,0,234.71
+PO-2026-01387,Q3,Q3,Facilities,Pune,V002,Narmada Logistics,Logistics,8409.18,152.99,0,Standard,0,0,0,158.58
+PO-2026-01388,Q3,Q3,Finance,Nagpur,V006,BluePeak Packaging,Packaging,5485.33,270.67,137.51,Expedited,0,0,0,217.81
+PO-2026-01389,Q3,Q3,IT,Jabalpur,V004,Central Office Solutions,Office,9388.85,143.71,0,Standard,0,0,0,182.71
+PO-2026-01390,Q3,Q3,Finance,Pune,V005,Sterling Components,Industrial,15531.44,352.18,0,Standard,1,0,0,578.94
+PO-2026-01391,Q3,Q3,Operations,Jabalpur,V005,Sterling Components,Industrial,14532.23,222.98,72.1,Expedited,0,0,0,124.26
+PO-2026-01392,Q3,Q3,Operations,Pune,V003,Apex Electronics,Electronics,45023.89,166.79,0,Standard,0,0,0,157.3
+PO-2026-01393,Q3,Q3,Facilities,Pune,V006,BluePeak Packaging,Packaging,19799.51,236.98,0,Standard,0,1,0,212.96
+PO-2026-01394,Q3,Q3,Finance,Indore,V001,Arvind Industrial Supplies,Industrial,40626.2,118.22,0,Standard,0,0,0,140.92
+PO-2026-01395,Q3,Q3,Finance,Pune,V003,Apex Electronics,Electronics,37613.66,157.02,0,Standard,0,0,0,346.62
+PO-2026-01396,Q3,Q3,Operations,Indore,V001,Arvind Industrial Supplies,Industrial,3099.69,321.5,0,Standard,1,0,1,15.65
+PO-2026-01397,Q3,Q3,Operations,Indore,V002,Narmada Logistics,Logistics,5253.52,164.61,0,Standard,0,0,0,149.77
+PO-2026-01398,Q3,Q3,IT,Jabalpur,V005,Sterling Components,Industrial,3457.52,326.42,0,Standard,1,0,0,445.03
+PO-2026-01399,Q3,Q3,Facilities,Nagpur,V002,Narmada Logistics,Logistics,10173.71,105.29,0,Standard,0,0,0,172.41
+PO-2026-01400,Q3,Q3,Operations,Indore,V001,Arvind Industrial Supplies,Industrial,13263.39,115.17,0,Standard,0,0,0,158.58
+PO-2026-01401,Q3,Q3,Manufacturing,Jabalpur,V005,Sterling Components,Industrial,11933.38,144.5,0,Standard,0,0,0,197.58
+PO-2026-01402,Q3,Q3,Manufacturing,Pune,V005,Sterling Components,Industrial,17031.73,292.32,0,Standard,1,0,0,443.63
+PO-2026-01403,Q3,Q3,Operations,Indore,V004,Central Office Solutions,Office,22672.37,251.61,84.99,Expedited,0,0,0,171.59
+PO-2026-01404,Q3,Q3,Manufacturing,Jabalpur,V006,BluePeak Packaging,Packaging,24335.26,299.64,168.57,Expedited,0,0,0,166.7
+PO-2026-01405,Q3,Q3,Finance,Pune,V002,Narmada Logistics,Logistics,22003.91,112.8,0,Standard,0,0,0,203.91
+PO-2026-01406,Q3,Q3,Manufacturing,Pune,V004,Central Office Solutions,Office,1327.3,129.49,0,Standard,0,0,1,132.69
+PO-2026-01407,Q3,Q3,Manufacturing,Nagpur,V002,Narmada Logistics,Logistics,32367.6,117.56,0,Standard,0,0,0,123.06
+PO-2026-01408,Q3,Q3,Manufacturing,Pune,V006,BluePeak Packaging,Packaging,18682.49,170.1,0,Standard,0,0,0,116.23
+PO-2026-01409,Q3,Q3,Operations,Nagpur,V006,BluePeak Packaging,Packaging,37510.2,282.3,146.78,Expedited,0,0,0,178.61
+PO-2026-01410,Q3,Q3,IT,Pune,V002,Narmada Logistics,Logistics,6887.84,156.66,0,Standard,0,0,0,150.11
+PO-2026-01411,Q3,Q3,IT,Jabalpur,V004,Central Office Solutions,Office,2239.86,167.04,0,Standard,0,0,1,12.8
+PO-2026-01412,Q3,Q3,Facilities,Pune,V001,Arvind Industrial Supplies,Industrial,13085.11,231.79,94.06,Expedited,0,0,0,203.02
+PO-2026-01413,Q3,Q3,Manufacturing,Indore,V004,Central Office Solutions,Office,34383.57,148.39,0,Standard,0,0,0,135.76
+PO-2026-01414,Q3,Q3,Operations,Jabalpur,V001,Arvind Industrial Supplies,Industrial,25348.15,245.76,85.59,Expedited,0,0,0,173.51
+PO-2026-01415,Q3,Q3,Finance,Indore,V004,Central Office Solutions,Office,49880.87,339.78,62.27,Expedited,1,0,0,623.76
+PO-2026-01416,Q3,Q3,Operations,Nagpur,V006,BluePeak Packaging,Packaging,8249.97,116.1,0,Standard,0,0,0,205.21
+PO-2026-01417,Q3,Q3,Finance,Indore,V005,Sterling Components,Industrial,21764.75,137.17,0,Standard,0,0,0,205.72
+PO-2026-01418,Q3,Q3,Operations,Indore,V003,Apex Electronics,Electronics,36613.02,299.3,144.44,Expedited,0,0,0,177.41
+PO-2026-01419,Q3,Q3,Finance,Nagpur,V003,Apex Electronics,Electronics,6263.36,480.61,165.36,Expedited,1,0,0,601.11
+PO-2026-01420,Q3,Q3,Manufacturing,Nagpur,V002,Narmada Logistics,Logistics,46016.6,106.32,0,Standard,0,0,0,203.36
+PO-2026-01421,Q3,Q3,Manufacturing,Jabalpur,V003,Apex Electronics,Electronics,11219.68,309.46,134.57,Expedited,0,0,0,123.71
+PO-2026-01422,Q3,Q3,Manufacturing,Jabalpur,V003,Apex Electronics,Electronics,36039.24,139.62,0,Standard,0,0,0,183.12
+PO-2026-01423,Q3,Q3,Facilities,Indore,V006,BluePeak Packaging,Packaging,2275.57,156.85,0,Standard,0,0,0,161.52
+PO-2026-01424,Q3,Q3,Manufacturing,Nagpur,V001,Arvind Industrial Supplies,Industrial,22582.97,223.89,0,Standard,0,1,0,244.24
+PO-2026-01425,Q3,Q3,Operations,Jabalpur,V006,BluePeak Packaging,Packaging,25333.68,326.98,165.92,Expedited,0,0,0,143.62
+PO-2026-01426,Q3,Q3,Finance,Jabalpur,V001,Arvind Industrial Supplies,Industrial,19872.92,257.39,144.01,Expedited,0,0,0,156.91
+PO-2026-01427,Q3,Q3,Operations,Indore,V006,BluePeak Packaging,Packaging,36221.47,126.93,0,Standard,0,0,0,154.22
+PO-2026-01428,Q3,Q3,Manufacturing,Pune,V006,BluePeak Packaging,Packaging,46221.18,183.3,60.78,Expedited,0,0,0,197.28
+PO-2026-01429,Q3,Q3,Operations,Pune,V002,Narmada Logistics,Logistics,14423.31,168.52,0,Standard,0,0,0,145.29
+PO-2026-01430,Q3,Q3,Finance,Jabalpur,V005,Sterling Components,Industrial,25068.8,595.92,151.23,Expedited,1,1,0,722.22
+PO-2026-01431,Q3,Q3,Manufacturing,Indore,V001,Arvind Industrial Supplies,Industrial,40779.11,144.56,0,Standard,0,0,0,164.12
+PO-2026-01432,Q3,Q3,Finance,Indore,V001,Arvind Industrial Supplies,Industrial,21537.22,326.51,170.63,Expedited,0,0,0,133.5
+PO-2026-01433,Q3,Q3,Operations,Nagpur,V006,BluePeak Packaging,Packaging,4713.09,260.38,0,Standard,1,0,0,443.9
+PO-2026-01434,Q3,Q3,Operations,Pune,V004,Central Office Solutions,Office,5769.29,237.0,69.34,Expedited,0,0,0,184.01
+PO-2026-01435,Q3,Q3,Operations,Pune,V003,Apex Electronics,Electronics,17312.28,335.8,171.11,Expedited,0,0,0,186.09
+PO-2026-01436,Q3,Q3,Finance,Pune,V005,Sterling Components,Industrial,8560.63,136.32,0,Standard,0,0,0,220.75
+PO-2026-01437,Q3,Q3,Manufacturing,Indore,V003,Apex Electronics,Electronics,17107.01,353.79,0,Standard,1,0,0,433.71
+PO-2026-01438,Q3,Q3,Operations,Nagpur,V006,BluePeak Packaging,Packaging,7094.72,170.91,0,Standard,0,1,0,180.81
+PO-2026-01439,Q3,Q3,Facilities,Jabalpur,V005,Sterling Components,Industrial,31472.44,403.42,71.51,Expedited,1,0,0,628.97
+PO-2026-01440,Q3,Q3,Manufacturing,Indore,V005,Sterling Components,Industrial,19298.65,173.08,0,Standard,0,0,0,189.56
+PO-2026-01441,Q3,Q3,Finance,Nagpur,V004,Central Office Solutions,Office,32896.69,158.6,0,Standard,0,0,0,144.82
+PO-2026-01442,Q3,Q3,Operations,Pune,V004,Central Office Solutions,Office,6475.31,247.64,0,Standard,0,1,0,250.04
+PO-2026-01443,Q3,Q3,Facilities,Nagpur,V005,Sterling Components,Industrial,23141.71,114.79,0,Standard,0,0,0,196.64
+PO-2026-01444,Q3,Q3,Manufacturing,Jabalpur,V004,Central Office Solutions,Office,13103.07,325.26,155.27,Expedited,0,0,0,204.96
+PO-2026-01445,Q3,Q3,Operations,Jabalpur,V006,BluePeak Packaging,Packaging,41969.3,131.16,0,Standard,0,0,0,155.0
+PO-2026-01446,Q3,Q3,Finance,Nagpur,V006,BluePeak Packaging,Packaging,19289.91,119.88,0,Standard,0,0,0,174.74
+PO-2026-01447,Q3,Q3,Facilities,Indore,V005,Sterling Components,Industrial,23968.77,280.73,114.82,Expedited,0,0,0,148.84
+PO-2026-01448,Q3,Q3,Operations,Nagpur,V002,Narmada Logistics,Logistics,30428.53,423.99,121.15,Expedited,1,0,0,482.4
+PO-2026-01449,Q3,Q3,Operations,Pune,V002,Narmada Logistics,Logistics,16464.92,148.23,0,Standard,0,0,0,193.6
+PO-2026-01450,Q3,Q3,Finance,Nagpur,V001,Arvind Industrial Supplies,Industrial,7807.82,232.44,75.49,Expedited,0,0,0,107.41
+PO-2026-01451,Q3,Q3,Finance,Nagpur,V003,Apex Electronics,Electronics,49508.54,277.85,100.66,Expedited,0,0,0,302.4
+PO-2026-01452,Q3,Q3,Finance,Indore,V004,Central Office Solutions,Office,25159.24,178.11,0,Standard,0,0,0,213.36
+PO-2026-01453,Q3,Q3,IT,Indore,V005,Sterling Components,Industrial,16859.34,140.56,0,Standard,0,0,0,163.29
+PO-2026-01454,Q3,Q3,IT,Nagpur,V003,Apex Electronics,Electronics,5757.36,280.72,139.74,Expedited,0,0,0,142.88
+PO-2026-01455,Q3,Q3,Finance,Pune,V005,Sterling Components,Industrial,30991.14,257.9,108.19,Expedited,0,0,0,240.82
+PO-2026-01456,Q3,Q3,Finance,Pune,V004,Central Office Solutions,Office,13332.62,196.62,0,Standard,1,0,0,541.32
+PO-2026-01457,Q3,Q3,Manufacturing,Nagpur,V006,BluePeak Packaging,Packaging,19616.62,236.09,119.72,Expedited,0,0,0,135.75
+PO-2026-01458,Q3,Q3,Manufacturing,Nagpur,V003,Apex Electronics,Electronics,49123.37,268.59,143.95,Expedited,0,0,0,165.16
+PO-2026-01459,Q3,Q3,Manufacturing,Jabalpur,V002,Narmada Logistics,Logistics,20278.6,383.79,77.99,Expedited,1,0,0,571.78
+PO-2026-01460,Q3,Q3,Finance,Pune,V005,Sterling Components,Industrial,32709.44,119.79,0,Standard,0,0,0,166.54
+PO-2026-01461,Q3,Q3,Manufacturing,Nagpur,V001,Arvind Industrial Supplies,Industrial,48241.21,306.1,133.64,Expedited,0,0,0,113.68
+PO-2026-01462,Q3,Q3,Operations,Nagpur,V006,BluePeak Packaging,Packaging,17124.69,158.52,0,Standard,0,0,0,186.06
+PO-2026-01463,Q3,Q3,Manufacturing,Pune,V004,Central Office Solutions,Office,43958.98,233.03,114.54,Expedited,0,0,0,167.25
+PO-2026-01464,Q3,Q3,Facilities,Pune,V001,Arvind Industrial Supplies,Industrial,45159.97,148.06,0,Standard,0,0,0,161.54
+PO-2026-01465,Q3,Q3,Operations,Jabalpur,V004,Central Office Solutions,Office,15878.48,136.63,0,Standard,0,0,0,174.68
+PO-2026-01466,Q3,Q3,Operations,Indore,V004,Central Office Solutions,Office,23505.6,161.55,0,Standard,0,0,0,174.36
+PO-2026-01467,Q3,Q3,Operations,Jabalpur,V003,Apex Electronics,Electronics,7966.43,235.51,80.79,Expedited,0,0,0,220.02
+PO-2026-01468,Q3,Q3,Manufacturing,Indore,V005,Sterling Components,Industrial,13351.83,114.52,0,Standard,0,0,0,211.55
+PO-2026-01469,Q3,Q3,Facilities,Nagpur,V004,Central Office Solutions,Office,47218.4,114.27,0,Standard,0,0,0,133.58
+PO-2026-01470,Q3,Q3,Facilities,Jabalpur,V001,Arvind Industrial Supplies,Industrial,25345.84,393.07,175.12,Expedited,1,0,0,551.16
+PO-2026-01471,Q3,Q3,Finance,Pune,V004,Central Office Solutions,Office,4199.38,241.47,0,Standard,1,0,0,628.98
+PO-2026-01472,Q3,Q3,Operations,Indore,V001,Arvind Industrial Supplies,Industrial,7681.83,135.93,0,Standard,0,0,0,143.67
+PO-2026-01473,Q3,Q3,Facilities,Nagpur,V005,Sterling Components,Industrial,27184.45,412.99,122.09,Expedited,1,0,0,389.49
+PO-2026-01474,Q3,Q3,Manufacturing,Nagpur,V003,Apex Electronics,Electronics,20325.83,393.12,69.37,Expedited,1,1,0,654.3
+PO-2026-01475,Q3,Q3,Finance,Pune,V001,Arvind Industrial Supplies,Industrial,23539.0,167.46,0,Standard,0,0,0,267.58
+PO-2026-01476,Q3,Q3,Finance,Pune,V005,Sterling Components,Industrial,40741.48,150.72,0,Standard,0,0,0,159.66
+PO-2026-01477,Q3,Q3,IT,Indore,V006,BluePeak Packaging,Packaging,46067.34,410.73,117.77,Expedited,1,0,0,292.82
+PO-2026-01478,Q3,Q3,Manufacturing,Nagpur,V003,Apex Electronics,Electronics,1913.42,287.27,160.64,Expedited,0,0,0,143.83
+PO-2026-01479,Q3,Q3,Facilities,Indore,V006,BluePeak Packaging,Packaging,3362.7,223.03,76.26,Expedited,0,0,0,136.79
+PO-2026-01480,Q3,Q3,Manufacturing,Indore,V003,Apex Electronics,Electronics,6177.13,209.7,95.85,Expedited,0,0,0,189.69
+PO-2026-01481,Q3,Q3,Operations,Pune,V001,Arvind Industrial Supplies,Industrial,4585.82,264.48,90.44,Expedited,0,1,0,237.95
+PO-2026-01482,Q3,Q3,Operations,Pune,V001,Arvind Industrial Supplies,Industrial,34115.48,190.39,67.97,Expedited,0,0,0,210.5
+PO-2026-01483,Q3,Q3,Finance,Nagpur,V006,BluePeak Packaging,Packaging,45099.56,324.74,0,Standard,1,0,0,403.44
+PO-2026-01484,Q3,Q3,Operations,Jabalpur,V006,BluePeak Packaging,Packaging,28406.84,194.63,0,Standard,0,1,0,271.85
+PO-2026-01485,Q3,Q3,Operations,Pune,V003,Apex Electronics,Electronics,13204.48,480.51,107.4,Expedited,1,0,0,525.24
+PO-2026-01486,Q3,Q3,Manufacturing,Jabalpur,V003,Apex Electronics,Electronics,29830.37,124.62,0,Standard,0,0,0,151.7
+PO-2026-01487,Q3,Q3,Manufacturing,Jabalpur,V002,Narmada Logistics,Logistics,17743.36,181.03,0,Standard,0,1,1,89.49
+PO-2026-01488,Q3,Q3,Finance,Nagpur,V001,Arvind Industrial Supplies,Industrial,2471.15,225.61,118.37,Expedited,0,0,0,193.63
+PO-2026-01489,Q3,Q3,Operations,Jabalpur,V001,Arvind Industrial Supplies,Industrial,48773.16,322.13,151.14,Expedited,0,1,0,282.68
+PO-2026-01490,Q3,Q3,Operations,Nagpur,V006,BluePeak Packaging,Packaging,16349.97,294.21,121.51,Expedited,0,0,0,210.6
+PO-2026-01491,Q3,Q3,Operations,Pune,V005,Sterling Components,Industrial,10352.92,164.49,0,Standard,0,0,0,203.69
+PO-2026-01492,Q3,Q3,Manufacturing,Pune,V006,BluePeak Packaging,Packaging,20825.39,231.89,121.02,Expedited,0,0,0,158.77
+PO-2026-01493,Q3,Q3,Operations,Nagpur,V003,Apex Electronics,Electronics,10508.77,166.2,0,Standard,0,0,0,153.24
+PO-2026-01494,Q3,Q3,Operations,Pune,V005,Sterling Components,Industrial,9837.18,128.98,0,Standard,0,0,0,137.53
+PO-2026-01495,Q3,Q3,Finance,Jabalpur,V005,Sterling Components,Industrial,44231.31,241.56,96.68,Expedited,0,0,0,151.47
+PO-2026-01496,Q3,Q3,Finance,Pune,V001,Arvind Industrial Supplies,Industrial,26556.54,141.95,0,Standard,0,0,0,142.71
+PO-2026-01497,Q3,Q3,Manufacturing,Pune,V004,Central Office Solutions,Office,48770.99,330.5,0,Standard,1,0,0,357.51
+PO-2026-01498,Q3,Q3,Manufacturing,Pune,V005,Sterling Components,Industrial,8610.16,290.46,0,Standard,1,0,0,524.26
+PO-2026-01499,Q3,Q3,Manufacturing,Indore,V004,Central Office Solutions,Office,47306.56,111.94,0,Standard,0,0,0,228.44
+PO-2026-01500,Q3,Q3,Finance,Pune,V005,Sterling Components,Industrial,28032.14,135.94,0,Standard,0,0,0,127.4

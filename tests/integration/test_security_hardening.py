@@ -138,7 +138,9 @@ class TestFilePathSecurity:
             )
         assert "exceeds maximum configured limit" in str(exc_info.value)
 
-    def test_symlink_to_sensitive_or_hidden_target_blocked(self, tmp_path: Path) -> None:
+    def test_symlink_to_sensitive_or_hidden_target_blocked(
+        self, tmp_path: Path
+    ) -> None:
         """Rejects symlinks pointing to sensitive or hidden files even if symlink name appears benign."""
         allowed_dir = tmp_path / "allowed_data"
         allowed_dir.mkdir()
@@ -152,7 +154,10 @@ class TestFilePathSecurity:
 
         with pytest.raises(SecurityError) as exc_info:
             validate_safe_path(str(symlink), allowed_dirs=[allowed_dir])
-        assert "sensitive or hidden file" in str(exc_info.value).lower() or "hidden" in str(exc_info.value).lower()
+        assert (
+            "sensitive or hidden file" in str(exc_info.value).lower()
+            or "hidden" in str(exc_info.value).lower()
+        )
 
     def test_loader_integrates_security_checks(self) -> None:
         """Verifies FileStorageLoader translates SecurityError to FileStorageError."""
@@ -227,6 +232,7 @@ class TestNetworkAuthSecurity:
     def test_create_server_production_fail_closed_without_token(self) -> None:
         """create_server() fails closed with RuntimeError in production when auth token is missing."""
         from unittest.mock import patch
+
         from workflow_intelligence.config import Settings
         from workflow_intelligence.server import create_server
 
@@ -235,7 +241,9 @@ class TestNetworkAuthSecurity:
             server_transport="streamable-http",
             mcp_auth_token=None,
         )
-        with patch("workflow_intelligence.server.get_settings", return_value=prod_settings):
+        with patch(
+            "workflow_intelligence.server.get_settings", return_value=prod_settings
+        ):
             with pytest.raises(RuntimeError) as exc_info:
                 create_server()
             assert "MCP_AUTH_TOKEN is required" in str(exc_info.value)

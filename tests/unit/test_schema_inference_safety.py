@@ -16,14 +16,11 @@ Covers:
 from __future__ import annotations
 
 from collections.abc import Callable
-import json
 from pathlib import Path
 
 import pandas as pd
 import pytest
 from pydantic import ValidationError
-
-CsvFactory = Callable[..., str]
 
 from workflow_intelligence.adapters.analytics.duckdb_adapter import DuckDBAdapter
 from workflow_intelligence.adapters.file_storage.loader import (
@@ -34,7 +31,6 @@ from workflow_intelligence.adapters.process_mining.pm4py_adapter import (
     PM4PyAdapter,
     PM4PyAdapterError,
 )
-from workflow_intelligence.resources.process_resources import register_process_resources
 from workflow_intelligence.schemas.decision import DecisionBriefRequest
 from workflow_intelligence.schemas.process import (
     AutomationScoreRequest,
@@ -51,7 +47,8 @@ from workflow_intelligence.services.process_service import (
     ProcessServiceError,
     _detect_columns,
 )
-from workflow_intelligence.services.reporting_service import ReportingService
+
+CsvFactory = Callable[..., str]
 
 
 @pytest.fixture
@@ -78,7 +75,9 @@ class TestPositionalFallbackRemoval:
         assert "Could not automatically infer" in err
         assert "Available columns: ['alpha', 'beta', 'gamma']" in err
 
-    def test_non_event_table_rejected_by_bottlenecks(self, temp_csv: CsvFactory) -> None:
+    def test_non_event_table_rejected_by_bottlenecks(
+        self, temp_csv: CsvFactory
+    ) -> None:
         """Analytical cost table is rejected by bottleneck tool rather than silently mined."""
         df = pd.DataFrame(
             [
@@ -147,7 +146,9 @@ class TestExplicitColumnMapping:
         assert report.success is True
         assert report.total_stages_analyzed >= 1
 
-    def test_automation_scoring_with_explicit_columns(self, temp_csv: CsvFactory) -> None:
+    def test_automation_scoring_with_explicit_columns(
+        self, temp_csv: CsvFactory
+    ) -> None:
         """Automation scoring succeeds on unfamiliar column names when explicitly mapped."""
         df = pd.DataFrame(
             [
@@ -175,7 +176,9 @@ class TestExplicitColumnMapping:
 class TestRejectMissingDuplicateAmbiguousMappings:
     """Requirement 4: Reject missing, duplicate, or ambiguous mappings with actionable errors."""
 
-    def test_missing_explicit_column_raises_with_available_columns(self, temp_csv: CsvFactory) -> None:
+    def test_missing_explicit_column_raises_with_available_columns(
+        self, temp_csv: CsvFactory
+    ) -> None:
         df = pd.DataFrame(
             [{"case_id": "C1", "activity": "A", "timestamp": "2026-01-01T09:00:00"}]
         )
@@ -206,7 +209,9 @@ class TestRejectMissingDuplicateAmbiguousMappings:
             )
         assert "Column names must be distinct" in str(exc_info.value)
 
-    def test_duplicate_column_mapping_rejected_by_loader(self, temp_csv: CsvFactory) -> None:
+    def test_duplicate_column_mapping_rejected_by_loader(
+        self, temp_csv: CsvFactory
+    ) -> None:
         """Loader rejects duplicate column mappings."""
         df = pd.DataFrame(
             [{"case_id": "C1", "activity": "A", "timestamp": "2026-01-01T09:00:00"}]
@@ -265,8 +270,16 @@ class TestTimestampValidationAndEpoch:
         """Epoch timestamps succeed when timestamp_format='epoch' is specified."""
         df = pd.DataFrame(
             [
-                {"case_id": "C1", "activity": "A", "epoch_ts": 1704099600},  # 2024-01-01 09:00:00
-                {"case_id": "C1", "activity": "B", "epoch_ts": 1704103200},  # 2024-01-01 10:00:00
+                {
+                    "case_id": "C1",
+                    "activity": "A",
+                    "epoch_ts": 1704099600,
+                },  # 2024-01-01 09:00:00
+                {
+                    "case_id": "C1",
+                    "activity": "B",
+                    "epoch_ts": 1704103200,
+                },  # 2024-01-01 10:00:00
             ]
         )
         adapter = PM4PyAdapter()
@@ -356,7 +369,9 @@ class TestSuspiciousPatternWarnings:
         assert res.warnings is not None
         assert any("surrogate row identifier" in w for w in res.warnings)
 
-    def test_mixed_single_and_multi_event_cases_no_false_warning(self, temp_csv: CsvFactory) -> None:
+    def test_mixed_single_and_multi_event_cases_no_false_warning(
+        self, temp_csv: CsvFactory
+    ) -> None:
         """Legitimate process with some single-event and some multi-event cases has no surrogate warning."""
         df = pd.DataFrame(
             [
@@ -399,7 +414,11 @@ class TestDecisionDimensionInference:
         adapter = DuckDBAdapter(":memory:")
         df = pd.DataFrame(
             [
-                {"order_id": f"O{i}", "department": "Finance" if i % 2 == 0 else "Sales", "cost": 10.0}
+                {
+                    "order_id": f"O{i}",
+                    "department": "Finance" if i % 2 == 0 else "Sales",
+                    "cost": 10.0,
+                }
                 for i in range(20)
             ]
         )

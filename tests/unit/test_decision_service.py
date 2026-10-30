@@ -13,6 +13,7 @@ import tempfile
 
 import pandas as pd
 import pytest
+from pydantic import ValidationError
 
 from workflow_intelligence.adapters.analytics.duckdb_adapter import (
     DuckDBAdapter,
@@ -235,7 +236,9 @@ class TestAnalyticsService:
         abs_deltas = [abs(a.delta) for a in attributions]
         assert abs_deltas == sorted(abs_deltas, reverse=True)
         if total_net != 0:
-            assert abs(sum(a.contribution_percentage for a in attributions) - 100.0) < 1e-6
+            assert (
+                abs(sum(a.contribution_percentage for a in attributions) - 100.0) < 1e-6
+            )
 
     def test_metric_stats(self, analytics_service: AnalyticsService) -> None:
         stats = analytics_service.metric_stats(
@@ -646,9 +649,16 @@ class TestStatisticalSignificanceAndDatasetSelection:
         assert abs(finding.relative_variance_percentage - 50.564) < 1e-2
 
         # Verify provenance
-        assert any(f"source={self.PROCUREMENT_KPIS}" in link for link in brief.provenance_links)
-        assert any(f"sha256={self.EXPECTED_KPIS_SHA256}" in link for link in brief.provenance_links)
-        assert any("dataset_mode=explicit_source" in link for link in brief.provenance_links)
+        assert any(
+            f"source={self.PROCUREMENT_KPIS}" in link for link in brief.provenance_links
+        )
+        assert any(
+            f"sha256={self.EXPECTED_KPIS_SHA256}" in link
+            for link in brief.provenance_links
+        )
+        assert any(
+            "dataset_mode=explicit_source" in link for link in brief.provenance_links
+        )
 
     def test_procurement_kpis_sum_metric_significance_audit(self) -> None:
         service = DecisionService()
@@ -821,8 +831,14 @@ class TestStatisticalSignificanceAndDatasetSelection:
         )
         brief = svc.generate_brief(req)
         assert brief.success is True
-        assert any("dataset_mode=default_demo_dataset" in link for link in brief.provenance_links)
-        assert any("notice=Using default demo dataset" in link for link in brief.provenance_links)
+        assert any(
+            "dataset_mode=default_demo_dataset" in link
+            for link in brief.provenance_links
+        )
+        assert any(
+            "notice=Using default demo dataset" in link
+            for link in brief.provenance_links
+        )
 
 
 class TestDimensionalAttribution:
@@ -853,13 +869,22 @@ class TestDimensionalAttribution:
         # Net contribution percentage: Expedited ~ 100.22%, Standard ~ -0.22%
         assert abs(expedited.contribution_percentage - 100.2156) < 1e-2
         assert abs(standard.contribution_percentage - (-0.2156)) < 1e-2
-        assert abs(expedited.contribution_percentage + standard.contribution_percentage - 100.0) < 1e-4
+        assert (
+            abs(
+                expedited.contribution_percentage
+                + standard.contribution_percentage
+                - 100.0
+            )
+            < 1e-4
+        )
 
         # Gross absolute-change share percentage
         total_abs = abs(expedited.delta) + abs(standard.delta)
         assert expedited.gross_share_percentage is not None
         assert standard.gross_share_percentage is not None
-        assert abs(expedited.gross_share_percentage - (55868.25 / total_abs * 100)) < 1e-2
+        assert (
+            abs(expedited.gross_share_percentage - (55868.25 / total_abs * 100)) < 1e-2
+        )
         assert abs(standard.gross_share_percentage - (120.20 / total_abs * 100)) < 1e-2
 
         # Sorted by absolute delta descending (Expedited first)
@@ -922,7 +947,7 @@ class TestSQLIdentifierInjectionSafety:
     """Regression test suite ensuring SQL identifier injection attempts are blocked."""
 
     def test_invalid_dimension_identifier_rejected(self) -> None:
-        with pytest.raises(Exception):
+        with pytest.raises(ValidationError):
             KPIExplanationRequest(
                 metric_name="processing_cost",
                 source_uri="sample-data/procurement_costs.csv",
@@ -933,7 +958,7 @@ class TestSQLIdentifierInjectionSafety:
             )
 
     def test_invalid_timeframe_column_identifier_rejected(self) -> None:
-        with pytest.raises(Exception):
+        with pytest.raises(ValidationError):
             KPICalculationRequest(
                 metric_name="processing_cost",
                 source_uri="sample-data/procurement_costs.csv",
@@ -954,5 +979,3 @@ class TestSQLIdentifierInjectionSafety:
                 timeframe_column="quarter",
             )
         assert "not found in 'procurement_costs'" in str(exc_info.value)
-
-

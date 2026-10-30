@@ -483,3 +483,109 @@ class TestPM4PyAdapterDirect:
         perf_dfg = adapter.discover_performance_dfg(formatted)
         assert ("Start", "End") in perf_dfg
         assert perf_dfg[("Start", "End")]["mean_duration_hours"] > 0
+
+
+class TestProcessServiceImplAndWorker:
+    """In-process tests for _analyze_business_process_impl and _isolated_analysis_worker."""
+
+    def test_analyze_impl_direct_and_missing_file(
+        self, process_service: ProcessService, bottleneck_event_log: str
+    ) -> None:
+        """Calling _analyze_business_process_impl directly exercises full analysis logic."""
+        req = ProcessAnalyzeRequest(
+            source_uri=bottleneck_event_log,
+            case_id_col="case_id",
+            activity_col="activity",
+            timestamp_col="timestamp",
+        )
+        res = process_service._analyze_business_process_impl(req)
+        assert res.total_cases == 110
+        assert res.total_events == 550
+        assert len(res.transitions) > 0
+
+        bad_req = ProcessAnalyzeRequest(
+            source_uri="/nonexistent/missing.csv",
+            case_id_col="case_id",
+            activity_col="activity",
+            timestamp_col="timestamp",
+        )
+        with pytest.raises(ProcessServiceError):
+            process_service._analyze_business_process_impl(bad_req)
+
+    def test_analyze_impl_suspicious_pattern_warnings(
+        self, process_service: ProcessService, tmp_path: Path
+    ) -> None:
+        """Detect single-case, single-activity, and zero-duration suspicious patterns."""
+        single_case_path = tmp_path / "single_case.csv"
+        pd.DataFrame(
+            [
+                {
+                    "case_id": "ONLY_ONE",
+                    "activity": "SameAct",
+                    "timestamp": "2026-01-01T09:00:00",
+                }
+                for _ in range(6)
+            ]
+        ).to_csv(single_case_path, index=False)
+
+        res = process_service._analyze_business_process_impl(
+            ProcessAnalyzeRequest(
+                source_uri=str(single_case_path),
+                case_id_col="case_id",
+                activity_col="activity",
+                timestamp_col="timestamp",
+            )
+        )
+        assert res.warnings is not None
+        assert any("belong to a single case" in w for w in res.warnings)
+        assert any("only 1 unique activity" in w for w in res.warnings)
+        assert any("average case duration is 0.0 hours" in w for w in res.warnings)
+
+        single_event_path = tmp_path / "single_event_cases.csv"
+        pd.DataFrame(
+            [
+                {
+                    "case_id": f"C{i}",
+                    "activity": "OnlyStep",
+                    "timestamp": "2026-01-01T09:00:00",
+                }
+                for i in range(4)
+            ]
+        ).to_csv(single_event_path, index=False)
+
+        res2 = process_service._analyze_business_process_impl(
+            ProcessAnalyzeRequest(
+                source_uri=str(single_event_path),
+                case_id_col="case_id",
+                activity_col="activity",
+                timestamp_col="timestamp",
+            )
+        )
+        assert res2.warnings is not None
+        assert any("every case contains exactly one event" in w for w in res2.warnings)
+
+    def test_isolated_analysis_worker_success_and_error(self) -> None:
+        """_isolated_analysis_worker sends success and error payloads over Pipe."""
+        import multiprocessing
+
+        from workflow_intelligence.services.process_service import (
+            _isolated_analysis_worker,
+        )
+
+        parent_conn, child_conn = multiprocessing.Pipe(duplex=False)
+        _isolated_analysis_worker(child_conn, lambda x: x + 1, (41,), {})
+        status, payload = parent_conn.recv()
+        parent_conn.close()
+        assert status == "success"
+        assert payload == 42
+
+        def _fail() -> None:
+            raise ValueError("boom")
+
+        parent_conn2, child_conn2 = multiprocessing.Pipe(duplex=False)
+        _isolated_analysis_worker(child_conn2, _fail, (), {})
+        status2, payload2 = parent_conn2.recv()
+        parent_conn2.close()
+        assert status2 == "error"
+        assert isinstance(payload2, ValueError)
+        assert "boom" in str(payload2)

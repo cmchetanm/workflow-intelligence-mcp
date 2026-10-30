@@ -87,9 +87,8 @@ class PM4PyAdapter:
 
         # Validate case_id values
         case_series = df[case_id_col]
-        null_cases = (
-            case_series.isna()
-            | (case_series.astype(str).str.strip().isin({"", "nan", "None", "NULL"}))
+        null_cases = case_series.isna() | (
+            case_series.astype(str).str.strip().isin({"", "nan", "None", "NULL"})
         )
         if null_cases.any():
             null_count = int(null_cases.sum())
@@ -100,9 +99,8 @@ class PM4PyAdapter:
 
         # Validate activity values
         act_series = df[activity_col]
-        null_acts = (
-            act_series.isna()
-            | (act_series.astype(str).str.strip().isin({"", "nan", "None", "NULL"}))
+        null_acts = act_series.isna() | (
+            act_series.astype(str).str.strip().isin({"", "nan", "None", "NULL"})
         )
         if null_acts.any():
             null_count = int(null_acts.sum())

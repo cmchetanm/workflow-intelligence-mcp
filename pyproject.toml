@@ -44,6 +44,7 @@ dev = [
   "pytest-cov>=5.0.0",
   "ruff>=0.4.0",
   "mypy>=1.10.0",
+  "pandas-stubs>=2.2.0",
   # Offline test doubles for persistence/cache adapters.
   "aiosqlite>=0.20",
   "fakeredis>=2.20",

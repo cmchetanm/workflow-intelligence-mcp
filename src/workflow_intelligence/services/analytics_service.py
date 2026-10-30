@@ -680,7 +680,7 @@ class AnalyticsService:
         else:
             stats_expr = column
         sql = (
-            f'SELECT AVG({stats_expr}), STDDEV({stats_expr}), COUNT(*) '
+            f"SELECT AVG({stats_expr}), STDDEV({stats_expr}), COUNT(*) "
             f'FROM "{table_name}" WHERE "{timeframe_column}" = ?'
         )
         try:
@@ -781,10 +781,13 @@ class AnalyticsService:
                 total_cnt = 0
 
             col_lower = col.lower()
-            is_id_name = (
-                col_lower in ("id", "row_id", "uuid", "guid", "pk")
-                or col_lower.endswith(("_id", "_uuid", "_guid", "_pk"))
-            )
+            is_id_name = col_lower in (
+                "id",
+                "row_id",
+                "uuid",
+                "guid",
+                "pk",
+            ) or col_lower.endswith(("_id", "_uuid", "_guid", "_pk"))
             is_unique_pk = total_cnt > 1 and distinct_cnt == total_cnt
 
             if is_unique_pk:
@@ -832,7 +835,13 @@ class AnalyticsService:
 
         # Ratios, percentages, counts, or multi-term compound expressions cannot
         # assume simple two-sample normal distribution variance models.
-        if "/" in expr or "%" in expr or "COUNT(" in expr_upper or "MIN(" in expr_upper or "MAX(" in expr_upper:
+        if (
+            "/" in expr
+            or "%" in expr
+            or "COUNT(" in expr_upper
+            or "MIN(" in expr_upper
+            or "MAX(" in expr_upper
+        ):
             return "unsupported"
 
         if expr_upper.startswith("SUM(") and expr_upper.endswith(")"):
@@ -938,9 +947,9 @@ class AnalyticsService:
 
         # Calculate Standard Error based on metric type
         if metric_type == "mean":
-            se_squared = (s_curr ** 2) / n_curr + (s_base ** 2) / n_base
+            se_squared = (s_curr**2) / n_curr + (s_base**2) / n_base
         elif metric_type == "sum":
-            se_squared = n_curr * (s_curr ** 2) + n_base * (s_base ** 2)
+            se_squared = n_curr * (s_curr**2) + n_base * (s_base**2)
         else:
             se_squared = 0.0
 

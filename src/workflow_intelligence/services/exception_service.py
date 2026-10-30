@@ -440,11 +440,18 @@ class ExceptionService:
                     # Reconcile in-memory cache if database remapped the ID
                     if result.exception_id != initial_exception_id:
                         if initial_exception_id in self._in_memory_exceptions:
-                            in_mem_entry = self._in_memory_exceptions.pop(initial_exception_id)
+                            in_mem_entry = self._in_memory_exceptions.pop(
+                                initial_exception_id
+                            )
                             in_mem_entry["id"] = result.exception_id
-                            self._in_memory_exceptions[result.exception_id] = in_mem_entry
+                            self._in_memory_exceptions[result.exception_id] = (
+                                in_mem_entry
+                            )
                         for audit in self._in_memory_audit:
-                            if audit.get("details", {}).get("exception_id") == initial_exception_id:
+                            if (
+                                audit.get("details", {}).get("exception_id")
+                                == initial_exception_id
+                            ):
                                 audit["details"]["exception_id"] = result.exception_id
 
                     # Record immutable audit entry
@@ -577,7 +584,9 @@ class ExceptionService:
                                 correlation_id=record.workflow_id,
                             )
                             if request.exception_id in self._in_memory_exceptions:
-                                self._in_memory_exceptions[request.exception_id]["is_resolved"] = True
+                                self._in_memory_exceptions[request.exception_id][
+                                    "is_resolved"
+                                ] = True
 
                             return ResolutionPlan(
                                 exception_id=request.exception_id,
